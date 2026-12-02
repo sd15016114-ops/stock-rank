@@ -1,0 +1,13047 @@
+{
+ "date": "2026-12-02",
+ "status": "ok",
+ "markets": {
+  "上市": {
+   "date": "2026-12-02",
+   "count": 1338,
+   "total_value": 1017583160564
+  },
+  "上櫃": {
+   "date": "2026-12-02",
+   "count": 990,
+   "total_value": 218737363770
+  }
+ },
+ "sources": [
+  "https://www.twse.com.tw/zh/trading/historical/mi-index.html",
+  "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html"
+ ],
+ "total_value": 1236320524334,
+ "rows": [
+  {
+   "code": "2330",
+   "name": "台積電",
+   "market": "上市",
+   "etf": false,
+   "close": 2310.0,
+   "change": 30.0,
+   "pct": 1.32,
+   "volume": 29803343,
+   "value": 68958520215,
+   "ind": "半導體",
+   "avg": 81136567937,
+   "ratio": 0.85
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "market": "上市",
+   "etf": false,
+   "close": 3925.0,
+   "change": -235.0,
+   "pct": -5.65,
+   "volume": 13351946,
+   "value": 54428479465,
+   "ind": "半導體",
+   "avg": 46476689606,
+   "ratio": 1.17
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "market": "上市",
+   "etf": false,
+   "close": 759.0,
+   "change": -22.0,
+   "pct": -2.82,
+   "volume": 55678123,
+   "value": 44026934089,
+   "ind": "電子零組件",
+   "avg": 21435156162,
+   "ratio": 2.05
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "market": "上市",
+   "etf": false,
+   "close": 6380.0,
+   "change": 230.0,
+   "pct": 3.74,
+   "volume": 4803599,
+   "value": 31212856755,
+   "ind": "半導體",
+   "avg": 14455418293,
+   "ratio": 2.16
+  },
+  {
+   "code": "2383",
+   "name": "台光電",
+   "market": "上市",
+   "etf": false,
+   "close": 4180.0,
+   "change": 30.0,
+   "pct": 0.72,
+   "volume": 6971129,
+   "value": 30141530735,
+   "ind": "電子零組件",
+   "avg": 15508853299,
+   "ratio": 1.94
+  },
+  {
+   "code": "3105",
+   "name": "穩懋",
+   "market": "上櫃",
+   "etf": false,
+   "close": 564.0,
+   "change": 27.0,
+   "pct": 5.03,
+   "volume": 50856000,
+   "value": 29372363000,
+   "ind": "半導體",
+   "avg": 13673804925,
+   "ratio": 2.15,
+   "inst": [
+    5851,
+    4695,
+    -214,
+    10332
+   ]
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "market": "上市",
+   "etf": false,
+   "close": 516.0,
+   "change": 37.0,
+   "pct": 7.72,
+   "volume": 52741586,
+   "value": 27222157242,
+   "ind": "電子零組件",
+   "avg": 10105981507,
+   "ratio": 2.69
+  },
+  {
+   "code": "2313",
+   "name": "華通",
+   "market": "上市",
+   "etf": false,
+   "close": 226.0,
+   "change": 3.5,
+   "pct": 1.57,
+   "volume": 112637430,
+   "value": 26209002380,
+   "ind": "電子零組件",
+   "avg": 6686742156,
+   "ratio": 3.92
+  },
+  {
+   "code": "3661",
+   "name": "世芯-KY",
+   "market": "上市",
+   "etf": false,
+   "close": 3930.0,
+   "change": -300.0,
+   "pct": -7.09,
+   "volume": 5381818,
+   "value": 22336701400,
+   "ind": "半導體",
+   "avg": 10378471437,
+   "ratio": 2.15
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
+   "market": "上市",
+   "etf": false,
+   "close": 254.0,
+   "change": -13.0,
+   "pct": -4.87,
+   "volume": 83907530,
+   "value": 22155583594,
+   "ind": "塑膠工業",
+   "avg": 24785949196,
+   "ratio": 0.89
+  },
+  {
+   "code": "3189",
+   "name": "景碩",
+   "market": "上市",
+   "etf": false,
+   "close": 580.0,
+   "change": -27.0,
+   "pct": -4.45,
+   "volume": 33627603,
+   "value": 20139877148,
+   "ind": "半導體",
+   "avg": 15828104440,
+   "ratio": 1.27
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "market": "上市",
+   "etf": false,
+   "close": 357.5,
+   "change": -11.5,
+   "pct": -3.12,
+   "volume": 53428053,
+   "value": 19958887659,
+   "ind": "半導體",
+   "avg": 22321258095,
+   "ratio": 0.89
+  },
+  {
+   "code": "8046",
+   "name": "南電",
+   "market": "上市",
+   "etf": false,
+   "close": 733.0,
+   "change": -59.0,
+   "pct": -7.45,
+   "volume": 25613493,
+   "value": 19657278642,
+   "ind": "電子零組件",
+   "avg": 12732267009,
+   "ratio": 1.54
+  },
+  {
+   "code": "1802",
+   "name": "台玻",
+   "market": "上市",
+   "etf": false,
+   "close": 66.1,
+   "change": -2.1,
+   "pct": -3.08,
+   "volume": 267227391,
+   "value": 18274577429,
+   "ind": "玻璃陶瓷",
+   "avg": 7753188208,
+   "ratio": 2.36
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "market": "上市",
+   "etf": false,
+   "close": 1125.0,
+   "change": -40.0,
+   "pct": -3.43,
+   "volume": 15589093,
+   "value": 17947754510,
+   "ind": "電子零組件",
+   "avg": 22388805994,
+   "ratio": 0.8
+  },
+  {
+   "code": "2327",
+   "name": "國巨*",
+   "market": "上市",
+   "etf": false,
+   "close": 374.0,
+   "change": -13.0,
+   "pct": -3.36,
+   "volume": 44330680,
+   "value": 17168558345,
+   "ind": "電子零組件",
+   "avg": 22524359969,
+   "ratio": 0.76
+  },
+  {
+   "code": "00631L",
+   "name": "元大台灣50正2",
+   "market": "上市",
+   "etf": true,
+   "close": 27.94,
+   "change": -0.4,
+   "pct": -1.41,
+   "volume": 576293453,
+   "value": 16414783489,
+   "ind": "ETF",
+   "avg": 10732572210,
+   "ratio": 1.53
+  },
+  {
+   "code": "6274",
+   "name": "台燿",
+   "market": "上櫃",
+   "etf": false,
+   "close": 784.0,
+   "change": -38.0,
+   "pct": -4.62,
+   "volume": 19207000,
+   "value": 15591574000,
+   "ind": "電子零組件",
+   "avg": 13432392983,
+   "ratio": 1.16,
+   "inst": [
+    772,
+    -759,
+    -549,
+    -536
+   ]
+  },
+  {
+   "code": "0050",
+   "name": "元大台灣50",
+   "market": "上市",
+   "etf": true,
+   "close": 97.3,
+   "change": -0.6,
+   "pct": -0.61,
+   "volume": 132226602,
+   "value": 12994591775,
+   "ind": "ETF",
+   "avg": 18534536527,
+   "ratio": 0.7
+  },
+  {
+   "code": "2368",
+   "name": "金像電",
+   "market": "上市",
+   "etf": false,
+   "close": 921.0,
+   "change": -68.0,
+   "pct": -6.88,
+   "volume": 13424267,
+   "value": 12840863515,
+   "ind": "電子零組件",
+   "avg": 11156040974,
+   "ratio": 1.15
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "market": "上市",
+   "etf": false,
+   "close": 92.9,
+   "change": -1.9,
+   "pct": -2.0,
+   "volume": 131082211,
+   "value": 12393880802,
+   "ind": "半導體",
+   "avg": 20623545047,
+   "ratio": 0.6
+  },
+  {
+   "code": "2355",
+   "name": "敬鵬",
+   "market": "上市",
+   "etf": false,
+   "close": 69.8,
+   "change": -1.8,
+   "pct": -2.51,
+   "volume": 171919876,
+   "value": 12371813854,
+   "ind": "電子零組件",
+   "avg": 895810761,
+   "ratio": 13.81
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "market": "上市",
+   "etf": false,
+   "close": 114.0,
+   "change": -8.0,
+   "pct": -6.56,
+   "volume": 102397473,
+   "value": 12225239542,
+   "ind": "半導體",
+   "avg": 12520419335,
+   "ratio": 0.98
+  },
+  {
+   "code": "4958",
+   "name": "臻鼎-KY",
+   "market": "上市",
+   "etf": false,
+   "close": 408.0,
+   "change": 0.5,
+   "pct": 0.12,
+   "volume": 29376877,
+   "value": 12158783342,
+   "ind": "電子零組件",
+   "avg": 14379754973,
+   "ratio": 0.85
+  },
+  {
+   "code": "3711",
+   "name": "日月光投控",
+   "market": "上市",
+   "etf": false,
+   "close": 564.0,
+   "change": -7.0,
+   "pct": -1.23,
+   "volume": 21076212,
+   "value": 12111905323,
+   "ind": "半導體",
+   "avg": 12931540084,
+   "ratio": 0.94
+  },
+  {
+   "code": "1815",
+   "name": "富喬",
+   "market": "上櫃",
+   "etf": false,
+   "close": 120.5,
+   "change": -4.0,
+   "pct": -3.21,
+   "volume": 96812000,
+   "value": 12018166500,
+   "ind": "電子零組件",
+   "avg": 11260963860,
+   "ratio": 1.07,
+   "inst": [
+    -1400,
+    55,
+    133,
+    -1212
+   ]
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "market": "上市",
+   "etf": false,
+   "close": 2830.0,
+   "change": -70.0,
+   "pct": -2.41,
+   "volume": 3828702,
+   "value": 11105396550,
+   "ind": "電腦及週邊",
+   "avg": 10400249688,
+   "ratio": 1.07
+  },
+  {
+   "code": "3665",
+   "name": "貿聯-KY",
+   "market": "上市",
+   "etf": false,
+   "close": 1695.0,
+   "change": -130.0,
+   "pct": -7.12,
+   "volume": 6081081,
+   "value": 10519055405,
+   "ind": "其他電子",
+   "avg": 6969727662,
+   "ratio": 1.51
+  },
+  {
+   "code": "3653",
+   "name": "健策",
+   "market": "上市",
+   "etf": false,
+   "close": 5155.0,
+   "change": -150.0,
+   "pct": -2.83,
+   "volume": 1983588,
+   "value": 10285026280,
+   "ind": "電子零組件",
+   "avg": 9514800514,
+   "ratio": 1.08
+  },
+  {
+   "code": "3008",
+   "name": "大立光",
+   "market": "上市",
+   "etf": false,
+   "close": 4405.0,
+   "change": -350.0,
+   "pct": -7.36,
+   "volume": 2170209,
+   "value": 9971043285,
+   "ind": "光電",
+   "avg": 14916832652,
+   "ratio": 0.67
+  },
+  {
+   "code": "00981A",
+   "name": "主動統一台股增長",
+   "market": "上市",
+   "etf": true,
+   "close": 22.9,
+   "change": -0.58,
+   "pct": -2.47,
+   "volume": 423352139,
+   "value": 9897819133,
+   "ind": "ETF",
+   "avg": 7388148758,
+   "ratio": 1.34
+  },
+  {
+   "code": "2360",
+   "name": "致茂",
+   "market": "上市",
+   "etf": false,
+   "close": 1250.0,
+   "change": -40.0,
+   "pct": -3.1,
+   "volume": 7168180,
+   "value": 9650351845,
+   "ind": "其他電子",
+   "avg": 5442678759,
+   "ratio": 1.77
+  },
+  {
+   "code": "3081",
+   "name": "聯亞",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1665.0,
+   "change": -15.0,
+   "pct": -0.89,
+   "volume": 5458000,
+   "value": 9567010000,
+   "ind": "通信網路",
+   "avg": 7857035250,
+   "ratio": 1.22,
+   "inst": [
+    -264,
+    196,
+    -68,
+    -136
+   ]
+  },
+  {
+   "code": "6488",
+   "name": "環球晶",
+   "market": "上櫃",
+   "etf": false,
+   "close": 565.0,
+   "change": -53.0,
+   "pct": -8.58,
+   "volume": 15994000,
+   "value": 9487401000,
+   "ind": "半導體",
+   "avg": 9440990208,
+   "ratio": 1.0,
+   "inst": [
+    -2317,
+    7,
+    -230,
+    -2539
+   ]
+  },
+  {
+   "code": "6669",
+   "name": "緯穎",
+   "market": "上市",
+   "etf": false,
+   "close": 1555.0,
+   "change": -105.0,
+   "pct": -6.33,
+   "volume": 5781252,
+   "value": 9288315670,
+   "ind": "電腦及週邊",
+   "avg": 9354751227,
+   "ratio": 0.99
+  },
+  {
+   "code": "3026",
+   "name": "禾伸堂",
+   "market": "上市",
+   "etf": false,
+   "close": 418.0,
+   "change": -8.5,
+   "pct": -1.99,
+   "volume": 20848826,
+   "value": 9257345129,
+   "ind": "電子零組件",
+   "avg": 7294437783,
+   "ratio": 1.27
+  },
+  {
+   "code": "2603",
+   "name": "長榮",
+   "market": "上市",
+   "etf": false,
+   "close": 256.0,
+   "change": 2.0,
+   "pct": 0.79,
+   "volume": 35760886,
+   "value": 9040091105,
+   "ind": "航運業",
+   "avg": 3379344128,
+   "ratio": 2.68
+  },
+  {
+   "code": "2345",
+   "name": "智邦",
+   "market": "上市",
+   "etf": false,
+   "close": 1595.0,
+   "change": -55.0,
+   "pct": -3.33,
+   "volume": 5417810,
+   "value": 8858278855,
+   "ind": "通信網路",
+   "avg": 8271090825,
+   "ratio": 1.07
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "market": "上市",
+   "etf": false,
+   "close": 162.0,
+   "change": -2.5,
+   "pct": -1.52,
+   "volume": 48094959,
+   "value": 8079075092,
+   "ind": "電子零組件",
+   "avg": 1347089173,
+   "ratio": 6.0
+  },
+  {
+   "code": "8358",
+   "name": "金居",
+   "market": "上櫃",
+   "etf": false,
+   "close": 313.0,
+   "change": -2.5,
+   "pct": -0.79,
+   "volume": 23950000,
+   "value": 7760156000,
+   "ind": "電子零組件",
+   "avg": 5377861141,
+   "ratio": 1.44,
+   "inst": [
+    -2819,
+    1169,
+    -107,
+    -1757
+   ]
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "market": "上市",
+   "etf": false,
+   "close": 246.0,
+   "change": -5.5,
+   "pct": -2.19,
+   "volume": 29763521,
+   "value": 7685003149,
+   "ind": "電子零組件",
+   "avg": 9478275783,
+   "ratio": 0.81
+  },
+  {
+   "code": "6223",
+   "name": "旺矽",
+   "market": "上櫃",
+   "etf": false,
+   "close": 4600.0,
+   "change": -150.0,
+   "pct": -3.16,
+   "volume": 1569000,
+   "value": 7655955000,
+   "ind": "半導體",
+   "avg": 4944480750,
+   "ratio": 1.55,
+   "inst": [
+    105,
+    273,
+    -69,
+    310
+   ]
+  },
+  {
+   "code": "2882",
+   "name": "國泰金",
+   "market": "上市",
+   "etf": false,
+   "close": 102.0,
+   "change": -2.0,
+   "pct": -1.92,
+   "volume": 72810237,
+   "value": 7442311215,
+   "ind": "金融保險",
+   "avg": 3065088036,
+   "ratio": 2.43
+  },
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "market": "上市",
+   "etf": false,
+   "close": 224.0,
+   "change": -2.5,
+   "pct": -1.1,
+   "volume": 32583224,
+   "value": 7405308474,
+   "ind": "其他電子",
+   "avg": 10263377583,
+   "ratio": 0.72
+  },
+  {
+   "code": "5274",
+   "name": "信驊",
+   "market": "上櫃",
+   "etf": false,
+   "close": 11165.0,
+   "change": -25.0,
+   "pct": -0.22,
+   "volume": 643000,
+   "value": 7366130000,
+   "ind": "半導體",
+   "avg": 5338316833,
+   "ratio": 1.38,
+   "inst": [
+    -65,
+    58,
+    4,
+    -2
+   ]
+  },
+  {
+   "code": "6285",
+   "name": "啟碁",
+   "market": "上市",
+   "etf": false,
+   "close": 208.5,
+   "change": -5.0,
+   "pct": -2.34,
+   "volume": 33637561,
+   "value": 7326577602,
+   "ind": "通信網路",
+   "avg": 1900411917,
+   "ratio": 3.86
+  },
+  {
+   "code": "3491",
+   "name": "昇達科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1635.0,
+   "change": -85.0,
+   "pct": -4.94,
+   "volume": 4200000,
+   "value": 7251060000,
+   "ind": "通信網路",
+   "avg": 2299514333,
+   "ratio": 3.15,
+   "inst": [
+    386,
+    27,
+    -9,
+    404
+   ]
+  },
+  {
+   "code": "8299",
+   "name": "群聯",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1770.0,
+   "change": -60.0,
+   "pct": -3.28,
+   "volume": 3823000,
+   "value": 6953460000,
+   "ind": "半導體",
+   "avg": 6458294250,
+   "ratio": 1.08,
+   "inst": [
+    -26,
+    36,
+    -101,
+    -90
+   ]
+  },
+  {
+   "code": "00406A",
+   "name": "主動中信台灣收益",
+   "market": "上市",
+   "etf": true,
+   "close": 6.86,
+   "change": 0.0,
+   "pct": 0.0,
+   "volume": 934545438,
+   "value": 6562021361,
+   "ind": "ETF",
+   "avg": 5549154154,
+   "ratio": 1.18
+  },
+  {
+   "code": "6672",
+   "name": "騰輝電子-KY",
+   "market": "上市",
+   "etf": false,
+   "close": 423.0,
+   "change": -7.0,
+   "pct": -1.63,
+   "volume": 14932010,
+   "value": 6542112009,
+   "ind": "電子零組件",
+   "avg": 3284014476,
+   "ratio": 1.99
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
+   "market": "上市",
+   "etf": false,
+   "close": 7165.0,
+   "change": -680.0,
+   "pct": -8.67,
+   "volume": 845979,
+   "value": 6318468050,
+   "ind": "電子零組件",
+   "avg": 6276753789,
+   "ratio": 1.01
+  },
+  {
+   "code": "3374",
+   "name": "精材",
+   "market": "上櫃",
+   "etf": false,
+   "close": 362.0,
+   "change": -21.0,
+   "pct": -5.48,
+   "volume": 16789000,
+   "value": 6283098500,
+   "ind": "半導體",
+   "avg": 5289684558,
+   "ratio": 1.19,
+   "inst": [
+    -1776,
+    -16,
+    50,
+    -1742
+   ]
+  },
+  {
+   "code": "00919",
+   "name": "群益台灣精選高息",
+   "market": "上市",
+   "etf": true,
+   "close": 28.63,
+   "change": -0.3,
+   "pct": -1.04,
+   "volume": 200487558,
+   "value": 5777440487,
+   "ind": "ETF",
+   "avg": 2913702273,
+   "ratio": 1.98
+  },
+  {
+   "code": "3167",
+   "name": "大量",
+   "market": "上市",
+   "etf": false,
+   "close": 671.0,
+   "change": -37.0,
+   "pct": -5.23,
+   "volume": 8197406,
+   "value": 5726951397,
+   "ind": "電機機械",
+   "avg": 4417002009,
+   "ratio": 1.3
+  },
+  {
+   "code": "7769",
+   "name": "鴻勁",
+   "market": "上市",
+   "etf": false,
+   "close": 3380.0,
+   "change": -195.0,
+   "pct": -5.45,
+   "volume": 1654175,
+   "value": 5721455945,
+   "ind": "半導體",
+   "avg": 5061569856,
+   "ratio": 1.13
+  },
+  {
+   "code": "00685L",
+   "name": "群益臺灣加權正2",
+   "market": "上市",
+   "etf": true,
+   "close": 8.98,
+   "change": -0.17,
+   "pct": -1.86,
+   "volume": 607154490,
+   "value": 5555536906,
+   "ind": "ETF",
+   "avg": 4283150807,
+   "ratio": 1.3
+  },
+  {
+   "code": "3406",
+   "name": "玉晶光",
+   "market": "上市",
+   "etf": false,
+   "close": 796.0,
+   "change": -59.0,
+   "pct": -6.9,
+   "volume": 6535681,
+   "value": 5508725099,
+   "ind": "光電",
+   "avg": 6666705543,
+   "ratio": 0.83
+  },
+  {
+   "code": "2455",
+   "name": "全新",
+   "market": "上市",
+   "etf": false,
+   "close": 337.0,
+   "change": -10.0,
+   "pct": -2.88,
+   "volume": 15083879,
+   "value": 5312889800,
+   "ind": "通信網路",
+   "avg": 4023961530,
+   "ratio": 1.32
+  },
+  {
+   "code": "3324",
+   "name": "雙鴻",
+   "market": "上櫃",
+   "etf": false,
+   "close": 894.0,
+   "change": -24.0,
+   "pct": -2.61,
+   "volume": 5478000,
+   "value": 5000521000,
+   "ind": "其他電子",
+   "avg": 5343010450,
+   "ratio": 0.94,
+   "inst": [
+    400,
+    2,
+    17,
+    419
+   ]
+  },
+  {
+   "code": "3481",
+   "name": "群創",
+   "market": "上市",
+   "etf": false,
+   "close": 35.6,
+   "change": -0.4,
+   "pct": -1.11,
+   "volume": 135988136,
+   "value": 4968954682,
+   "ind": "光電",
+   "avg": 7664233164,
+   "ratio": 0.65
+  },
+  {
+   "code": "6515",
+   "name": "穎崴",
+   "market": "上市",
+   "etf": false,
+   "close": 3645.0,
+   "change": -330.0,
+   "pct": -8.3,
+   "volume": 1163013,
+   "value": 4417037350,
+   "ind": "半導體",
+   "avg": 3494761363,
+   "ratio": 1.26
+  },
+  {
+   "code": "2890",
+   "name": "永豐金",
+   "market": "上市",
+   "etf": false,
+   "close": 38.0,
+   "change": 1.0,
+   "pct": 2.7,
+   "volume": 113434030,
+   "value": 4337594656,
+   "ind": "金融保險",
+   "avg": 1520079596,
+   "ratio": 2.85
+  },
+  {
+   "code": "6442",
+   "name": "光聖",
+   "market": "上市",
+   "etf": false,
+   "close": 1095.0,
+   "change": -45.0,
+   "pct": -3.95,
+   "volume": 3803859,
+   "value": 4286947230,
+   "ind": "通信網路",
+   "avg": 3302251271,
+   "ratio": 1.3
+  },
+  {
+   "code": "2449",
+   "name": "京元電子",
+   "market": "上市",
+   "etf": false,
+   "close": 194.5,
+   "change": -5.5,
+   "pct": -2.75,
+   "volume": 21097356,
+   "value": 4209527655,
+   "ind": "半導體",
+   "avg": 7043157544,
+   "ratio": 0.6
+  },
+  {
+   "code": "2891",
+   "name": "中信金",
+   "market": "上市",
+   "etf": false,
+   "close": 66.5,
+   "change": -1.2,
+   "pct": -1.77,
+   "volume": 61682516,
+   "value": 4155009833,
+   "ind": "金融保險",
+   "avg": 3161247593,
+   "ratio": 1.31
+  },
+  {
+   "code": "2892",
+   "name": "第一金",
+   "market": "上市",
+   "etf": false,
+   "close": 37.9,
+   "change": 0.05,
+   "pct": 0.13,
+   "volume": 106560607,
+   "value": 4113809145,
+   "ind": "金融保險",
+   "avg": 1342708834,
+   "ratio": 3.06
+  },
+  {
+   "code": "3533",
+   "name": "嘉澤",
+   "market": "上市",
+   "etf": false,
+   "close": 1695.0,
+   "change": 50.0,
+   "pct": 3.04,
+   "volume": 2352027,
+   "value": 4092996285,
+   "ind": "電子零組件",
+   "avg": 2641349605,
+   "ratio": 1.55
+  },
+  {
+   "code": "6770",
+   "name": "力積電",
+   "market": "上市",
+   "etf": false,
+   "close": 52.8,
+   "change": -2.2,
+   "pct": -4.0,
+   "volume": 75015088,
+   "value": 4085385938,
+   "ind": "半導體",
+   "avg": 7205046929,
+   "ratio": 0.57
+  },
+  {
+   "code": "2464",
+   "name": "盟立",
+   "market": "上市",
+   "etf": false,
+   "close": 170.5,
+   "change": 7.5,
+   "pct": 4.6,
+   "volume": 23354118,
+   "value": 4084370487,
+   "ind": "其他電子",
+   "avg": 1773889161,
+   "ratio": 2.3
+  },
+  {
+   "code": "6187",
+   "name": "萬潤",
+   "market": "上櫃",
+   "etf": false,
+   "close": 814.0,
+   "change": -24.0,
+   "pct": -2.86,
+   "volume": 4818000,
+   "value": 4075642000,
+   "ind": "半導體",
+   "avg": 2905426533,
+   "ratio": 1.4,
+   "inst": [
+    -962,
+    342,
+    -6,
+    -627
+   ]
+  },
+  {
+   "code": "2886",
+   "name": "兆豐金",
+   "market": "上市",
+   "etf": false,
+   "close": 49.0,
+   "change": -0.85,
+   "pct": -1.71,
+   "volume": 80837560,
+   "value": 4030544362,
+   "ind": "金融保險",
+   "avg": 1665116863,
+   "ratio": 2.42
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "market": "上市",
+   "etf": false,
+   "close": 161.0,
+   "change": -1.5,
+   "pct": -0.92,
+   "volume": 24804418,
+   "value": 4009867001,
+   "ind": "通信網路",
+   "avg": 2739782534,
+   "ratio": 1.46
+  },
+  {
+   "code": "2337",
+   "name": "旺宏",
+   "market": "上市",
+   "etf": false,
+   "close": 71.0,
+   "change": -3.2,
+   "pct": -4.31,
+   "volume": 53874198,
+   "value": 3933226059,
+   "ind": "半導體",
+   "avg": 3582262101,
+   "ratio": 1.1
+  },
+  {
+   "code": "2301",
+   "name": "光寶科",
+   "market": "上市",
+   "etf": false,
+   "close": 209.5,
+   "change": -5.5,
+   "pct": -2.56,
+   "volume": 17895538,
+   "value": 3825534039,
+   "ind": "電腦及週邊",
+   "avg": 4595399925,
+   "ratio": 0.83
+  },
+  {
+   "code": "3231",
+   "name": "緯創",
+   "market": "上市",
+   "etf": false,
+   "close": 165.0,
+   "change": -2.0,
+   "pct": -1.2,
+   "volume": 23021649,
+   "value": 3817499103,
+   "ind": "電腦及週邊",
+   "avg": 7488095187,
+   "ratio": 0.51
+  },
+  {
+   "code": "4916",
+   "name": "事欣科",
+   "market": "上市",
+   "etf": false,
+   "close": 109.0,
+   "change": -7.5,
+   "pct": -6.44,
+   "volume": 33148848,
+   "value": 3807040804,
+   "ind": "電腦及週邊",
+   "avg": 628559645,
+   "ratio": 6.06
+  },
+  {
+   "code": "6147",
+   "name": "頎邦",
+   "market": "上櫃",
+   "etf": false,
+   "close": 145.0,
+   "change": -8.0,
+   "pct": -5.23,
+   "volume": 24628000,
+   "value": 3690999500,
+   "ind": "半導體",
+   "avg": 6196946291,
+   "ratio": 0.6,
+   "inst": [
+    -1826,
+    -253,
+    -517,
+    -2597
+   ]
+  },
+  {
+   "code": "2409",
+   "name": "友達",
+   "market": "上市",
+   "etf": false,
+   "close": 25.9,
+   "change": -0.55,
+   "pct": -2.08,
+   "volume": 135048121,
+   "value": 3584089990,
+   "ind": "光電",
+   "avg": 12007056392,
+   "ratio": 0.3
+  },
+  {
+   "code": "2887",
+   "name": "台新新光金",
+   "market": "上市",
+   "etf": false,
+   "close": 33.9,
+   "change": -0.4,
+   "pct": -1.17,
+   "volume": 105121701,
+   "value": 3552079387,
+   "ind": "金融保險",
+   "avg": 2543033762,
+   "ratio": 1.4
+  },
+  {
+   "code": "00632R",
+   "name": "元大台灣50反1",
+   "market": "上市",
+   "etf": true,
+   "close": 10.71,
+   "change": 0.12,
+   "pct": 1.13,
+   "volume": 333269478,
+   "value": 3535351373,
+   "ind": "ETF",
+   "avg": 2085153802,
+   "ratio": 1.7
+  },
+  {
+   "code": "5871",
+   "name": "中租-KY",
+   "market": "上市",
+   "etf": false,
+   "close": 95.9,
+   "change": -0.6,
+   "pct": -0.62,
+   "volume": 35818525,
+   "value": 3419647513,
+   "ind": "其他",
+   "avg": 1240761072,
+   "ratio": 2.76
+  },
+  {
+   "code": "6805",
+   "name": "富世達",
+   "market": "上市",
+   "etf": false,
+   "close": 1830.0,
+   "change": -100.0,
+   "pct": -5.18,
+   "volume": 1738631,
+   "value": 3339152755,
+   "ind": "電子零組件",
+   "avg": 3239973168,
+   "ratio": 1.03
+  },
+  {
+   "code": "3264",
+   "name": "欣銓",
+   "market": "上櫃",
+   "etf": false,
+   "close": 175.0,
+   "change": 0.0,
+   "pct": 0.0,
+   "volume": 18776000,
+   "value": 3335826000,
+   "ind": "半導體",
+   "avg": 3278136216,
+   "ratio": 1.02,
+   "inst": [
+    -4856,
+    2913,
+    -288,
+    -2231
+   ]
+  },
+  {
+   "code": "8021",
+   "name": "尖點",
+   "market": "上市",
+   "etf": false,
+   "close": 295.0,
+   "change": -16.0,
+   "pct": -5.14,
+   "volume": 10831883,
+   "value": 3307268432,
+   "ind": "其他電子",
+   "avg": 2598658636,
+   "ratio": 1.27
+  },
+  {
+   "code": "4979",
+   "name": "華星光",
+   "market": "上櫃",
+   "etf": false,
+   "close": 304.0,
+   "change": -21.5,
+   "pct": -6.61,
+   "volume": 10329000,
+   "value": 3304992000,
+   "ind": "通信網路",
+   "avg": 2916508208,
+   "ratio": 1.13,
+   "inst": [
+    -1379,
+    35,
+    -2,
+    -1346
+   ]
+  },
+  {
+   "code": "2049",
+   "name": "上銀",
+   "market": "上市",
+   "etf": false,
+   "close": 297.5,
+   "change": -9.0,
+   "pct": -2.94,
+   "volume": 9542928,
+   "value": 2920508258,
+   "ind": "電機機械",
+   "avg": 1117889092,
+   "ratio": 2.61
+  },
+  {
+   "code": "3044",
+   "name": "健鼎",
+   "market": "上市",
+   "etf": false,
+   "close": 522.0,
+   "change": -6.0,
+   "pct": -1.14,
+   "volume": 5445021,
+   "value": 2896078821,
+   "ind": "電子零組件",
+   "avg": 1934075826,
+   "ratio": 1.5
+  },
+  {
+   "code": "6173",
+   "name": "信昌電",
+   "market": "上櫃",
+   "etf": false,
+   "close": 176.0,
+   "change": 3.0,
+   "pct": 1.73,
+   "volume": 15598000,
+   "value": 2861113000,
+   "ind": "電子零組件",
+   "avg": 3599232424,
+   "ratio": 0.79,
+   "inst": [
+    -706,
+    1,
+    -149,
+    -854
+   ]
+  },
+  {
+   "code": "2357",
+   "name": "華碩",
+   "market": "上市",
+   "etf": false,
+   "close": 806.0,
+   "change": -1.0,
+   "pct": -0.12,
+   "volume": 3457425,
+   "value": 2778204037,
+   "ind": "電腦及週邊",
+   "avg": 2910893770,
+   "ratio": 0.95
+  },
+  {
+   "code": "8069",
+   "name": "元太",
+   "market": "上櫃",
+   "etf": false,
+   "close": 123.0,
+   "change": 0.0,
+   "pct": 0.0,
+   "volume": 22011000,
+   "value": 2741767000,
+   "ind": "光電",
+   "avg": 1246192566,
+   "ratio": 2.2,
+   "inst": [
+    1402,
+    5,
+    162,
+    1569
+   ]
+  },
+  {
+   "code": "6446",
+   "name": "藥華藥",
+   "market": "上市",
+   "etf": false,
+   "close": 1235.0,
+   "change": -25.0,
+   "pct": -1.98,
+   "volume": 2172582,
+   "value": 2696564495,
+   "ind": "生技醫療",
+   "avg": 3982756403,
+   "ratio": 0.68
+  },
+  {
+   "code": "2382",
+   "name": "廣達",
+   "market": "上市",
+   "etf": false,
+   "close": 273.5,
+   "change": -3.0,
+   "pct": -1.08,
+   "volume": 9686155,
+   "value": 2666124920,
+   "ind": "電腦及週邊",
+   "avg": 4607252145,
+   "ratio": 0.58
+  },
+  {
+   "code": "6278",
+   "name": "台表科",
+   "market": "上市",
+   "etf": false,
+   "close": 191.0,
+   "change": -11.0,
+   "pct": -5.45,
+   "volume": 13158768,
+   "value": 2612558674,
+   "ind": "光電",
+   "avg": 2926189357,
+   "ratio": 0.89
+  },
+  {
+   "code": "2466",
+   "name": "冠西電",
+   "market": "上市",
+   "etf": false,
+   "close": 411.0,
+   "change": -26.0,
+   "pct": -5.95,
+   "volume": 5892379,
+   "value": 2580969369,
+   "ind": "光電",
+   "avg": 637420533,
+   "ratio": 4.05
+  },
+  {
+   "code": "2367",
+   "name": "燿華",
+   "market": "上市",
+   "etf": false,
+   "close": 45.35,
+   "change": 4.1,
+   "pct": 9.94,
+   "volume": 53922370,
+   "value": 2404032693,
+   "ind": "電子零組件",
+   "avg": 310818845,
+   "ratio": 7.73
+  },
+  {
+   "code": "3006",
+   "name": "晶豪科",
+   "market": "上市",
+   "etf": false,
+   "close": 204.0,
+   "change": -5.0,
+   "pct": -2.39,
+   "volume": 11415414,
+   "value": 2392292729,
+   "ind": "半導體",
+   "avg": 3622559458,
+   "ratio": 0.66
+  },
+  {
+   "code": "2881",
+   "name": "富邦金",
+   "market": "上市",
+   "etf": false,
+   "close": 138.0,
+   "change": -2.5,
+   "pct": -1.78,
+   "volume": 16901946,
+   "value": 2348189564,
+   "ind": "金融保險",
+   "avg": 3091362677,
+   "ratio": 0.76
+  },
+  {
+   "code": "6271",
+   "name": "同欣電",
+   "market": "上市",
+   "etf": false,
+   "close": 218.0,
+   "change": -6.0,
+   "pct": -2.68,
+   "volume": 10185807,
+   "value": 2299395713,
+   "ind": "半導體",
+   "avg": 923135440,
+   "ratio": 2.49
+  },
+  {
+   "code": "2468",
+   "name": "華經",
+   "market": "上市",
+   "etf": false,
+   "close": 68.9,
+   "change": -2.4,
+   "pct": -3.37,
+   "volume": 32580005,
+   "value": 2281557001,
+   "ind": "資訊服務",
+   "avg": 1247612648,
+   "ratio": 1.83
+  },
+  {
+   "code": "7717",
+   "name": "萊德光電-KY",
+   "market": "上櫃",
+   "etf": false,
+   "close": 688.0,
+   "change": 16.0,
+   "pct": 2.38,
+   "volume": 3120000,
+   "value": 2228862000,
+   "ind": "通信網路",
+   "avg": 438981566,
+   "ratio": 5.08,
+   "inst": [
+    812,
+    0,
+    4,
+    816
+   ]
+  },
+  {
+   "code": "3529",
+   "name": "力旺",
+   "market": "上櫃",
+   "etf": false,
+   "close": 2170.0,
+   "change": -85.0,
+   "pct": -3.77,
+   "volume": 961000,
+   "value": 2169800000,
+   "ind": "半導體",
+   "avg": 3099867500,
+   "ratio": 0.7,
+   "inst": [
+    -53,
+    36,
+    -45,
+    -62
+   ]
+  },
+  {
+   "code": "2379",
+   "name": "瑞昱",
+   "market": "上市",
+   "etf": false,
+   "close": 729.0,
+   "change": -1.0,
+   "pct": -0.14,
+   "volume": 2966850,
+   "value": 2157597593,
+   "ind": "半導體",
+   "avg": 2336247339,
+   "ratio": 0.92
+  },
+  {
+   "code": "3163",
+   "name": "波若威",
+   "market": "上櫃",
+   "etf": false,
+   "close": 401.0,
+   "change": -9.5,
+   "pct": -2.31,
+   "volume": 5231000,
+   "value": 2150962000,
+   "ind": "通信網路",
+   "avg": 1208750816,
+   "ratio": 1.78,
+   "inst": [
+    379,
+    1,
+    -4,
+    375
+   ]
+  },
+  {
+   "code": "6531",
+   "name": "愛普*",
+   "market": "上市",
+   "etf": false,
+   "close": 550.0,
+   "change": -26.0,
+   "pct": -4.51,
+   "volume": 3657054,
+   "value": 2083121345,
+   "ind": "半導體",
+   "avg": 3291285672,
+   "ratio": 0.63
+  },
+  {
+   "code": "3450",
+   "name": "聯鈞",
+   "market": "上市",
+   "etf": false,
+   "close": 305.0,
+   "change": -16.0,
+   "pct": -4.98,
+   "volume": 6502985,
+   "value": 2051357734,
+   "ind": "半導體",
+   "avg": 2963051310,
+   "ratio": 0.69
+  },
+  {
+   "code": "2376",
+   "name": "技嘉",
+   "market": "上市",
+   "etf": false,
+   "close": 265.5,
+   "change": -4.5,
+   "pct": -1.67,
+   "volume": 7627061,
+   "value": 2050234713,
+   "ind": "電腦及週邊",
+   "avg": 2176678669,
+   "ratio": 0.94
+  },
+  {
+   "code": "0056",
+   "name": "元大高股息",
+   "market": "上市",
+   "etf": true,
+   "close": 48.02,
+   "change": -0.94,
+   "pct": -1.92,
+   "volume": 41192502,
+   "value": 2001512951,
+   "ind": "ETF",
+   "avg": 3038779313,
+   "ratio": 0.66
+  },
+  {
+   "code": "3441",
+   "name": "聯一光",
+   "market": "上櫃",
+   "etf": false,
+   "close": 169.0,
+   "change": -13.5,
+   "pct": -7.4,
+   "volume": 11124000,
+   "value": 1994105500,
+   "ind": "光電",
+   "avg": 1820291983,
+   "ratio": 1.1,
+   "inst": [
+    505,
+    0,
+    22,
+    528
+   ]
+  },
+  {
+   "code": "6182",
+   "name": "合晶",
+   "market": "上櫃",
+   "etf": false,
+   "close": 70.7,
+   "change": -1.6,
+   "pct": -2.21,
+   "volume": 27608000,
+   "value": 1987463800,
+   "ind": "半導體",
+   "avg": 4858869611,
+   "ratio": 0.41,
+   "inst": [
+    -93,
+    6,
+    -452,
+    -539
+   ]
+  },
+  {
+   "code": "1560",
+   "name": "中砂",
+   "market": "上市",
+   "etf": false,
+   "close": 726.0,
+   "change": -34.0,
+   "pct": -4.47,
+   "volume": 2660296,
+   "value": 1971593847,
+   "ind": "電機機械",
+   "avg": 1569627292,
+   "ratio": 1.26
+  },
+  {
+   "code": "8039",
+   "name": "台虹",
+   "market": "上市",
+   "etf": false,
+   "close": 164.0,
+   "change": -5.0,
+   "pct": -2.96,
+   "volume": 11621638,
+   "value": 1962579903,
+   "ind": "電子零組件",
+   "avg": 6336972413,
+   "ratio": 0.31
+  },
+  {
+   "code": "6510",
+   "name": "精測",
+   "market": "上櫃",
+   "etf": false,
+   "close": 2700.0,
+   "change": -165.0,
+   "pct": -5.76,
+   "volume": 682000,
+   "value": 1949900000,
+   "ind": "半導體",
+   "avg": 2783684666,
+   "ratio": 0.7,
+   "inst": [
+    15,
+    -31,
+    -6,
+    -22
+   ]
+  },
+  {
+   "code": "2471",
+   "name": "資通",
+   "market": "上市",
+   "etf": false,
+   "close": 74.8,
+   "change": 2.4,
+   "pct": 3.31,
+   "volume": 26492154,
+   "value": 1947184767,
+   "ind": "資訊服務",
+   "avg": 257169148,
+   "ratio": 7.57
+  },
+  {
+   "code": "6456",
+   "name": "GIS-KY",
+   "market": "上市",
+   "etf": false,
+   "close": 70.0,
+   "change": 0.8,
+   "pct": 1.16,
+   "volume": 25767551,
+   "value": 1898085132,
+   "ind": "光電",
+   "avg": 2132370907,
+   "ratio": 0.89
+  },
+  {
+   "code": "2885",
+   "name": "元大金",
+   "market": "上市",
+   "etf": false,
+   "close": 65.8,
+   "change": 0.7,
+   "pct": 1.08,
+   "volume": 27689748,
+   "value": 1823974738,
+   "ind": "金融保險",
+   "avg": 1876782668,
+   "ratio": 0.97
+  },
+  {
+   "code": "7765",
+   "name": "中華資安",
+   "market": "上市",
+   "etf": false,
+   "close": 335.5,
+   "change": -2.5,
+   "pct": -0.74,
+   "volume": 5296596,
+   "value": 1771937448,
+   "ind": "數位雲端",
+   "avg": 266396338,
+   "ratio": 6.65
+  },
+  {
+   "code": "6199",
+   "name": "天品",
+   "market": "上櫃",
+   "etf": false,
+   "close": 175.0,
+   "change": 0.5,
+   "pct": 0.29,
+   "volume": 10028000,
+   "value": 1754576000,
+   "ind": "其他",
+   "avg": 1058195166,
+   "ratio": 1.66,
+   "inst": [
+    461,
+    0,
+    0,
+    461
+   ]
+  },
+  {
+   "code": "00918",
+   "name": "大華優利高填息30",
+   "market": "上市",
+   "etf": true,
+   "close": 30.47,
+   "change": -0.17,
+   "pct": -0.55,
+   "volume": 55692293,
+   "value": 1706912498,
+   "ind": "ETF",
+   "avg": 1744753232,
+   "ratio": 0.98
+  },
+  {
+   "code": "5289",
+   "name": "宜鼎",
+   "market": "上櫃",
+   "etf": false,
+   "close": 874.0,
+   "change": -14.0,
+   "pct": -1.58,
+   "volume": 1881000,
+   "value": 1686469000,
+   "ind": "電腦及週邊",
+   "avg": 1645663300,
+   "ratio": 1.02,
+   "inst": [
+    -12,
+    93,
+    -7,
+    75
+   ]
+  },
+  {
+   "code": "2485",
+   "name": "兆赫",
+   "market": "上市",
+   "etf": false,
+   "close": 36.25,
+   "change": 1.4,
+   "pct": 4.02,
+   "volume": 45017567,
+   "value": 1678454876,
+   "ind": "通信網路",
+   "avg": 171676210,
+   "ratio": 9.78
+  },
+  {
+   "code": "00991A",
+   "name": "主動復華未來50",
+   "market": "上市",
+   "etf": true,
+   "close": 13.16,
+   "change": -0.38,
+   "pct": -2.81,
+   "volume": 122597134,
+   "value": 1647674460,
+   "ind": "ETF",
+   "avg": 1617945590,
+   "ratio": 1.02
+  },
+  {
+   "code": "5347",
+   "name": "世界",
+   "market": "上櫃",
+   "etf": false,
+   "close": 124.0,
+   "change": -2.5,
+   "pct": -1.98,
+   "volume": 12713000,
+   "value": 1623625000,
+   "ind": "半導體",
+   "avg": 2352443908,
+   "ratio": 0.69,
+   "inst": [
+    3361,
+    -1663,
+    -86,
+    1613
+   ]
+  },
+  {
+   "code": "3260",
+   "name": "威剛",
+   "market": "上櫃",
+   "etf": false,
+   "close": 273.5,
+   "change": -12.5,
+   "pct": -4.37,
+   "volume": 5688000,
+   "value": 1605204000,
+   "ind": "半導體",
+   "avg": 2078307016,
+   "ratio": 0.77,
+   "inst": [
+    -324,
+    -7,
+    -89,
+    -421
+   ]
+  },
+  {
+   "code": "4991",
+   "name": "環宇-KY",
+   "market": "上櫃",
+   "etf": false,
+   "close": 283.5,
+   "change": -11.5,
+   "pct": -3.9,
+   "volume": 5407000,
+   "value": 1600685000,
+   "ind": "半導體",
+   "avg": 1611875400,
+   "ratio": 0.99,
+   "inst": [
+    958,
+    -4,
+    24,
+    977
+   ]
+  },
+  {
+   "code": "3293",
+   "name": "鈊象",
+   "market": "上櫃",
+   "etf": false,
+   "close": 817.0,
+   "change": -1.0,
+   "pct": -0.12,
+   "volume": 1959000,
+   "value": 1597127000,
+   "ind": "文化創意",
+   "avg": 1344679550,
+   "ratio": 1.19,
+   "inst": [
+    -15,
+    440,
+    -6,
+    420
+   ]
+  },
+  {
+   "code": "2618",
+   "name": "長榮航",
+   "market": "上市",
+   "etf": false,
+   "close": 46.85,
+   "change": -1.05,
+   "pct": -2.19,
+   "volume": 33414818,
+   "value": 1573921327,
+   "ind": "航運業",
+   "avg": 1106276311,
+   "ratio": 1.42
+  },
+  {
+   "code": "3363",
+   "name": "上詮",
+   "market": "上櫃",
+   "etf": false,
+   "close": 300.0,
+   "change": -15.0,
+   "pct": -4.76,
+   "volume": 4950000,
+   "value": 1541884500,
+   "ind": "通信網路",
+   "avg": 1797390550,
+   "ratio": 0.86,
+   "inst": [
+    -1151,
+    0,
+    -4,
+    -1155
+   ]
+  },
+  {
+   "code": "6257",
+   "name": "矽格",
+   "market": "上市",
+   "etf": false,
+   "close": 160.0,
+   "change": -1.5,
+   "pct": -0.93,
+   "volume": 9352174,
+   "value": 1540836031,
+   "ind": "半導體",
+   "avg": 2639478787,
+   "ratio": 0.58
+  },
+  {
+   "code": "2465",
+   "name": "麗臺",
+   "market": "上市",
+   "etf": false,
+   "close": 122.0,
+   "change": -3.0,
+   "pct": -2.4,
+   "volume": 12081368,
+   "value": 1520133713,
+   "ind": "電腦及週邊",
+   "avg": 824147426,
+   "ratio": 1.84
+  },
+  {
+   "code": "6443",
+   "name": "元晶",
+   "market": "上市",
+   "etf": false,
+   "close": 28.85,
+   "change": 2.6,
+   "pct": 9.9,
+   "volume": 53217829,
+   "value": 1516356463,
+   "ind": "光電",
+   "avg": 328534978,
+   "ratio": 4.62
+  },
+  {
+   "code": "4576",
+   "name": "大銀微系統",
+   "market": "上市",
+   "etf": false,
+   "close": 223.0,
+   "change": 13.0,
+   "pct": 6.19,
+   "volume": 6637753,
+   "value": 1503716972,
+   "ind": "電機機械",
+   "avg": 457518100,
+   "ratio": 3.29
+  },
+  {
+   "code": "3034",
+   "name": "聯詠",
+   "market": "上市",
+   "etf": false,
+   "close": 454.5,
+   "change": 4.5,
+   "pct": 1.0,
+   "volume": 3274996,
+   "value": 1483290898,
+   "ind": "半導體",
+   "avg": 1902573902,
+   "ratio": 0.78
+  },
+  {
+   "code": "2615",
+   "name": "萬海",
+   "market": "上市",
+   "etf": false,
+   "close": 105.0,
+   "change": 4.0,
+   "pct": 3.96,
+   "volume": 14365935,
+   "value": 1481344502,
+   "ind": "航運業",
+   "avg": 1824518294,
+   "ratio": 0.81
+  },
+  {
+   "code": "009816",
+   "name": "凱基台灣TOP50",
+   "market": "上市",
+   "etf": true,
+   "close": 14.27,
+   "change": -0.13,
+   "pct": -0.9,
+   "volume": 102262363,
+   "value": 1476462455,
+   "ind": "ETF",
+   "avg": 2441173902,
+   "ratio": 0.6
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "market": "上市",
+   "etf": false,
+   "close": 1220.0,
+   "change": 110.0,
+   "pct": 9.91,
+   "volume": 1206092,
+   "value": 1471432240,
+   "ind": "電機機械",
+   "avg": 5295450687,
+   "ratio": 0.28
+  },
+  {
+   "code": "2883",
+   "name": "凱基金",
+   "market": "上市",
+   "etf": false,
+   "close": 30.75,
+   "change": 0.05,
+   "pct": 0.16,
+   "volume": 47560021,
+   "value": 1452078392,
+   "ind": "金融保險",
+   "avg": 1740891990,
+   "ratio": 0.83
+  },
+  {
+   "code": "8099",
+   "name": "大世科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 186.5,
+   "change": 9.5,
+   "pct": 5.37,
+   "volume": 7574000,
+   "value": 1450874500,
+   "ind": "資訊服務",
+   "avg": 162724643,
+   "ratio": 8.92,
+   "inst": [
+    134,
+    0,
+    -15,
+    119
+   ]
+  },
+  {
+   "code": "6538",
+   "name": "倉和",
+   "market": "上櫃",
+   "etf": false,
+   "close": 227.5,
+   "change": -0.5,
+   "pct": -0.22,
+   "volume": 5995000,
+   "value": 1442377000,
+   "ind": "電子零組件",
+   "avg": 1025137258,
+   "ratio": 1.41,
+   "inst": [
+    248,
+    0,
+    -16,
+    232
+   ]
+  },
+  {
+   "code": "5475",
+   "name": "德宏",
+   "market": "上櫃",
+   "etf": false,
+   "close": 166.0,
+   "change": -7.5,
+   "pct": -4.32,
+   "volume": 8294000,
+   "value": 1441107500,
+   "ind": "電子零組件",
+   "avg": 1115287900,
+   "ratio": 1.29,
+   "inst": [
+    163,
+    0,
+    4,
+    167
+   ]
+  },
+  {
+   "code": "00403A",
+   "name": "主動統一升級50",
+   "market": "上市",
+   "etf": true,
+   "close": 8.32,
+   "change": -0.19,
+   "pct": -2.23,
+   "volume": 166190854,
+   "value": 1411299003,
+   "ind": "ETF",
+   "avg": 2307803997,
+   "ratio": 0.61
+  },
+  {
+   "code": "2404",
+   "name": "漢唐",
+   "market": "上市",
+   "etf": false,
+   "close": 966.0,
+   "change": -28.0,
+   "pct": -2.82,
+   "volume": 1390958,
+   "value": 1375194686,
+   "ind": "其他電子",
+   "avg": 1593781190,
+   "ratio": 0.86
+  },
+  {
+   "code": "3045",
+   "name": "台灣大",
+   "market": "上市",
+   "etf": false,
+   "close": 122.5,
+   "change": -1.0,
+   "pct": -0.81,
+   "volume": 11055326,
+   "value": 1365068497,
+   "ind": "通信網路",
+   "avg": 1198491216,
+   "ratio": 1.14
+  },
+  {
+   "code": "00878",
+   "name": "國泰永續高股息",
+   "market": "上市",
+   "etf": true,
+   "close": 29.54,
+   "change": -0.43,
+   "pct": -1.43,
+   "volume": 45196809,
+   "value": 1348284869,
+   "ind": "ETF",
+   "avg": 1961824723,
+   "ratio": 0.69
+  },
+  {
+   "code": "7610",
+   "name": "聯友金屬-創",
+   "market": "上市",
+   "etf": false,
+   "close": 850.0,
+   "change": -54.0,
+   "pct": -5.97,
+   "volume": 1482027,
+   "value": 1340195829,
+   "ind": "綠能環保",
+   "avg": 1152735306,
+   "ratio": 1.16
+  },
+  {
+   "code": "2413",
+   "name": "環科",
+   "market": "上市",
+   "etf": false,
+   "close": 58.6,
+   "change": -1.0,
+   "pct": -1.68,
+   "volume": 22031741,
+   "value": 1326297177,
+   "ind": "電子零組件",
+   "avg": 356985657,
+   "ratio": 3.72
+  },
+  {
+   "code": "6239",
+   "name": "力成",
+   "market": "上市",
+   "etf": false,
+   "close": 215.5,
+   "change": -5.5,
+   "pct": -2.49,
+   "volume": 6003895,
+   "value": 1325257852,
+   "ind": "半導體",
+   "avg": 3211035926,
+   "ratio": 0.41
+  },
+  {
+   "code": "5351",
+   "name": "鈺創",
+   "market": "上櫃",
+   "etf": false,
+   "close": 94.1,
+   "change": -1.2,
+   "pct": -1.26,
+   "volume": 13089000,
+   "value": 1267933000,
+   "ind": "半導體",
+   "avg": 1025625663,
+   "ratio": 1.24,
+   "inst": [
+    407,
+    3,
+    -25,
+    385
+   ]
+  },
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "market": "上市",
+   "etf": false,
+   "close": 385.0,
+   "change": -2.0,
+   "pct": -0.52,
+   "volume": 3205058,
+   "value": 1242737420,
+   "ind": "紡織纖維",
+   "avg": 693478100,
+   "ratio": 1.79
+  },
+  {
+   "code": "00992A",
+   "name": "主動群益科技創新",
+   "market": "上市",
+   "etf": true,
+   "close": 13.3,
+   "change": -0.44,
+   "pct": -3.2,
+   "volume": 87987821,
+   "value": 1210849500,
+   "ind": "ETF",
+   "avg": 993806319,
+   "ratio": 1.22
+  },
+  {
+   "code": "3693",
+   "name": "營邦",
+   "market": "上櫃",
+   "etf": false,
+   "close": 501.0,
+   "change": -39.0,
+   "pct": -7.22,
+   "volume": 2239000,
+   "value": 1159217000,
+   "ind": "電腦及週邊",
+   "avg": 1266374891,
+   "ratio": 0.92,
+   "inst": [
+    -242,
+    136,
+    -19,
+    -125
+   ]
+  },
+  {
+   "code": "00830",
+   "name": "國泰費城半導體",
+   "market": "上市",
+   "etf": true,
+   "close": 69.85,
+   "change": 0.5,
+   "pct": 0.72,
+   "volume": 15865734,
+   "value": 1115917990,
+   "ind": "ETF",
+   "avg": 922513391,
+   "ratio": 1.21
+  },
+  {
+   "code": "00662",
+   "name": "富邦NASDAQ",
+   "market": "上市",
+   "etf": true,
+   "close": 23.02,
+   "change": 0.12,
+   "pct": 0.52,
+   "volume": 40378370,
+   "value": 931840575,
+   "ind": "ETF",
+   "avg": 550728925,
+   "ratio": 1.69
+  },
+  {
+   "code": "4971",
+   "name": "IET-KY",
+   "market": "上櫃",
+   "etf": false,
+   "close": 327.0,
+   "change": -26.0,
+   "pct": -7.37,
+   "volume": 2679000,
+   "value": 925570000,
+   "ind": "半導體",
+   "avg": 919567466,
+   "ratio": 1.01,
+   "inst": [
+    -70,
+    0,
+    -16,
+    -86
+   ]
+  },
+  {
+   "code": "0052",
+   "name": "富邦科技",
+   "market": "上市",
+   "etf": true,
+   "close": 56.7,
+   "change": -0.35,
+   "pct": -0.61,
+   "volume": 15521130,
+   "value": 887284915,
+   "ind": "ETF",
+   "avg": 1357170027,
+   "ratio": 0.65
+  },
+  {
+   "code": "6190",
+   "name": "萬泰科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 72.0,
+   "change": -1.0,
+   "pct": -1.37,
+   "volume": 12102000,
+   "value": 882965800,
+   "ind": "通信網路",
+   "avg": 214177911,
+   "ratio": 4.12,
+   "inst": [
+    380,
+    0,
+    -33,
+    347
+   ]
+  },
+  {
+   "code": "5483",
+   "name": "中美晶",
+   "market": "上櫃",
+   "etf": false,
+   "close": 148.5,
+   "change": -5.5,
+   "pct": -3.57,
+   "volume": 5775000,
+   "value": 877145000,
+   "ind": "半導體",
+   "avg": 2507107866,
+   "ratio": 0.35,
+   "inst": [
+    -50,
+    14,
+    -193,
+    -230
+   ]
+  },
+  {
+   "code": "6690",
+   "name": "安碁資訊",
+   "market": "上櫃",
+   "etf": false,
+   "close": 232.0,
+   "change": 4.5,
+   "pct": 1.98,
+   "volume": 3693000,
+   "value": 872064000,
+   "ind": "數位雲端",
+   "avg": 129062891,
+   "ratio": 6.76,
+   "inst": [
+    -312,
+    0,
+    32,
+    -280
+   ]
+  },
+  {
+   "code": "00663L",
+   "name": "國泰臺灣加權正2",
+   "market": "上市",
+   "etf": true,
+   "close": 78.0,
+   "change": -1.45,
+   "pct": -1.83,
+   "volume": 10878329,
+   "value": 867010888,
+   "ind": "ETF",
+   "avg": 810512430,
+   "ratio": 1.07
+  },
+  {
+   "code": "00929",
+   "name": "復華台灣科技優息",
+   "market": "上市",
+   "etf": true,
+   "close": 23.37,
+   "change": -0.35,
+   "pct": -1.48,
+   "volume": 36228976,
+   "value": 855738172,
+   "ind": "ETF",
+   "avg": 1243146065,
+   "ratio": 0.69
+  },
+  {
+   "code": "8042",
+   "name": "金山電",
+   "market": "上櫃",
+   "etf": false,
+   "close": 89.3,
+   "change": -4.2,
+   "pct": -4.49,
+   "volume": 9099000,
+   "value": 854733600,
+   "ind": "電子零組件",
+   "avg": 1506145195,
+   "ratio": 0.57,
+   "inst": [
+    -955,
+    0,
+    -98,
+    -1054
+   ]
+  },
+  {
+   "code": "6290",
+   "name": "良維",
+   "market": "上櫃",
+   "etf": false,
+   "close": 179.5,
+   "change": -1.5,
+   "pct": -0.83,
+   "volume": 4635000,
+   "value": 837841000,
+   "ind": "電子零組件",
+   "avg": 842160333,
+   "ratio": 0.99,
+   "inst": [
+    -1224,
+    1,
+    -40,
+    -1263
+   ]
+  },
+  {
+   "code": "6683",
+   "name": "雍智科技",
+   "market": "上櫃",
+   "etf": false,
+   "close": 790.0,
+   "change": -52.0,
+   "pct": -6.18,
+   "volume": 1014000,
+   "value": 831672000,
+   "ind": "半導體",
+   "avg": 1197407183,
+   "ratio": 0.69,
+   "inst": [
+    -180,
+    -1,
+    -6,
+    -187
+   ]
+  },
+  {
+   "code": "2221",
+   "name": "大甲",
+   "market": "上櫃",
+   "etf": false,
+   "close": 126.0,
+   "change": -7.0,
+   "pct": -5.26,
+   "volume": 6226000,
+   "value": 819273500,
+   "ind": "其他",
+   "avg": 720246498,
+   "ratio": 1.14,
+   "inst": [
+    -376,
+    0,
+    -17,
+    -393
+   ]
+  },
+  {
+   "code": "4749",
+   "name": "新應材",
+   "market": "上櫃",
+   "etf": false,
+   "close": 681.0,
+   "change": -28.0,
+   "pct": -3.95,
+   "volume": 1107000,
+   "value": 769316000,
+   "ind": "半導體",
+   "avg": 484973533,
+   "ratio": 1.59,
+   "inst": [
+    -51,
+    0,
+    -36,
+    -86
+   ]
+  },
+  {
+   "code": "3691",
+   "name": "碩禾",
+   "market": "上櫃",
+   "etf": false,
+   "close": 127.0,
+   "change": -6.5,
+   "pct": -4.87,
+   "volume": 5685000,
+   "value": 741375000,
+   "ind": "光電",
+   "avg": 326992076,
+   "ratio": 2.27,
+   "inst": [
+    -246,
+    0,
+    -620,
+    -867
+   ]
+  },
+  {
+   "code": "3624",
+   "name": "光頡",
+   "market": "上櫃",
+   "etf": false,
+   "close": 100.0,
+   "change": -6.0,
+   "pct": -5.66,
+   "volume": 7016000,
+   "value": 736243400,
+   "ind": "電子零組件",
+   "avg": 2234977860,
+   "ratio": 0.33,
+   "inst": [
+    -349,
+    0,
+    -109,
+    -458
+   ]
+  },
+  {
+   "code": "3265",
+   "name": "台星科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 130.0,
+   "change": -11.0,
+   "pct": -7.8,
+   "volume": 5396000,
+   "value": 733376500,
+   "ind": "半導體",
+   "avg": 525302595,
+   "ratio": 1.4,
+   "inst": [
+    -363,
+    0,
+    -49,
+    -412
+   ]
+  },
+  {
+   "code": "009828",
+   "name": "中信台日韓PCB",
+   "market": "上市",
+   "etf": true,
+   "close": 7.41,
+   "change": -0.15,
+   "pct": -1.98,
+   "volume": 95004364,
+   "value": 722272589,
+   "ind": "ETF",
+   "avg": 631637501,
+   "ratio": 1.14
+  },
+  {
+   "code": "6870",
+   "name": "騰雲",
+   "market": "上櫃",
+   "etf": false,
+   "close": 606.0,
+   "change": 55.0,
+   "pct": 9.98,
+   "volume": 1197000,
+   "value": 717162000,
+   "ind": "數位雲端",
+   "avg": 110227425,
+   "ratio": 6.51,
+   "inst": [
+    333,
+    0,
+    14,
+    347
+   ]
+  },
+  {
+   "code": "6217",
+   "name": "中探針",
+   "market": "上櫃",
+   "etf": false,
+   "close": 102.0,
+   "change": -8.0,
+   "pct": -7.27,
+   "volume": 6534000,
+   "value": 704642000,
+   "ind": "電子零組件",
+   "avg": 911422655,
+   "ratio": 0.77,
+   "inst": [
+    -945,
+    0,
+    -21,
+    -966
+   ]
+  },
+  {
+   "code": "00881",
+   "name": "國泰台灣科技龍頭",
+   "market": "上市",
+   "etf": true,
+   "close": 42.8,
+   "change": -0.6,
+   "pct": -1.38,
+   "volume": 14862832,
+   "value": 647111740,
+   "ind": "ETF",
+   "avg": 957598656,
+   "ratio": 0.68
+  },
+  {
+   "code": "00675L",
+   "name": "富邦臺灣加權正2",
+   "market": "上市",
+   "etf": true,
+   "close": 234.0,
+   "change": -4.0,
+   "pct": -1.68,
+   "volume": 2616680,
+   "value": 624372710,
+   "ind": "ETF",
+   "avg": 627298375,
+   "ratio": 1.0
+  },
+  {
+   "code": "1785",
+   "name": "光洋科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 83.7,
+   "change": -3.2,
+   "pct": -3.68,
+   "volume": 7240000,
+   "value": 618393400,
+   "ind": "其他電子",
+   "avg": 688285416,
+   "ratio": 0.9,
+   "inst": [
+    -685,
+    6,
+    2,
+    -678
+   ]
+  },
+  {
+   "code": "00896",
+   "name": "中信綠能及電動車",
+   "market": "上市",
+   "etf": true,
+   "close": 23.19,
+   "change": -0.71,
+   "pct": -2.97,
+   "volume": 25578324,
+   "value": 610809494,
+   "ind": "ETF",
+   "avg": 179644471,
+   "ratio": 3.4
+  },
+  {
+   "code": "3234",
+   "name": "光環",
+   "market": "上櫃",
+   "etf": false,
+   "close": 123.0,
+   "change": 2.0,
+   "pct": 1.65,
+   "volume": 4422000,
+   "value": 560891000,
+   "ind": "通信網路",
+   "avg": 463060170,
+   "ratio": 1.21,
+   "inst": [
+    -665,
+    0,
+    0,
+    -665
+   ]
+  },
+  {
+   "code": "8227",
+   "name": "巨有科技",
+   "market": "上櫃",
+   "etf": false,
+   "close": 209.0,
+   "change": -10.5,
+   "pct": -4.78,
+   "volume": 2565000,
+   "value": 557353500,
+   "ind": "半導體",
+   "avg": 796512541,
+   "ratio": 0.7,
+   "inst": [
+    24,
+    0,
+    -36,
+    -12
+   ]
+  },
+  {
+   "code": "8415",
+   "name": "大國鋼",
+   "market": "上櫃",
+   "etf": false,
+   "close": 49.7,
+   "change": 4.5,
+   "pct": 9.96,
+   "volume": 11101000,
+   "value": 531778600,
+   "ind": "鋼鐵工業",
+   "avg": 54588676,
+   "ratio": 9.74,
+   "inst": [
+    -545,
+    898,
+    -277,
+    76
+   ]
+  },
+  {
+   "code": "00982A",
+   "name": "主動群益台灣強棒",
+   "market": "上市",
+   "etf": true,
+   "close": 16.99,
+   "change": -0.51,
+   "pct": -2.91,
+   "volume": 29592138,
+   "value": 519439138,
+   "ind": "ETF",
+   "avg": 592176083,
+   "ratio": 0.88
+  },
+  {
+   "code": "6148",
+   "name": "驊宏資",
+   "market": "上櫃",
+   "etf": false,
+   "close": 47.65,
+   "change": -2.75,
+   "pct": -5.46,
+   "volume": 10417000,
+   "value": 517725050,
+   "ind": "資訊服務",
+   "avg": 548527401,
+   "ratio": 0.94,
+   "inst": [
+    141,
+    0,
+    0,
+    141
+   ]
+  },
+  {
+   "code": "7856",
+   "name": "漢測",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1880.0,
+   "change": 115.0,
+   "pct": 6.52,
+   "volume": 274000,
+   "value": 513200000,
+   "ind": "半導體",
+   "avg": 1546755666,
+   "ratio": 0.33,
+   "inst": [
+    53,
+    0,
+    -3,
+    50
+   ]
+  },
+  {
+   "code": "00927",
+   "name": "群益半導體收益",
+   "market": "上市",
+   "etf": true,
+   "close": 29.84,
+   "change": -0.68,
+   "pct": -2.23,
+   "volume": 16679979,
+   "value": 505413821,
+   "ind": "ETF",
+   "avg": 1306530919,
+   "ratio": 0.39
+  },
+  {
+   "code": "006208",
+   "name": "富邦台50",
+   "market": "上市",
+   "etf": true,
+   "close": 219.5,
+   "change": -0.8,
+   "pct": -0.36,
+   "volume": 2241880,
+   "value": 495393251,
+   "ind": "ETF",
+   "avg": 1146947369,
+   "ratio": 0.43
+  },
+  {
+   "code": "8155",
+   "name": "博智",
+   "market": "上櫃",
+   "etf": false,
+   "close": 246.5,
+   "change": -4.5,
+   "pct": -1.79,
+   "volume": 1969000,
+   "value": 491541500,
+   "ind": "電子零組件",
+   "avg": 199936216,
+   "ratio": 2.46,
+   "inst": [
+    106,
+    0,
+    32,
+    137
+   ]
+  },
+  {
+   "code": "1569",
+   "name": "濱川",
+   "market": "上櫃",
+   "etf": false,
+   "close": 81.8,
+   "change": -2.8,
+   "pct": -3.31,
+   "volume": 5832000,
+   "value": 491306100,
+   "ind": "電腦及週邊",
+   "avg": 681159233,
+   "ratio": 0.72,
+   "inst": [
+    243,
+    0,
+    -6,
+    236
+   ]
+  },
+  {
+   "code": "00935",
+   "name": "野村臺灣新科技50",
+   "market": "上市",
+   "etf": true,
+   "close": 47.86,
+   "change": -1.19,
+   "pct": -2.43,
+   "volume": 9898026,
+   "value": 484026832,
+   "ind": "ETF",
+   "avg": 796478743,
+   "ratio": 0.61
+  },
+  {
+   "code": "3131",
+   "name": "弘塑",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1635.0,
+   "change": -85.0,
+   "pct": -4.94,
+   "volume": 286000,
+   "value": 481985000,
+   "ind": "半導體",
+   "avg": 716308250,
+   "ratio": 0.67,
+   "inst": [
+    -11,
+    1,
+    -5,
+    -15
+   ]
+  },
+  {
+   "code": "6140",
+   "name": "訊達",
+   "market": "上櫃",
+   "etf": false,
+   "close": 38.25,
+   "change": 3.45,
+   "pct": 9.91,
+   "volume": 12861000,
+   "value": 461165350,
+   "ind": "資訊服務",
+   "avg": 43587072,
+   "ratio": 10.58,
+   "inst": [
+    -459,
+    0,
+    0,
+    -459
+   ]
+  },
+  {
+   "code": "4533",
+   "name": "協易機",
+   "market": "上櫃",
+   "etf": false,
+   "close": 33.55,
+   "change": 3.05,
+   "pct": 10.0,
+   "volume": 13448000,
+   "value": 450920150,
+   "ind": "電機機械",
+   "avg": 86027321,
+   "ratio": 5.24,
+   "inst": [
+    2516,
+    0,
+    32,
+    2548
+   ]
+  },
+  {
+   "code": "3211",
+   "name": "順達",
+   "market": "上櫃",
+   "etf": false,
+   "close": 198.0,
+   "change": -8.5,
+   "pct": -4.12,
+   "volume": 2204000,
+   "value": 447754500,
+   "ind": "電腦及週邊",
+   "avg": 1064331041,
+   "ratio": 0.42,
+   "inst": [
+    -309,
+    1,
+    -26,
+    -334
+   ]
+  },
+  {
+   "code": "00947",
+   "name": "台新臺灣IC設計",
+   "market": "上市",
+   "etf": true,
+   "close": 28.6,
+   "change": -1.22,
+   "pct": -4.09,
+   "volume": 15117838,
+   "value": 446208309,
+   "ind": "ETF",
+   "avg": 404133168,
+   "ratio": 1.1
+  },
+  {
+   "code": "5457",
+   "name": "宣德",
+   "market": "上櫃",
+   "etf": false,
+   "close": 32.7,
+   "change": 2.95,
+   "pct": 9.92,
+   "volume": 14350000,
+   "value": 445563100,
+   "ind": "電子零組件",
+   "avg": 44380846,
+   "ratio": 10.04,
+   "inst": [
+    2337,
+    0,
+    117,
+    2454
+   ]
+  },
+  {
+   "code": "7767",
+   "name": "仁大資訊",
+   "market": "上櫃",
+   "etf": false,
+   "close": 66.2,
+   "change": 1.3,
+   "pct": 2.0,
+   "volume": 6629000,
+   "value": 443797900,
+   "ind": "資訊服務",
+   "avg": 37763733,
+   "ratio": 11.75,
+   "inst": [
+    -104,
+    0,
+    -1,
+    -105
+   ]
+  },
+  {
+   "code": "5340",
+   "name": "建榮",
+   "market": "上櫃",
+   "etf": false,
+   "close": 76.7,
+   "change": -3.4,
+   "pct": -4.24,
+   "volume": 5440000,
+   "value": 431612200,
+   "ind": "電子零組件",
+   "avg": 679397506,
+   "ratio": 0.64,
+   "inst": [
+    -715,
+    0,
+    -4,
+    -719
+   ]
+  },
+  {
+   "code": "00400A",
+   "name": "主動國泰動能高息",
+   "market": "上市",
+   "etf": true,
+   "close": 11.71,
+   "change": -0.41,
+   "pct": -3.38,
+   "volume": 35725512,
+   "value": 429490988,
+   "ind": "ETF",
+   "avg": 632454044,
+   "ratio": 0.68
+  },
+  {
+   "code": "7828",
+   "name": "創新服務",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1390.0,
+   "change": -55.0,
+   "pct": -3.81,
+   "volume": 299000,
+   "value": 425915000,
+   "ind": "半導體",
+   "avg": 369781583,
+   "ratio": 1.15,
+   "inst": [
+    4,
+    0,
+    -3,
+    1
+   ]
+  },
+  {
+   "code": "00891",
+   "name": "中信關鍵半導體",
+   "market": "上市",
+   "etf": true,
+   "close": 29.14,
+   "change": -0.38,
+   "pct": -1.29,
+   "volume": 14367316,
+   "value": 423993240,
+   "ind": "ETF",
+   "avg": 784982561,
+   "ratio": 0.54
+  },
+  {
+   "code": "5314",
+   "name": "世紀*",
+   "market": "上櫃",
+   "etf": false,
+   "close": 21.25,
+   "change": -0.45,
+   "pct": -2.07,
+   "volume": 19929000,
+   "value": 421346200,
+   "ind": "其他",
+   "avg": 750697887,
+   "ratio": 0.56,
+   "inst": [
+    -435,
+    0,
+    -319,
+    -754
+   ]
+  },
+  {
+   "code": "5536",
+   "name": "聖暉*",
+   "market": "上櫃",
+   "etf": false,
+   "close": 674.0,
+   "change": -18.0,
+   "pct": -2.6,
+   "volume": 596000,
+   "value": 413653000,
+   "ind": "其他電子",
+   "avg": 851135366,
+   "ratio": 0.49,
+   "inst": [
+    -57,
+    66,
+    -5,
+    3
+   ]
+  },
+  {
+   "code": "00922",
+   "name": "國泰台灣領袖50",
+   "market": "上市",
+   "etf": true,
+   "close": 35.03,
+   "change": -0.55,
+   "pct": -1.55,
+   "volume": 11416084,
+   "value": 403514286,
+   "ind": "ETF",
+   "avg": 504561390,
+   "ratio": 0.8
+  },
+  {
+   "code": "6121",
+   "name": "新普",
+   "market": "上櫃",
+   "etf": false,
+   "close": 283.0,
+   "change": -5.0,
+   "pct": -1.74,
+   "volume": 1421000,
+   "value": 402264000,
+   "ind": "電腦及週邊",
+   "avg": 245066158,
+   "ratio": 1.64,
+   "inst": [
+    -799,
+    366,
+    2,
+    -430
+   ]
+  },
+  {
+   "code": "00953B",
+   "name": "群益優選非投等債",
+   "market": "上市",
+   "etf": true,
+   "close": 9.66,
+   "change": 0.01,
+   "pct": 0.1,
+   "volume": 40427991,
+   "value": 389898084,
+   "ind": "ETF",
+   "avg": 362465279,
+   "ratio": 1.08
+  },
+  {
+   "code": "3680",
+   "name": "家登",
+   "market": "上櫃",
+   "etf": false,
+   "close": 384.0,
+   "change": -12.5,
+   "pct": -3.15,
+   "volume": 969000,
+   "value": 384833000,
+   "ind": "半導體",
+   "avg": 648722283,
+   "ratio": 0.59,
+   "inst": [
+    -58,
+    2,
+    -23,
+    -79
+   ]
+  },
+  {
+   "code": "3498",
+   "name": "陽程",
+   "market": "上櫃",
+   "etf": false,
+   "close": 158.0,
+   "change": -3.0,
+   "pct": -1.86,
+   "volume": 2342000,
+   "value": 382029500,
+   "ind": "其他電子",
+   "avg": 794623808,
+   "ratio": 0.48,
+   "inst": [
+    58,
+    0,
+    0,
+    59
+   ]
+  },
+  {
+   "code": "7734",
+   "name": "印能科技",
+   "market": "上櫃",
+   "etf": false,
+   "close": 1625.0,
+   "change": -65.0,
+   "pct": -3.85,
+   "volume": 220000,
+   "value": 368645000,
+   "ind": "半導體",
+   "avg": 491949583,
+   "ratio": 0.75,
+   "inst": [
+    10,
+    0,
+    -1,
+    9
+   ]
+  },
+  {
+   "code": "00937B",
+   "name": "群益ESG投等債20+",
+   "market": "上櫃",
+   "etf": true,
+   "close": 14.15,
+   "change": -0.05,
+   "pct": -0.35,
+   "volume": 25893000,
+   "value": 366133320,
+   "ind": "ETF",
+   "avg": 808381058,
+   "ratio": 0.45,
+   "inst": [
+    942,
+    0,
+    -1453,
+    -511
+   ]
+  },
+  {
+   "code": "00405A",
+   "name": "主動富邦台灣龍耀",
+   "market": "上市",
+   "etf": true,
+   "close": 6.77,
+   "change": -0.18,
+   "pct": -2.59,
+   "volume": 51855956,
+   "value": 359667999,
+   "ind": "ETF",
+   "avg": 566957518,
+   "ratio": 0.63
+  },
+  {
+   "code": "8932",
+   "name": "智通*",
+   "market": "上櫃",
+   "etf": false,
+   "close": 53.5,
+   "change": 0.6,
+   "pct": 1.13,
+   "volume": 6867000,
+   "value": 352619700,
+   "ind": "數位雲端",
+   "avg": 164073745,
+   "ratio": 2.15,
+   "inst": [
+    -880,
+    3,
+    -383,
+    -1260
+   ]
+  },
+  {
+   "code": "6727",
+   "name": "亞泰金屬",
+   "market": "上櫃",
+   "etf": false,
+   "close": 297.5,
+   "change": -13.5,
+   "pct": -4.34,
+   "volume": 1124000,
+   "value": 347319000,
+   "ind": "電子零組件",
+   "avg": 628278133,
+   "ratio": 0.55,
+   "inst": [
+    -265,
+    0,
+    -6,
+    -271
+   ]
+  },
+  {
+   "code": "5386",
+   "name": "青雲",
+   "market": "上櫃",
+   "etf": false,
+   "close": 141.5,
+   "change": -13.5,
+   "pct": -8.71,
+   "volume": 2214000,
+   "value": 332928000,
+   "ind": "電腦及週邊",
+   "avg": 247860016,
+   "ratio": 1.34,
+   "inst": [
+    -497,
+    0,
+    -3,
+    -499
+   ]
+  },
+  {
+   "code": "4931",
+   "name": "新盛力",
+   "market": "上櫃",
+   "etf": false,
+   "close": 149.0,
+   "change": -8.0,
+   "pct": -5.1,
+   "volume": 2134000,
+   "value": 331584000,
+   "ind": "電腦及週邊",
+   "avg": 637005975,
+   "ratio": 0.52,
+   "inst": [
+    -215,
+    0,
+    -47,
+    -262
+   ]
+  },
+  {
+   "code": "4966",
+   "name": "譜瑞-KY",
+   "market": "上櫃",
+   "etf": false,
+   "close": 387.0,
+   "change": -1.5,
+   "pct": -0.39,
+   "volume": 830000,
+   "value": 321911500,
+   "ind": "半導體",
+   "avg": 302287783,
+   "ratio": 1.06,
+   "inst": [
+    -133,
+    9,
+    -15,
+    -138
+   ]
+  },
+  {
+   "code": "6221",
+   "name": "晉泰",
+   "market": "上櫃",
+   "etf": false,
+   "close": 38.8,
+   "change": 2.2,
+   "pct": 6.01,
+   "volume": 8357000,
+   "value": 320838150,
+   "ind": "資訊服務",
+   "avg": 186187532,
+   "ratio": 1.72,
+   "inst": [
+    22,
+    0,
+    34,
+    56
+   ]
+  },
+  {
+   "code": "8086",
+   "name": "宏捷科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 93.0,
+   "change": -2.1,
+   "pct": -2.21,
+   "volume": 3275000,
+   "value": 315331400,
+   "ind": "半導體",
+   "avg": 746854263,
+   "ratio": 0.42,
+   "inst": [
+    -148,
+    0,
+    -20,
+    -167
+   ]
+  },
+  {
+   "code": "00757",
+   "name": "統一FANG+",
+   "market": "上市",
+   "etf": true,
+   "close": 130.95,
+   "change": 0.75,
+   "pct": 0.58,
+   "volume": 2368094,
+   "value": 310898574,
+   "ind": "ETF",
+   "avg": 150087968,
+   "ratio": 2.07
+  },
+  {
+   "code": "6150",
+   "name": "撼訊",
+   "market": "上櫃",
+   "etf": false,
+   "close": 80.9,
+   "change": 0.8,
+   "pct": 1.0,
+   "volume": 3762000,
+   "value": 309861900,
+   "ind": "電腦及週邊",
+   "avg": 93433916,
+   "ratio": 3.32,
+   "inst": [
+    -44,
+    0,
+    5,
+    -39
+   ]
+  },
+  {
+   "code": "7751",
+   "name": "竑騰",
+   "market": "上櫃",
+   "etf": false,
+   "close": 978.0,
+   "change": -8.0,
+   "pct": -0.81,
+   "volume": 303000,
+   "value": 297134000,
+   "ind": "半導體",
+   "avg": 295584433,
+   "ratio": 1.01,
+   "inst": [
+    30,
+    4,
+    -3,
+    31
+   ]
+  },
+  {
+   "code": "00892",
+   "name": "富邦台灣半導體",
+   "market": "上市",
+   "etf": true,
+   "close": 29.78,
+   "change": -0.65,
+   "pct": -2.14,
+   "volume": 9278972,
+   "value": 281719379,
+   "ind": "ETF",
+   "avg": 297724611,
+   "ratio": 0.95
+  },
+  {
+   "code": "00418A",
+   "name": "主動復華台灣新星",
+   "market": "上市",
+   "etf": true,
+   "close": 9.07,
+   "change": -0.31,
+   "pct": -3.3,
+   "volume": 29718099,
+   "value": 277173464,
+   "ind": "ETF",
+   "avg": 641381413,
+   "ratio": 0.43
+  },
+  {
+   "code": "00708L",
+   "name": "期元大S&P黃金正2",
+   "market": "上市",
+   "etf": true,
+   "close": 52.75,
+   "change": -0.75,
+   "pct": -1.4,
+   "volume": 4986912,
+   "value": 259429638,
+   "ind": "ETF",
+   "avg": 320073010,
+   "ratio": 0.81
+  },
+  {
+   "code": "3221",
+   "name": "台嘉碩",
+   "market": "上櫃",
+   "etf": false,
+   "close": 41.1,
+   "change": 1.2,
+   "pct": 3.01,
+   "volume": 6167000,
+   "value": 256451800,
+   "ind": "通信網路",
+   "avg": 108393468,
+   "ratio": 2.37,
+   "inst": [
+    -575,
+    0,
+    99,
+    -476
+   ]
+  },
+  {
+   "code": "3455",
+   "name": "由田",
+   "market": "上櫃",
+   "etf": false,
+   "close": 146.0,
+   "change": -6.5,
+   "pct": -4.26,
+   "volume": 1654000,
+   "value": 249142500,
+   "ind": "光電",
+   "avg": 545943775,
+   "ratio": 0.46,
+   "inst": [
+    -200,
+    -3,
+    -11,
+    -214
+   ]
+  },
+  {
+   "code": "4174",
+   "name": "浩鼎",
+   "market": "上櫃",
+   "etf": false,
+   "close": 64.8,
+   "change": -7.2,
+   "pct": -10.0,
+   "volume": 3602000,
+   "value": 241433600,
+   "ind": "生技醫療",
+   "avg": 67063242,
+   "ratio": 3.6,
+   "inst": [
+    -895,
+    500,
+    0,
+    -395
+   ]
+  },
+  {
+   "code": "00679B",
+   "name": "元大美債20年",
+   "market": "上櫃",
+   "etf": true,
+   "close": 26.04,
+   "change": -0.19,
+   "pct": -0.72,
+   "volume": 9181000,
+   "value": 239044310,
+   "ind": "ETF",
+   "avg": 681031781,
+   "ratio": 0.35,
+   "inst": [
+    -226,
+    0,
+    2366,
+    2140
+   ]
+  },
+  {
+   "code": "00407A",
+   "name": "主動凱基台灣",
+   "market": "上市",
+   "etf": true,
+   "close": 7.66,
+   "change": -0.25,
+   "pct": -3.16,
+   "volume": 29872535,
+   "value": 236578427,
+   "ind": "ETF",
+   "avg": 411854993,
+   "ratio": 0.57
+  },
+  {
+   "code": "00415A",
+   "name": "主動群益核心50",
+   "market": "上市",
+   "etf": true,
+   "close": 7.37,
+   "change": -0.19,
+   "pct": -2.51,
+   "volume": 30914082,
+   "value": 235623449,
+   "ind": "ETF",
+   "avg": 394375362,
+   "ratio": 0.6
+  },
+  {
+   "code": "6207",
+   "name": "雷科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 87.5,
+   "change": -1.2,
+   "pct": -1.35,
+   "volume": 2622000,
+   "value": 235049100,
+   "ind": "電子零組件",
+   "avg": 854191405,
+   "ratio": 0.28,
+   "inst": [
+    16,
+    0,
+    -39,
+    -24
+   ]
+  },
+  {
+   "code": "3147",
+   "name": "大綜",
+   "market": "上櫃",
+   "etf": false,
+   "close": 284.0,
+   "change": -9.5,
+   "pct": -3.24,
+   "volume": 797000,
+   "value": 234650500,
+   "ind": "資訊服務",
+   "avg": 380074450,
+   "ratio": 0.62,
+   "inst": [
+    5,
+    0,
+    -21,
+    -16
+   ]
+  },
+  {
+   "code": "00713",
+   "name": "元大台灣高息低波",
+   "market": "上市",
+   "etf": true,
+   "close": 59.7,
+   "change": -0.35,
+   "pct": -0.58,
+   "volume": 3909681,
+   "value": 234084721,
+   "ind": "ETF",
+   "avg": 381448943,
+   "ratio": 0.61
+  },
+  {
+   "code": "00637L",
+   "name": "元大滬深300正2",
+   "market": "上市",
+   "etf": true,
+   "close": 16.93,
+   "change": 0.01,
+   "pct": 0.06,
+   "volume": 13742991,
+   "value": 231827901,
+   "ind": "ETF",
+   "avg": 320728669,
+   "ratio": 0.72
+  },
+  {
+   "code": "4542",
+   "name": "科嶠",
+   "market": "上櫃",
+   "etf": false,
+   "close": 175.5,
+   "change": -10.0,
+   "pct": -5.39,
+   "volume": 1264000,
+   "value": 231567000,
+   "ind": "電子零組件",
+   "avg": 331016525,
+   "ratio": 0.7,
+   "inst": [
+    -169,
+    0,
+    -5,
+    -174
+   ]
+  },
+  {
+   "code": "00764B",
+   "name": "群益25年美債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 27.32,
+   "change": -0.2,
+   "pct": -0.73,
+   "volume": 8423000,
+   "value": 230115850,
+   "ind": "ETF",
+   "avg": 163210341,
+   "ratio": 1.41,
+   "inst": [
+    63,
+    0,
+    -128,
+    -65
+   ]
+  },
+  {
+   "code": "00687B",
+   "name": "國泰20年美債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 27.35,
+   "change": -0.21,
+   "pct": -0.76,
+   "volume": 8374000,
+   "value": 229021610,
+   "ind": "ETF",
+   "avg": 535288064,
+   "ratio": 0.43,
+   "inst": [
+    326,
+    0,
+    374,
+    701
+   ]
+  },
+  {
+   "code": "6234",
+   "name": "高僑",
+   "market": "上櫃",
+   "etf": false,
+   "close": 47.55,
+   "change": -0.9,
+   "pct": -1.86,
+   "volume": 4634000,
+   "value": 226905800,
+   "ind": "光電",
+   "avg": 216021042,
+   "ratio": 1.05,
+   "inst": [
+    412,
+    0,
+    -1,
+    411
+   ]
+  },
+  {
+   "code": "00923",
+   "name": "群益台ESG低碳50",
+   "market": "上市",
+   "etf": true,
+   "close": 35.03,
+   "change": -0.42,
+   "pct": -1.18,
+   "volume": 6216792,
+   "value": 220317943,
+   "ind": "ETF",
+   "avg": 177776126,
+   "ratio": 1.24
+  },
+  {
+   "code": "3162",
+   "name": "精確",
+   "market": "上櫃",
+   "etf": false,
+   "close": 55.3,
+   "change": -3.1,
+   "pct": -5.31,
+   "volume": 3829000,
+   "value": 220155900,
+   "ind": "電機機械",
+   "avg": 119594534,
+   "ratio": 1.84,
+   "inst": [
+    -765,
+    0,
+    -3,
+    -767
+   ]
+  },
+  {
+   "code": "6925",
+   "name": "意藍",
+   "market": "上櫃",
+   "etf": false,
+   "close": 141.5,
+   "change": 12.5,
+   "pct": 9.69,
+   "volume": 1560000,
+   "value": 219360000,
+   "ind": "數位雲端",
+   "avg": 258587870,
+   "ratio": 0.85,
+   "inst": [
+    306,
+    0,
+    14,
+    320
+   ]
+  },
+  {
+   "code": "8064",
+   "name": "東捷",
+   "market": "上櫃",
+   "etf": false,
+   "close": 84.3,
+   "change": -0.7,
+   "pct": -0.82,
+   "volume": 2500000,
+   "value": 216214900,
+   "ind": "光電",
+   "avg": 785762291,
+   "ratio": 0.28,
+   "inst": [
+    -6,
+    0,
+    1,
+    -6
+   ]
+  },
+  {
+   "code": "5498",
+   "name": "凱崴",
+   "market": "上櫃",
+   "etf": false,
+   "close": 42.35,
+   "change": -2.1,
+   "pct": -4.72,
+   "volume": 4895000,
+   "value": 214520900,
+   "ind": "電子零組件",
+   "avg": 287364876,
+   "ratio": 0.75,
+   "inst": [
+    -254,
+    0,
+    -1,
+    -255
+   ]
+  },
+  {
+   "code": "5230",
+   "name": "雷笛克光學",
+   "market": "上櫃",
+   "etf": false,
+   "close": 32.45,
+   "change": -1.6,
+   "pct": -4.7,
+   "volume": 6378000,
+   "value": 214045300,
+   "ind": "光電",
+   "avg": 83301935,
+   "ratio": 2.57,
+   "inst": [
+    1008,
+    0,
+    0,
+    1008
+   ]
+  },
+  {
+   "code": "5309",
+   "name": "系統電",
+   "market": "上櫃",
+   "etf": false,
+   "close": 46.0,
+   "change": -0.1,
+   "pct": -0.22,
+   "volume": 4539000,
+   "value": 212151100,
+   "ind": "電子零組件",
+   "avg": 379785415,
+   "ratio": 0.56,
+   "inst": [
+    -380,
+    -1,
+    14,
+    -367
+   ]
+  },
+  {
+   "code": "00673R",
+   "name": "期元大S&P原油反1",
+   "market": "上市",
+   "etf": true,
+   "close": 10.77,
+   "change": -0.4,
+   "pct": -3.58,
+   "volume": 19243863,
+   "value": 207783943,
+   "ind": "ETF",
+   "avg": 381876633,
+   "ratio": 0.54
+  },
+  {
+   "code": "00416A",
+   "name": "主動台新臺灣中小",
+   "market": "上市",
+   "etf": true,
+   "close": 8.27,
+   "change": -0.26,
+   "pct": -3.05,
+   "volume": 24146905,
+   "value": 207651319,
+   "ind": "ETF",
+   "avg": 226877876,
+   "ratio": 0.92
+  },
+  {
+   "code": "00985A",
+   "name": "主動野村台灣50",
+   "market": "上市",
+   "etf": true,
+   "close": 17.96,
+   "change": -0.5,
+   "pct": -2.71,
+   "volume": 11371307,
+   "value": 207502567,
+   "ind": "ETF",
+   "avg": 645481995,
+   "ratio": 0.32
+  },
+  {
+   "code": "00715L",
+   "name": "期街口布蘭特正2",
+   "market": "上市",
+   "etf": true,
+   "close": 67.5,
+   "change": 4.35,
+   "pct": 6.89,
+   "volume": 3091726,
+   "value": 206939709,
+   "ind": "ETF",
+   "avg": 258371533,
+   "ratio": 0.8
+  },
+  {
+   "code": "4908",
+   "name": "前鼎",
+   "market": "上櫃",
+   "etf": false,
+   "close": 142.5,
+   "change": -8.0,
+   "pct": -5.32,
+   "volume": 1380000,
+   "value": 204265500,
+   "ind": "通信網路",
+   "avg": 741263008,
+   "ratio": 0.28,
+   "inst": [
+    -9,
+    0,
+    -8,
+    -17
+   ]
+  },
+  {
+   "code": "6667",
+   "name": "信紘科",
+   "market": "上櫃",
+   "etf": false,
+   "close": 260.0,
+   "change": -7.0,
+   "pct": -2.62,
+   "volume": 765000,
+   "value": 203495500,
+   "ind": "其他電子",
+   "avg": 118826258,
+   "ratio": 1.71,
+   "inst": [
+    137,
+    0,
+    -10,
+    128
+   ]
+  },
+  {
+   "code": "6584",
+   "name": "南俊國際",
+   "market": "上櫃",
+   "etf": false,
+   "close": 300.0,
+   "change": -10.0,
+   "pct": -3.23,
+   "volume": 668000,
+   "value": 203430000,
+   "ind": "電子零組件",
+   "avg": 232862408,
+   "ratio": 0.87,
+   "inst": [
+    -77,
+    0,
+    -21,
+    -98
+   ]
+  },
+  {
+   "code": "5439",
+   "name": "高技",
+   "market": "上櫃",
+   "etf": false,
+   "close": 139.5,
+   "change": -3.5,
+   "pct": -2.45,
+   "volume": 1406000,
+   "value": 200438500,
+   "ind": "電子零組件",
+   "avg": 342627600,
+   "ratio": 0.59,
+   "inst": [
+    -197,
+    0,
+    -3,
+    -200
+   ]
+  },
+  {
+   "code": "00646",
+   "name": "元大S&P500",
+   "market": "上市",
+   "etf": true,
+   "close": 76.75,
+   "change": 0.45,
+   "pct": 0.59,
+   "volume": 2549275,
+   "value": 195534792,
+   "ind": "ETF",
+   "avg": 254207083,
+   "ratio": 0.77
+  },
+  {
+   "code": "5425",
+   "name": "台半",
+   "market": "上櫃",
+   "etf": false,
+   "close": 70.8,
+   "change": -2.2,
+   "pct": -3.01,
+   "volume": 2682000,
+   "value": 194064900,
+   "ind": "半導體",
+   "avg": 715679043,
+   "ratio": 0.27,
+   "inst": [
+    -106,
+    0,
+    -72,
+    -178
+   ]
+  },
+  {
+   "code": "00988A",
+   "name": "主動統一全球創新",
+   "market": "上市",
+   "etf": true,
+   "close": 12.65,
+   "change": -0.13,
+   "pct": -1.02,
+   "volume": 15056595,
+   "value": 192359625,
+   "ind": "ETF",
+   "avg": 373734798,
+   "ratio": 0.51
+  },
+  {
+   "code": "3227",
+   "name": "原相",
+   "market": "上櫃",
+   "etf": false,
+   "close": 188.0,
+   "change": -1.5,
+   "pct": -0.79,
+   "volume": 988000,
+   "value": 186689500,
+   "ind": "半導體",
+   "avg": 149022750,
+   "ratio": 1.25,
+   "inst": [
+    275,
+    17,
+    -37,
+    255
+   ]
+  },
+  {
+   "code": "00722B",
+   "name": "群益投資級電信債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 33.75,
+   "change": -0.11,
+   "pct": -0.32,
+   "volume": 4886000,
+   "value": 164941490,
+   "ind": "ETF",
+   "avg": 125723196,
+   "ratio": 1.31,
+   "inst": [
+    -453,
+    0,
+    -659,
+    -1112
+   ]
+  },
+  {
+   "code": "00941",
+   "name": "中信上游半導體",
+   "market": "上市",
+   "etf": true,
+   "close": 22.9,
+   "change": -0.08,
+   "pct": -0.35,
+   "volume": 6963907,
+   "value": 160686392,
+   "ind": "ETF",
+   "avg": 30682821,
+   "ratio": 5.24
+  },
+  {
+   "code": "00735",
+   "name": "國泰臺韓科技",
+   "market": "上市",
+   "etf": true,
+   "close": 87.25,
+   "change": -0.6,
+   "pct": -0.68,
+   "volume": 1763496,
+   "value": 155579847,
+   "ind": "ETF",
+   "avg": 184726453,
+   "ratio": 0.84
+  },
+  {
+   "code": "00724B",
+   "name": "群益投資級金融債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 32.81,
+   "change": -0.14,
+   "pct": -0.42,
+   "volume": 4134000,
+   "value": 135573830,
+   "ind": "ETF",
+   "avg": 124480353,
+   "ratio": 1.09,
+   "inst": [
+    0,
+    0,
+    133,
+    133
+   ]
+  },
+  {
+   "code": "00859B",
+   "name": "群益0-1年美債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 42.44,
+   "change": 0.11,
+   "pct": 0.26,
+   "volume": 2951000,
+   "value": 125063070,
+   "ind": "ETF",
+   "avg": 123088979,
+   "ratio": 1.02,
+   "inst": [
+    5,
+    0,
+    -331,
+    -326
+   ]
+  },
+  {
+   "code": "00887",
+   "name": "永豐中國科技50大",
+   "market": "上櫃",
+   "etf": true,
+   "close": 13.67,
+   "change": 0.05,
+   "pct": 0.37,
+   "volume": 8755000,
+   "value": 119245330,
+   "ind": "ETF",
+   "avg": 75682109,
+   "ratio": 1.58,
+   "inst": [
+    364,
+    0,
+    405,
+    769
+   ]
+  },
+  {
+   "code": "00877",
+   "name": "復華中國5G",
+   "market": "上櫃",
+   "etf": true,
+   "close": 26.8,
+   "change": 0.6,
+   "pct": 2.29,
+   "volume": 4204000,
+   "value": 111641480,
+   "ind": "ETF",
+   "avg": 91425800,
+   "ratio": 1.22,
+   "inst": [
+    35,
+    0,
+    -534,
+    -499
+   ]
+  },
+  {
+   "code": "00795B",
+   "name": "中信美國公債20年",
+   "market": "上櫃",
+   "etf": true,
+   "close": 26.14,
+   "change": -0.2,
+   "pct": -0.76,
+   "volume": 3975000,
+   "value": 103938390,
+   "ind": "ETF",
+   "avg": 188718822,
+   "ratio": 0.55,
+   "inst": [
+    -64,
+    0,
+    62,
+    -2
+   ]
+  },
+  {
+   "code": "00751B",
+   "name": "元大AAA至A公司債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 30.47,
+   "change": -0.14,
+   "pct": -0.46,
+   "volume": 3191000,
+   "value": 97192640,
+   "ind": "ETF",
+   "avg": 209088192,
+   "ratio": 0.46,
+   "inst": [
+    -921,
+    0,
+    1181,
+    260
+   ]
+  },
+  {
+   "code": "00933B",
+   "name": "國泰10Y+金融債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 15.62,
+   "change": -0.08,
+   "pct": -0.51,
+   "volume": 5881000,
+   "value": 91783850,
+   "ind": "ETF",
+   "avg": 170420224,
+   "ratio": 0.54,
+   "inst": [
+    -1323,
+    0,
+    885,
+    -438
+   ]
+  },
+  {
+   "code": "006201",
+   "name": "元大富櫃50",
+   "market": "上櫃",
+   "etf": true,
+   "close": 32.03,
+   "change": -0.97,
+   "pct": -2.94,
+   "volume": 2385000,
+   "value": 80003990,
+   "ind": "ETF",
+   "avg": 16036726,
+   "ratio": 4.99,
+   "inst": [
+    -57,
+    -60,
+    -1172,
+    -1289
+   ]
+  },
+  {
+   "code": "00888",
+   "name": "永豐台灣ESG",
+   "market": "上櫃",
+   "etf": true,
+   "close": 27.84,
+   "change": -0.19,
+   "pct": -0.68,
+   "volume": 2557000,
+   "value": 71875010,
+   "ind": "ETF",
+   "avg": 268790051,
+   "ratio": 0.27,
+   "inst": [
+    -262,
+    0,
+    -296,
+    -558
+   ]
+  },
+  {
+   "code": "00981B",
+   "name": "第一金優選非投債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 8.91,
+   "change": -0.01,
+   "pct": -0.11,
+   "volume": 7695000,
+   "value": 68567980,
+   "ind": "ETF",
+   "avg": 109171145,
+   "ratio": 0.63,
+   "inst": [
+    -947,
+    0,
+    1867,
+    920
+   ]
+  },
+  {
+   "code": "00773B",
+   "name": "中信優先金融債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 34.89,
+   "change": -0.18,
+   "pct": -0.51,
+   "volume": 1862000,
+   "value": 64913720,
+   "ind": "ETF",
+   "avg": 42433099,
+   "ratio": 1.53,
+   "inst": [
+    -131,
+    0,
+    244,
+    113
+   ]
+  },
+  {
+   "code": "00720B",
+   "name": "元大投資級公司債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 31.79,
+   "change": -0.16,
+   "pct": -0.5,
+   "volume": 2014000,
+   "value": 64024350,
+   "ind": "ETF",
+   "avg": 202979730,
+   "ratio": 0.32,
+   "inst": [
+    63,
+    0,
+    443,
+    506
+   ]
+  },
+  {
+   "code": "00719B",
+   "name": "元大美債1-3",
+   "market": "上櫃",
+   "etf": true,
+   "close": 32.07,
+   "change": 0.07,
+   "pct": 0.22,
+   "volume": 1687000,
+   "value": 54039930,
+   "ind": "ETF",
+   "avg": 89440116,
+   "ratio": 0.6,
+   "inst": [
+    -91,
+    0,
+    -316,
+    -407
+   ]
+  },
+  {
+   "code": "00411A",
+   "name": "主動統一前沿科技",
+   "market": "上櫃",
+   "etf": true,
+   "close": 8.82,
+   "change": 0.07,
+   "pct": 0.8,
+   "volume": 5285000,
+   "value": 46767610,
+   "ind": "ETF",
+   "avg": 138062674,
+   "ratio": 0.34,
+   "inst": [
+    -115,
+    0,
+    1645,
+    1530
+   ]
+  },
+  {
+   "code": "00931B",
+   "name": "統一美債20年",
+   "market": "上櫃",
+   "etf": true,
+   "close": 13.17,
+   "change": -0.1,
+   "pct": -0.75,
+   "volume": 3422000,
+   "value": 45078300,
+   "ind": "ETF",
+   "avg": 52836131,
+   "ratio": 0.85,
+   "inst": [
+    21,
+    0,
+    284,
+    305
+   ]
+  },
+  {
+   "code": "00864B",
+   "name": "中信美國公債0-1",
+   "market": "上櫃",
+   "etf": true,
+   "close": 47.58,
+   "change": 0.05,
+   "pct": 0.11,
+   "volume": 940000,
+   "value": 44712620,
+   "ind": "ETF",
+   "avg": 66690964,
+   "ratio": 0.67,
+   "inst": [
+    8,
+    0,
+    -483,
+    -475
+   ]
+  },
+  {
+   "code": "00955",
+   "name": "中信日本商社",
+   "market": "上櫃",
+   "etf": true,
+   "close": 16.12,
+   "change": -0.11,
+   "pct": -0.68,
+   "volume": 2553000,
+   "value": 41316740,
+   "ind": "ETF",
+   "avg": 61921281,
+   "ratio": 0.67,
+   "inst": [
+    -692,
+    0,
+    678,
+    -14
+   ]
+  },
+  {
+   "code": "00725B",
+   "name": "國泰投資級公司債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 33.71,
+   "change": -0.16,
+   "pct": -0.47,
+   "volume": 1156000,
+   "value": 38955610,
+   "ind": "ETF",
+   "avg": 188199959,
+   "ratio": 0.21,
+   "inst": [
+    -204,
+    0,
+    455,
+    251
+   ]
+  },
+  {
+   "code": "00998A",
+   "name": "主動復華金融股息",
+   "market": "上櫃",
+   "etf": true,
+   "close": 16.13,
+   "change": 0.07,
+   "pct": 0.44,
+   "volume": 2327000,
+   "value": 37475140,
+   "ind": "ETF",
+   "avg": 136690724,
+   "ratio": 0.27,
+   "inst": [
+    -163,
+    0,
+    61,
+    -102
+   ]
+  },
+  {
+   "code": "009823",
+   "name": "群益S&P500",
+   "market": "上櫃",
+   "etf": true,
+   "close": 10.35,
+   "change": 0.03,
+   "pct": 0.29,
+   "volume": 2725000,
+   "value": 28206510,
+   "ind": "ETF",
+   "avg": 35761416,
+   "ratio": 0.79,
+   "inst": [
+    5,
+    0,
+    980,
+    985
+   ]
+  },
+  {
+   "code": "00853B",
+   "name": "統一美債10年Aa-A",
+   "market": "上櫃",
+   "etf": true,
+   "close": 26.96,
+   "change": -0.13,
+   "pct": -0.48,
+   "volume": 1004000,
+   "value": 27067700,
+   "ind": "ETF",
+   "avg": 29855130,
+   "ratio": 0.91,
+   "inst": [
+    0,
+    0,
+    3,
+    3
+   ]
+  },
+  {
+   "code": "00989B",
+   "name": "台新美國非投等債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 9.84,
+   "change": 0.03,
+   "pct": 0.31,
+   "volume": 2273000,
+   "value": 22340420,
+   "ind": "ETF",
+   "avg": 36265770,
+   "ratio": 0.62,
+   "inst": [
+    32,
+    0,
+    199,
+    231
+   ]
+  },
+  {
+   "code": "00990B",
+   "name": "國泰收益非投等債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 9.8,
+   "change": 0.0,
+   "pct": 0.0,
+   "volume": 2167000,
+   "value": 21222910,
+   "ind": "ETF",
+   "avg": 21133546,
+   "ratio": 1.0,
+   "inst": [
+    0,
+    0,
+    -289,
+    -289
+   ]
+  },
+  {
+   "code": "00772B",
+   "name": "中信高評級公司債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 32.63,
+   "change": -0.17,
+   "pct": -0.52,
+   "volume": 635000,
+   "value": 20717200,
+   "ind": "ETF",
+   "avg": 104076577,
+   "ratio": 0.2,
+   "inst": [
+    37,
+    0,
+    -3,
+    34
+   ]
+  },
+  {
+   "code": "00740B",
+   "name": "富邦全球投等債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 36.95,
+   "change": -0.17,
+   "pct": -0.46,
+   "volume": 547000,
+   "value": 20214980,
+   "ind": "ETF",
+   "avg": 76946190,
+   "ratio": 0.26,
+   "inst": [
+    54,
+    0,
+    -38,
+    16
+   ]
+  },
+  {
+   "code": "00928",
+   "name": "中信上櫃ESG 30",
+   "market": "上櫃",
+   "etf": true,
+   "close": 23.78,
+   "change": -0.58,
+   "pct": -2.38,
+   "volume": 759000,
+   "value": 18439040,
+   "ind": "ETF",
+   "avg": 21777602,
+   "ratio": 0.85,
+   "inst": [
+    -52,
+    0,
+    -109,
+    -161
+   ]
+  },
+  {
+   "code": "00696B",
+   "name": "富邦美債20年",
+   "market": "上櫃",
+   "etf": true,
+   "close": 28.34,
+   "change": -0.21,
+   "pct": -0.74,
+   "volume": 618000,
+   "value": 17507290,
+   "ind": "ETF",
+   "avg": 81589229,
+   "ratio": 0.21,
+   "inst": [
+    13,
+    0,
+    121,
+    134
+   ]
+  },
+  {
+   "code": "00948B",
+   "name": "中信優息投資級債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 9.12,
+   "change": -0.03,
+   "pct": -0.33,
+   "volume": 1858000,
+   "value": 16938960,
+   "ind": "ETF",
+   "avg": 52851241,
+   "ratio": 0.32,
+   "inst": [
+    227,
+    0,
+    607,
+    834
+   ]
+  },
+  {
+   "code": "00950B",
+   "name": "凱基A級公司債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 13.69,
+   "change": null,
+   "pct": null,
+   "volume": 1030000,
+   "value": 14086550,
+   "ind": "ETF",
+   "avg": 56759875,
+   "ratio": 0.25,
+   "inst": [
+    -45,
+    0,
+    443,
+    398
+   ]
+  },
+  {
+   "code": "00987B",
+   "name": "野村10+澳洲公債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 15.51,
+   "change": -0.04,
+   "pct": -0.26,
+   "volume": 894000,
+   "value": 13838220,
+   "ind": "ETF",
+   "avg": 14170530,
+   "ratio": 0.98,
+   "inst": [
+    0,
+    0,
+    -625,
+    -625
+   ]
+  },
+  {
+   "code": "00781B",
+   "name": "國泰A級科技債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 27.11,
+   "change": -0.09,
+   "pct": -0.33,
+   "volume": 508000,
+   "value": 13749540,
+   "ind": "ETF",
+   "avg": 4695754,
+   "ratio": 2.93,
+   "inst": [
+    -7,
+    0,
+    -401,
+    -408
+   ]
+  },
+  {
+   "code": "009815",
+   "name": "大華美國MAG7+",
+   "market": "上櫃",
+   "etf": true,
+   "close": 10.95,
+   "change": 0.05,
+   "pct": 0.46,
+   "volume": 1187000,
+   "value": 13045300,
+   "ind": "ETF",
+   "avg": 24701756,
+   "ratio": 0.53,
+   "inst": [
+    436,
+    0,
+    -129,
+    307
+   ]
+  },
+  {
+   "code": "00980T",
+   "name": "平衡凱基美國TOP",
+   "market": "上櫃",
+   "etf": true,
+   "close": 11.65,
+   "change": 0.01,
+   "pct": 0.09,
+   "volume": 1074000,
+   "value": 12506630,
+   "ind": "ETF",
+   "avg": 4243498,
+   "ratio": 2.95,
+   "inst": [
+    -499,
+    0,
+    463,
+    -36
+   ]
+  },
+  {
+   "code": "00867B",
+   "name": "台新A-BBB電信債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 29.1,
+   "change": -0.17,
+   "pct": -0.58,
+   "volume": 400000,
+   "value": 11640000,
+   "ind": "ETF",
+   "avg": 10357121,
+   "ratio": 1.12,
+   "inst": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "code": "00858",
+   "name": "永豐美國500大",
+   "market": "上櫃",
+   "etf": true,
+   "close": 35.45,
+   "change": 0.18,
+   "pct": 0.51,
+   "volume": 301000,
+   "value": 10676570,
+   "ind": "ETF",
+   "avg": 15484041,
+   "ratio": 0.69,
+   "inst": [
+    7,
+    0,
+    -48,
+    -41
+   ]
+  },
+  {
+   "code": "00697B",
+   "name": "元大美債7-10",
+   "market": "上櫃",
+   "etf": true,
+   "close": 35.89,
+   "change": -0.11,
+   "pct": -0.31,
+   "volume": 270000,
+   "value": 9680770,
+   "ind": "ETF",
+   "avg": 17735153,
+   "ratio": 0.55,
+   "inst": [
+    4,
+    0,
+    -72,
+    -68
+   ]
+  },
+  {
+   "code": "00985D",
+   "name": "主動貝萊德優投等",
+   "market": "上櫃",
+   "etf": true,
+   "close": 9.84,
+   "change": -0.05,
+   "pct": -0.51,
+   "volume": 928000,
+   "value": 9128480,
+   "ind": "ETF",
+   "avg": 15498710,
+   "ratio": 0.59,
+   "inst": [
+    -260,
+    0,
+    17,
+    -243
+   ]
+  },
+  {
+   "code": "00768B",
+   "name": "復華20年美債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 48.16,
+   "change": -0.38,
+   "pct": -0.78,
+   "volume": 185000,
+   "value": 8911310,
+   "ind": "ETF",
+   "avg": 39716734,
+   "ratio": 0.22,
+   "inst": [
+    -17,
+    0,
+    -20,
+    -37
+   ]
+  },
+  {
+   "code": "00779B",
+   "name": "凱基美債25+",
+   "market": "上櫃",
+   "etf": true,
+   "close": 27.53,
+   "change": -0.28,
+   "pct": -1.01,
+   "volume": 320000,
+   "value": 8818860,
+   "ind": "ETF",
+   "avg": 9632595,
+   "ratio": 0.92,
+   "inst": [
+    0,
+    0,
+    -19,
+    -19
+   ]
+  },
+  {
+   "code": "00848B",
+   "name": "中信新興亞洲債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 33.16,
+   "change": -0.04,
+   "pct": -0.12,
+   "volume": 240000,
+   "value": 7957100,
+   "ind": "ETF",
+   "avg": 10394053,
+   "ratio": 0.77,
+   "inst": [
+    -40,
+    0,
+    40,
+    0
+   ]
+  },
+  {
+   "code": "00988B",
+   "name": "玉山嚴選非投債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 18.68,
+   "change": 0.02,
+   "pct": 0.11,
+   "volume": 426000,
+   "value": 7950380,
+   "ind": "ETF",
+   "avg": 28633278,
+   "ratio": 0.28,
+   "inst": [
+    7,
+    0,
+    -20,
+    -13
+   ]
+  },
+  {
+   "code": "00969B",
+   "name": "元大零息超長美債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 8.08,
+   "change": -0.12,
+   "pct": -1.46,
+   "volume": 981000,
+   "value": 7934730,
+   "ind": "ETF",
+   "avg": 13240737,
+   "ratio": 0.6,
+   "inst": [
+    471,
+    0,
+    -413,
+    58
+   ]
+  },
+  {
+   "code": "00849B",
+   "name": "中信EM主權債0-5",
+   "market": "上櫃",
+   "etf": true,
+   "close": 38.42,
+   "change": -0.01,
+   "pct": -0.03,
+   "volume": 206000,
+   "value": 7914630,
+   "ind": "ETF",
+   "avg": 11474543,
+   "ratio": 0.69,
+   "inst": [
+    0,
+    0,
+    -6,
+    -6
+   ]
+  },
+  {
+   "code": "00741B",
+   "name": "富邦全球非投等債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 37.3,
+   "change": 0.09,
+   "pct": 0.24,
+   "volume": 203000,
+   "value": 7571040,
+   "ind": "ETF",
+   "avg": 4994969,
+   "ratio": 1.52,
+   "inst": [
+    -66,
+    0,
+    82,
+    16
+   ]
+  },
+  {
+   "code": "00981D",
+   "name": "主動中信非投等債",
+   "market": "上櫃",
+   "etf": true,
+   "close": 10.09,
+   "change": 0.01,
+   "pct": 0.1,
+   "volume": 694000,
+   "value": 6997520,
+   "ind": "ETF",
+   "avg": 31921925,
+   "ratio": 0.22,
+   "inst": [
+    12,
+    0,
+    348,
+    360
+   ]
+  }
+ ],
+ "industries": [
+  {
+   "name": "半導體",
+   "value": 406686196389,
+   "count": 206,
+   "pct": -2.07,
+   "top": [
+    [
+     "2330",
+     "台積電",
+     68958520215,
+     1.32
+    ],
+    [
+     "2454",
+     "聯發科",
+     54428479465,
+     -5.65
+    ],
+    [
+     "3443",
+     "創意",
+     31212856755,
+     3.74
+    ],
+    [
+     "3105",
+     "穩懋",
+     29372363000,
+     5.03
+    ],
+    [
+     "3661",
+     "世芯-KY",
+     22336701400,
+     -7.09
+    ],
+    [
+     "3189",
+     "景碩",
+     20139877148,
+     -4.45
+    ],
+    [
+     "2408",
+     "南亞科",
+     19958887659,
+     -3.12
+    ],
+    [
+     "2303",
+     "聯電",
+     12393880802,
+     -2.0
+    ],
+    [
+     "2344",
+     "華邦電",
+     12225239542,
+     -6.56
+    ],
+    [
+     "3711",
+     "日月光投控",
+     12111905323,
+     -1.23
+    ],
+    [
+     "6488",
+     "環球晶",
+     9487401000,
+     -8.58
+    ],
+    [
+     "6223",
+     "旺矽",
+     7655955000,
+     -3.16
+    ],
+    [
+     "5274",
+     "信驊",
+     7366130000,
+     -0.22
+    ],
+    [
+     "8299",
+     "群聯",
+     6953460000,
+     -3.28
+    ],
+    [
+     "3374",
+     "精材",
+     6283098500,
+     -5.48
+    ],
+    [
+     "7769",
+     "鴻勁",
+     5721455945,
+     -5.45
+    ],
+    [
+     "6515",
+     "穎崴",
+     4417037350,
+     -8.3
+    ],
+    [
+     "2449",
+     "京元電子",
+     4209527655,
+     -2.75
+    ],
+    [
+     "6770",
+     "力積電",
+     4085385938,
+     -4.0
+    ],
+    [
+     "6187",
+     "萬潤",
+     4075642000,
+     -2.86
+    ],
+    [
+     "2337",
+     "旺宏",
+     3933226059,
+     -4.31
+    ],
+    [
+     "6147",
+     "頎邦",
+     3690999500,
+     -5.23
+    ],
+    [
+     "3264",
+     "欣銓",
+     3335826000,
+     0.0
+    ],
+    [
+     "3006",
+     "晶豪科",
+     2392292729,
+     -2.39
+    ],
+    [
+     "6271",
+     "同欣電",
+     2299395713,
+     -2.68
+    ]
+   ]
+  },
+  {
+   "name": "電子零組件",
+   "value": 344623693455,
+   "count": 209,
+   "pct": -1.54,
+   "top": [
+    [
+     "3037",
+     "欣興",
+     44026934089,
+     -2.82
+    ],
+    [
+     "2383",
+     "台光電",
+     30141530735,
+     0.72
+    ],
+    [
+     "6213",
+     "聯茂",
+     27222157242,
+     7.72
+    ],
+    [
+     "2313",
+     "華通",
+     26209002380,
+     1.57
+    ],
+    [
+     "8046",
+     "南電",
+     19657278642,
+     -7.45
+    ],
+    [
+     "2308",
+     "台達電",
+     17947754510,
+     -3.43
+    ],
+    [
+     "2327",
+     "國巨*",
+     17168558345,
+     -3.36
+    ],
+    [
+     "6274",
+     "台燿",
+     15591574000,
+     -4.62
+    ],
+    [
+     "2368",
+     "金像電",
+     12840863515,
+     -6.88
+    ],
+    [
+     "2355",
+     "敬鵬",
+     12371813854,
+     -2.51
+    ],
+    [
+     "4958",
+     "臻鼎-KY",
+     12158783342,
+     0.12
+    ],
+    [
+     "1815",
+     "富喬",
+     12018166500,
+     -3.21
+    ],
+    [
+     "3653",
+     "健策",
+     10285026280,
+     -2.83
+    ],
+    [
+     "3026",
+     "禾伸堂",
+     9257345129,
+     -1.99
+    ],
+    [
+     "3715",
+     "定穎投控",
+     8079075092,
+     -1.52
+    ],
+    [
+     "8358",
+     "金居",
+     7760156000,
+     -0.79
+    ],
+    [
+     "2492",
+     "華新科",
+     7685003149,
+     -2.19
+    ],
+    [
+     "6672",
+     "騰輝電子-KY",
+     6542112009,
+     -1.63
+    ],
+    [
+     "2059",
+     "川湖",
+     6318468050,
+     -8.67
+    ],
+    [
+     "3533",
+     "嘉澤",
+     4092996285,
+     3.04
+    ],
+    [
+     "6805",
+     "富世達",
+     3339152755,
+     -5.18
+    ],
+    [
+     "3044",
+     "健鼎",
+     2896078821,
+     -1.14
+    ],
+    [
+     "6173",
+     "信昌電",
+     2861113000,
+     1.73
+    ],
+    [
+     "2367",
+     "燿華",
+     2404032693,
+     9.94
+    ],
+    [
+     "8039",
+     "台虹",
+     1962579903,
+     -2.96
+    ]
+   ]
+  },
+  {
+   "name": "ETF",
+   "value": 96331322930,
+   "count": 367,
+   "pct": -1.17,
+   "top": [
+    [
+     "00631L",
+     "元大台灣50正2",
+     16414783489,
+     -1.41
+    ],
+    [
+     "0050",
+     "元大台灣50",
+     12994591775,
+     -0.61
+    ],
+    [
+     "00981A",
+     "主動統一台股增長",
+     9897819133,
+     -2.47
+    ],
+    [
+     "00406A",
+     "主動中信台灣收益",
+     6562021361,
+     0.0
+    ],
+    [
+     "00919",
+     "群益台灣精選高息",
+     5777440487,
+     -1.04
+    ],
+    [
+     "00685L",
+     "群益臺灣加權正2",
+     5555536906,
+     -1.86
+    ],
+    [
+     "00632R",
+     "元大台灣50反1",
+     3535351373,
+     1.13
+    ],
+    [
+     "0056",
+     "元大高股息",
+     2001512951,
+     -1.92
+    ],
+    [
+     "00918",
+     "大華優利高填息30",
+     1706912498,
+     -0.55
+    ],
+    [
+     "00991A",
+     "主動復華未來50",
+     1647674460,
+     -2.81
+    ],
+    [
+     "009816",
+     "凱基台灣TOP50",
+     1476462455,
+     -0.9
+    ],
+    [
+     "00403A",
+     "主動統一升級50",
+     1411299003,
+     -2.23
+    ],
+    [
+     "00878",
+     "國泰永續高股息",
+     1348284869,
+     -1.43
+    ],
+    [
+     "00992A",
+     "主動群益科技創新",
+     1210849500,
+     -3.2
+    ],
+    [
+     "00830",
+     "國泰費城半導體",
+     1115917990,
+     0.72
+    ],
+    [
+     "00662",
+     "富邦NASDAQ",
+     931840575,
+     0.52
+    ],
+    [
+     "0052",
+     "富邦科技",
+     887284915,
+     -0.61
+    ],
+    [
+     "00663L",
+     "國泰臺灣加權正2",
+     867010888,
+     -1.83
+    ],
+    [
+     "00929",
+     "復華台灣科技優息",
+     855738172,
+     -1.48
+    ],
+    [
+     "009828",
+     "中信台日韓PCB",
+     722272589,
+     -1.98
+    ],
+    [
+     "00881",
+     "國泰台灣科技龍頭",
+     647111740,
+     -1.38
+    ],
+    [
+     "00675L",
+     "富邦臺灣加權正2",
+     624372710,
+     -1.68
+    ],
+    [
+     "00896",
+     "中信綠能及電動車",
+     610809494,
+     -2.97
+    ],
+    [
+     "00982A",
+     "主動群益台灣強棒",
+     519439138,
+     -2.91
+    ],
+    [
+     "00927",
+     "群益半導體收益",
+     505413821,
+     -2.23
+    ]
+   ]
+  },
+  {
+   "name": "通信網路",
+   "value": 65322643920,
+   "count": 91,
+   "pct": -2.44,
+   "top": [
+    [
+     "3081",
+     "聯亞",
+     9567010000,
+     -0.89
+    ],
+    [
+     "2345",
+     "智邦",
+     8858278855,
+     -3.33
+    ],
+    [
+     "6285",
+     "啟碁",
+     7326577602,
+     -2.34
+    ],
+    [
+     "3491",
+     "昇達科",
+     7251060000,
+     -4.94
+    ],
+    [
+     "2455",
+     "全新",
+     5312889800,
+     -2.88
+    ],
+    [
+     "6442",
+     "光聖",
+     4286947230,
+     -3.95
+    ],
+    [
+     "2412",
+     "中華電",
+     4009867001,
+     -0.92
+    ],
+    [
+     "4979",
+     "華星光",
+     3304992000,
+     -6.61
+    ],
+    [
+     "7717",
+     "萊德光電-KY",
+     2228862000,
+     2.38
+    ],
+    [
+     "3163",
+     "波若威",
+     2150962000,
+     -2.31
+    ],
+    [
+     "2485",
+     "兆赫",
+     1678454876,
+     4.02
+    ],
+    [
+     "3363",
+     "上詮",
+     1541884500,
+     -4.76
+    ],
+    [
+     "3045",
+     "台灣大",
+     1365068497,
+     -0.81
+    ],
+    [
+     "6190",
+     "萬泰科",
+     882965800,
+     -1.37
+    ],
+    [
+     "4904",
+     "遠傳",
+     759261573,
+     0.49
+    ],
+    [
+     "6426",
+     "統新",
+     745011971,
+     -6.25
+    ],
+    [
+     "4977",
+     "眾達-KY",
+     677289316,
+     -6.8
+    ],
+    [
+     "3234",
+     "光環",
+     560891000,
+     1.65
+    ],
+    [
+     "6152",
+     "百一",
+     309523967,
+     0.83
+    ],
+    [
+     "3221",
+     "台嘉碩",
+     256451800,
+     3.01
+    ],
+    [
+     "4908",
+     "前鼎",
+     204265500,
+     -5.32
+    ],
+    [
+     "2332",
+     "友訊",
+     203563203,
+     6.76
+    ],
+    [
+     "2498",
+     "宏達電",
+     201301507,
+     1.52
+    ],
+    [
+     "6588",
+     "東典光電",
+     176300800,
+     2.17
+    ],
+    [
+     "4906",
+     "正文",
+     156493867,
+     1.71
+    ]
+   ]
+  },
+  {
+   "name": "電腦及週邊",
+   "value": 54705456743,
+   "count": 111,
+   "pct": -3.07,
+   "top": [
+    [
+     "3017",
+     "奇鋐",
+     11105396550,
+     -2.41
+    ],
+    [
+     "6669",
+     "緯穎",
+     9288315670,
+     -6.33
+    ],
+    [
+     "2301",
+     "光寶科",
+     3825534039,
+     -2.56
+    ],
+    [
+     "3231",
+     "緯創",
+     3817499103,
+     -1.2
+    ],
+    [
+     "4916",
+     "事欣科",
+     3807040804,
+     -6.44
+    ],
+    [
+     "2357",
+     "華碩",
+     2778204037,
+     -0.12
+    ],
+    [
+     "2382",
+     "廣達",
+     2666124920,
+     -1.08
+    ],
+    [
+     "2376",
+     "技嘉",
+     2050234713,
+     -1.67
+    ],
+    [
+     "5289",
+     "宜鼎",
+     1686469000,
+     -1.58
+    ],
+    [
+     "2465",
+     "麗臺",
+     1520133713,
+     -2.4
+    ],
+    [
+     "3693",
+     "營邦",
+     1159217000,
+     -7.22
+    ],
+    [
+     "2395",
+     "研華",
+     1116670783,
+     -0.97
+    ],
+    [
+     "2324",
+     "仁寶",
+     1019321699,
+     -2.42
+    ],
+    [
+     "2356",
+     "英業達",
+     841459394,
+     -0.36
+    ],
+    [
+     "3701",
+     "大眾控",
+     658483512,
+     -2.25
+    ],
+    [
+     "2377",
+     "微星",
+     642407424,
+     -1.16
+    ],
+    [
+     "4938",
+     "和碩",
+     593663240,
+     -1.63
+    ],
+    [
+     "1569",
+     "濱川",
+     491306100,
+     -3.31
+    ],
+    [
+     "8210",
+     "勤誠",
+     479325475,
+     -3.63
+    ],
+    [
+     "3211",
+     "順達",
+     447754500,
+     -4.12
+    ],
+    [
+     "6121",
+     "新普",
+     402264000,
+     -1.74
+    ],
+    [
+     "7711",
+     "永擎",
+     375856441,
+     -2.31
+    ],
+    [
+     "5386",
+     "青雲",
+     332928000,
+     -8.71
+    ],
+    [
+     "4931",
+     "新盛力",
+     331584000,
+     -5.1
+    ],
+    [
+     "6933",
+     "AMAX-KY",
+     331344692,
+     -2.84
+    ]
+   ]
+  },
+  {
+   "name": "其他電子",
+   "value": 49510407449,
+   "count": 94,
+   "pct": -2.86,
+   "top": [
+    [
+     "3665",
+     "貿聯-KY",
+     10519055405,
+     -7.12
+    ],
+    [
+     "2360",
+     "致茂",
+     9650351845,
+     -3.1
+    ],
+    [
+     "2317",
+     "鴻海",
+     7405308474,
+     -1.1
+    ],
+    [
+     "3324",
+     "雙鴻",
+     5000521000,
+     -2.61
+    ],
+    [
+     "2464",
+     "盟立",
+     4084370487,
+     4.6
+    ],
+    [
+     "8021",
+     "尖點",
+     3307268432,
+     -5.14
+    ],
+    [
+     "2404",
+     "漢唐",
+     1375194686,
+     -2.82
+    ],
+    [
+     "6139",
+     "亞翔",
+     1035799487,
+     -3.21
+    ],
+    [
+     "2359",
+     "所羅門",
+     706827929,
+     1.81
+    ],
+    [
+     "1785",
+     "光洋科",
+     618393400,
+     -3.68
+    ],
+    [
+     "2474",
+     "可成",
+     612125979,
+     1.79
+    ],
+    [
+     "6196",
+     "帆宣",
+     569262945,
+     -2.55
+    ],
+    [
+     "3305",
+     "昇貿",
+     430398378,
+     -3.26
+    ],
+    [
+     "5536",
+     "聖暉*",
+     413653000,
+     -2.6
+    ],
+    [
+     "3498",
+     "陽程",
+     382029500,
+     -1.86
+    ],
+    [
+     "3030",
+     "德律",
+     351768965,
+     -2.59
+    ],
+    [
+     "6830",
+     "汎銓",
+     309730871,
+     -3.97
+    ],
+    [
+     "2312",
+     "金寶",
+     216831608,
+     -2.99
+    ],
+    [
+     "6667",
+     "信紘科",
+     203495500,
+     -2.62
+    ],
+    [
+     "3518",
+     "柏騰",
+     191956513,
+     9.97
+    ],
+    [
+     "2354",
+     "鴻準",
+     191513474,
+     2.74
+    ],
+    [
+     "6691",
+     "洋基工程",
+     188986608,
+     -3.98
+    ],
+    [
+     "4760",
+     "勤凱",
+     156166000,
+     -2.53
+    ],
+    [
+     "6409",
+     "旭隼",
+     141364734,
+     -1.62
+    ],
+    [
+     "6739",
+     "竹陞科技",
+     125525000,
+     -8.41
+    ]
+   ]
+  },
+  {
+   "name": "光電",
+   "value": 47275147357,
+   "count": 114,
+   "pct": -3.65,
+   "top": [
+    [
+     "3008",
+     "大立光",
+     9971043285,
+     -7.36
+    ],
+    [
+     "3406",
+     "玉晶光",
+     5508725099,
+     -6.9
+    ],
+    [
+     "3481",
+     "群創",
+     4968954682,
+     -1.11
+    ],
+    [
+     "2409",
+     "友達",
+     3584089990,
+     -2.08
+    ],
+    [
+     "8069",
+     "元太",
+     2741767000,
+     0.0
+    ],
+    [
+     "6278",
+     "台表科",
+     2612558674,
+     -5.45
+    ],
+    [
+     "2466",
+     "冠西電",
+     2580969369,
+     -5.95
+    ],
+    [
+     "3441",
+     "聯一光",
+     1994105500,
+     -7.4
+    ],
+    [
+     "6456",
+     "GIS-KY",
+     1898085132,
+     1.16
+    ],
+    [
+     "6443",
+     "元晶",
+     1516356463,
+     9.9
+    ],
+    [
+     "3576",
+     "聯合再生",
+     848490779,
+     3.27
+    ],
+    [
+     "3019",
+     "亞光",
+     805799909,
+     -2.4
+    ],
+    [
+     "3691",
+     "碩禾",
+     741375000,
+     -4.87
+    ],
+    [
+     "3149",
+     "正達",
+     686702406,
+     2.6
+    ],
+    [
+     "2426",
+     "鼎元",
+     657502638,
+     -4.94
+    ],
+    [
+     "2486",
+     "一詮",
+     478237159,
+     -2.97
+    ],
+    [
+     "3563",
+     "牧德",
+     386208499,
+     -1.05
+    ],
+    [
+     "6209",
+     "今國光",
+     365158658,
+     -5.05
+    ],
+    [
+     "6168",
+     "宏齊",
+     346556073,
+     -1.34
+    ],
+    [
+     "2406",
+     "國碩",
+     271954847,
+     1.68
+    ],
+    [
+     "3714",
+     "富采",
+     271944693,
+     -1.87
+    ],
+    [
+     "2489",
+     "瑞軒",
+     258883516,
+     -5.5
+    ],
+    [
+     "3455",
+     "由田",
+     249142500,
+     -4.26
+    ],
+    [
+     "6234",
+     "高僑",
+     226905800,
+     -1.86
+    ],
+    [
+     "5243",
+     "乙盛-KY",
+     226481224,
+     -3.26
+    ]
+   ]
+  },
+  {
+   "name": "金融保險",
+   "value": 37824765822,
+   "count": 40,
+   "pct": -0.6,
+   "top": [
+    [
+     "2882",
+     "國泰金",
+     7442311215,
+     -1.92
+    ],
+    [
+     "2890",
+     "永豐金",
+     4337594656,
+     2.7
+    ],
+    [
+     "2891",
+     "中信金",
+     4155009833,
+     -1.77
+    ],
+    [
+     "2892",
+     "第一金",
+     4113809145,
+     0.13
+    ],
+    [
+     "2886",
+     "兆豐金",
+     4030544362,
+     -1.71
+    ],
+    [
+     "2887",
+     "台新新光金",
+     3552079387,
+     -1.17
+    ],
+    [
+     "2881",
+     "富邦金",
+     2348189564,
+     -1.78
+    ],
+    [
+     "2885",
+     "元大金",
+     1823974738,
+     1.08
+    ],
+    [
+     "2883",
+     "凱基金",
+     1452078392,
+     0.16
+    ],
+    [
+     "2880",
+     "華南金",
+     1051211706,
+     -0.48
+    ],
+    [
+     "2884",
+     "玉山金",
+     1021759739,
+     -0.13
+    ],
+    [
+     "5876",
+     "上海商銀",
+     463011456,
+     2.9
+    ],
+    [
+     "2801",
+     "彰銀",
+     404136109,
+     -0.77
+    ],
+    [
+     "2834",
+     "臺企銀",
+     276679399,
+     0.0
+    ],
+    [
+     "5880",
+     "合庫金",
+     272436390,
+     0.19
+    ],
+    [
+     "2889",
+     "國票金",
+     196788745,
+     -1.37
+    ],
+    [
+     "2812",
+     "台中銀",
+     154685464,
+     -0.63
+    ],
+    [
+     "6005",
+     "群益證",
+     152934566,
+     -0.4
+    ],
+    [
+     "2855",
+     "統一證",
+     132375053,
+     1.37
+    ],
+    [
+     "2851",
+     "中再保",
+     61514060,
+     -2.14
+    ],
+    [
+     "2850",
+     "新產",
+     56568262,
+     -0.64
+    ],
+    [
+     "2845",
+     "遠東銀",
+     55677611,
+     -0.83
+    ],
+    [
+     "2820",
+     "華票",
+     45961495,
+     -0.63
+    ],
+    [
+     "5864",
+     "致和證",
+     41610950,
+     -3.04
+    ],
+    [
+     "6016",
+     "康和證",
+     32553850,
+     -2.54
+    ]
+   ]
+  },
+  {
+   "name": "塑膠工業",
+   "value": 24580073910,
+   "count": 25,
+   "pct": -4.72,
+   "top": [
+    [
+     "1303",
+     "南亞",
+     22155583594,
+     -4.87
+    ],
+    [
+     "1301",
+     "台塑",
+     1130606761,
+     -3.0
+    ],
+    [
+     "1326",
+     "台化",
+     1080848423,
+     -4.02
+    ],
+    [
+     "1314",
+     "中石化",
+     70153487,
+     -1.31
+    ],
+    [
+     "1312",
+     "國喬",
+     44427671,
+     -2.78
+    ],
+    [
+     "4303",
+     "信立",
+     14571100,
+     -4.28
+    ],
+    [
+     "1313",
+     "聯成",
+     14533496,
+     -1.42
+    ],
+    [
+     "4306",
+     "炎洲",
+     11151768,
+     -1.21
+    ],
+    [
+     "1304",
+     "台聚",
+     11139267,
+     -1.43
+    ],
+    [
+     "1307",
+     "三芳",
+     8395632,
+     -1.92
+    ],
+    [
+     "1309",
+     "台達化",
+     8206180,
+     0.49
+    ],
+    [
+     "1308",
+     "亞聚",
+     6668795,
+     -0.87
+    ],
+    [
+     "1310",
+     "台苯",
+     5409860,
+     -2.63
+    ],
+    [
+     "1325",
+     "恆大",
+     4833039,
+     1.52
+    ],
+    [
+     "1305",
+     "華夏",
+     4719763,
+     -1.46
+    ],
+    [
+     "1323",
+     "永裕",
+     2982564,
+     -0.67
+    ],
+    [
+     "1321",
+     "大洋",
+     1880244,
+     0.47
+    ],
+    [
+     "1337",
+     "再生-KY",
+     1089141,
+     -1.13
+    ],
+    [
+     "1315",
+     "達新",
+     901559,
+     -0.3
+    ],
+    [
+     "1341",
+     "富林-KY",
+     755853,
+     0.32
+    ],
+    [
+     "1340",
+     "勝悅-KY",
+     714283,
+     -2.68
+    ],
+    [
+     "4305",
+     "世坤",
+     238500,
+     1.53
+    ],
+    [
+     "1324",
+     "地球",
+     124890,
+     -0.33
+    ],
+    [
+     "9950",
+     "萬國通",
+     112040,
+     0.0
+    ],
+    [
+     "4304",
+     "勝昱",
+     26000,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "電機機械",
+   "value": 20747996305,
+   "count": 101,
+   "pct": -0.88,
+   "top": [
+    [
+     "3167",
+     "大量",
+     5726951397,
+     -5.23
+    ],
+    [
+     "2049",
+     "上銀",
+     2920508258,
+     -2.94
+    ],
+    [
+     "1560",
+     "中砂",
+     1971593847,
+     -4.47
+    ],
+    [
+     "4576",
+     "大銀微系統",
+     1503716972,
+     6.19
+    ],
+    [
+     "8996",
+     "高力",
+     1471432240,
+     9.91
+    ],
+    [
+     "1519",
+     "華城",
+     1209295190,
+     -5.75
+    ],
+    [
+     "4526",
+     "東台",
+     1187668162,
+     9.92
+    ],
+    [
+     "7750",
+     "新代",
+     640029745,
+     -1.11
+    ],
+    [
+     "1504",
+     "東元",
+     509212071,
+     -3.87
+    ],
+    [
+     "1590",
+     "亞德客-KY",
+     490816865,
+     -1.46
+    ],
+    [
+     "4533",
+     "協易機",
+     450920150,
+     10.0
+    ],
+    [
+     "1513",
+     "中興電",
+     290938278,
+     -3.82
+    ],
+    [
+     "3162",
+     "精確",
+     220155900,
+     -5.31
+    ],
+    [
+     "4540",
+     "全球傳動",
+     192654550,
+     2.37
+    ],
+    [
+     "1597",
+     "直得",
+     184878387,
+     -0.88
+    ],
+    [
+     "6609",
+     "瀧澤科",
+     167011650,
+     10.0
+    ],
+    [
+     "1528",
+     "恩德",
+     166888964,
+     -0.44
+    ],
+    [
+     "8027",
+     "鈦昇",
+     141847500,
+     0.82
+    ],
+    [
+     "2371",
+     "大同",
+     126327699,
+     -2.94
+    ],
+    [
+     "1503",
+     "士電",
+     112691205,
+     -2.07
+    ],
+    [
+     "4566",
+     "時碩工業",
+     104940792,
+     -3.46
+    ],
+    [
+     "3685",
+     "元創精密",
+     103747600,
+     1.49
+    ],
+    [
+     "6425",
+     "易發",
+     77973900,
+     -2.79
+    ],
+    [
+     "3379",
+     "彬台",
+     77405650,
+     9.96
+    ],
+    [
+     "4571",
+     "鈞興-KY",
+     73329675,
+     0.3
+    ]
+   ]
+  },
+  {
+   "name": "玻璃陶瓷",
+   "value": 18346490720,
+   "count": 5,
+   "pct": -3.08,
+   "top": [
+    [
+     "1802",
+     "台玻",
+     18274577429,
+     -3.08
+    ],
+    [
+     "1809",
+     "中釉",
+     55583414,
+     -4.38
+    ],
+    [
+     "1810",
+     "和成",
+     14088937,
+     -2.18
+    ],
+    [
+     "1806",
+     "冠軍",
+     1449546,
+     -2.19
+    ],
+    [
+     "1817",
+     "凱撒衛",
+     791394,
+     -0.25
+    ]
+   ]
+  },
+  {
+   "name": "航運業",
+   "value": 14975904156,
+   "count": 34,
+   "pct": 0.52,
+   "top": [
+    [
+     "2603",
+     "長榮",
+     9040091105,
+     0.79
+    ],
+    [
+     "2618",
+     "長榮航",
+     1573921327,
+     -2.19
+    ],
+    [
+     "2615",
+     "萬海",
+     1481344502,
+     3.96
+    ],
+    [
+     "2610",
+     "華航",
+     1028506638,
+     -1.13
+    ],
+    [
+     "2609",
+     "陽明",
+     730016400,
+     0.88
+    ],
+    [
+     "2606",
+     "裕民",
+     232182686,
+     -0.58
+    ],
+    [
+     "2634",
+     "漢翔",
+     184451826,
+     -1.03
+    ],
+    [
+     "2637",
+     "慧洋-KY",
+     122423433,
+     -0.67
+    ],
+    [
+     "2645",
+     "長榮航太",
+     94334605,
+     -2.15
+    ],
+    [
+     "2633",
+     "台灣高鐵",
+     88888084,
+     -0.99
+    ],
+    [
+     "2605",
+     "新興",
+     71595146,
+     -0.94
+    ],
+    [
+     "6757",
+     "台灣虎航",
+     56623231,
+     -2.79
+    ],
+    [
+     "2646",
+     "星宇航空",
+     56061344,
+     -1.57
+    ],
+    [
+     "6753",
+     "龍德造船",
+     42020388,
+     -2.38
+    ],
+    [
+     "2208",
+     "台船",
+     24781380,
+     -1.89
+    ],
+    [
+     "2636",
+     "台驊控股",
+     21923182,
+     -0.14
+    ],
+    [
+     "5608",
+     "四維航",
+     19094288,
+     -1.0
+    ],
+    [
+     "2607",
+     "榮運",
+     16653565,
+     0.36
+    ],
+    [
+     "2617",
+     "台航",
+     16130741,
+     -1.95
+    ],
+    [
+     "2630",
+     "亞航",
+     15639601,
+     -2.34
+    ],
+    [
+     "2641",
+     "正德",
+     12922650,
+     0.32
+    ],
+    [
+     "5607",
+     "遠雄港",
+     12387254,
+     1.05
+    ],
+    [
+     "5609",
+     "中菲行",
+     8732400,
+     -0.39
+    ],
+    [
+     "2601",
+     "益航",
+     5552123,
+     -0.6
+    ],
+    [
+     "2612",
+     "中航",
+     5326344,
+     -1.11
+    ]
+   ]
+  },
+  {
+   "name": "資訊服務",
+   "value": 10204755830,
+   "count": 47,
+   "pct": 0.41,
+   "top": [
+    [
+     "2468",
+     "華經",
+     2281557001,
+     -3.37
+    ],
+    [
+     "2471",
+     "資通",
+     1947184767,
+     3.31
+    ],
+    [
+     "8099",
+     "大世科",
+     1450874500,
+     5.37
+    ],
+    [
+     "3029",
+     "零壹",
+     771806192,
+     -2.96
+    ],
+    [
+     "6148",
+     "驊宏資",
+     517725050,
+     -5.46
+    ],
+    [
+     "6140",
+     "訊達",
+     461165350,
+     9.91
+    ],
+    [
+     "7767",
+     "仁大資訊",
+     443797900,
+     2.0
+    ],
+    [
+     "2453",
+     "凌群",
+     425811094,
+     -3.85
+    ],
+    [
+     "6112",
+     "邁達特",
+     348937398,
+     -1.53
+    ],
+    [
+     "6221",
+     "晉泰",
+     320838150,
+     6.01
+    ],
+    [
+     "3147",
+     "大綜",
+     234650500,
+     -3.24
+    ],
+    [
+     "6214",
+     "精誠",
+     165168756,
+     0.84
+    ],
+    [
+     "6751",
+     "智聯服務",
+     136422100,
+     -2.53
+    ],
+    [
+     "2480",
+     "敦陽科",
+     134615976,
+     -3.9
+    ],
+    [
+     "6163",
+     "華電網",
+     109314300,
+     -6.77
+    ],
+    [
+     "5202",
+     "力新",
+     83470050,
+     -5.42
+    ],
+    [
+     "6590",
+     "普鴻",
+     81893100,
+     -0.11
+    ],
+    [
+     "5203",
+     "訊連",
+     64674789,
+     6.98
+    ],
+    [
+     "4953",
+     "緯致",
+     35447500,
+     -1.42
+    ],
+    [
+     "6697",
+     "東捷資訊",
+     33484100,
+     3.09
+    ],
+    [
+     "8272",
+     "全景軟體",
+     31519300,
+     -4.1
+    ],
+    [
+     "3570",
+     "大塚",
+     26176000,
+     0.0
+    ],
+    [
+     "6231",
+     "系微",
+     25439000,
+     -2.9
+    ],
+    [
+     "2427",
+     "三商電",
+     10416126,
+     -1.33
+    ],
+    [
+     "5410",
+     "國眾",
+     9593250,
+     0.31
+    ]
+   ]
+  },
+  {
+   "name": "其他",
+   "value": 8790078288,
+   "count": 92,
+   "pct": -1.15,
+   "top": [
+    [
+     "5871",
+     "中租-KY",
+     3419647513,
+     -0.62
+    ],
+    [
+     "6199",
+     "天品",
+     1754576000,
+     0.29
+    ],
+    [
+     "9933",
+     "中鼎",
+     847326184,
+     -0.85
+    ],
+    [
+     "2221",
+     "大甲",
+     819273500,
+     -5.26
+    ],
+    [
+     "5314",
+     "世紀*",
+     421346200,
+     -2.07
+    ],
+    [
+     "8033",
+     "雷虎",
+     196464023,
+     -3.36
+    ],
+    [
+     "6957",
+     "裕慶-KY",
+     189315813,
+     0.98
+    ],
+    [
+     "9945",
+     "潤泰新",
+     148445975,
+     -1.35
+    ],
+    [
+     "5284",
+     "jpp-KY",
+     116869734,
+     -4.82
+    ],
+    [
+     "9939",
+     "宏全",
+     102418964,
+     0.0
+    ],
+    [
+     "1416",
+     "廣豐",
+     97510600,
+     -7.84
+    ],
+    [
+     "9917",
+     "中保科",
+     71529259,
+     -0.94
+    ],
+    [
+     "4556",
+     "旭然",
+     68489000,
+     0.57
+    ],
+    [
+     "6179",
+     "亞通",
+     67587850,
+     -1.12
+    ],
+    [
+     "9941",
+     "裕融",
+     53878144,
+     0.0
+    ],
+    [
+     "5209",
+     "新鼎",
+     43684500,
+     -2.83
+    ],
+    [
+     "8936",
+     "國統",
+     43131700,
+     -2.61
+    ],
+    [
+     "9938",
+     "百和",
+     40148401,
+     -1.62
+    ],
+    [
+     "7777",
+     "能率亞洲",
+     32492450,
+     1.42
+    ],
+    [
+     "4541",
+     "晟田",
+     31576650,
+     -3.35
+    ],
+    [
+     "9925",
+     "新保",
+     21132097,
+     -0.5
+    ],
+    [
+     "6592",
+     "和潤企業",
+     15786772,
+     0.56
+    ],
+    [
+     "1342",
+     "八貫",
+     14410669,
+     1.05
+    ],
+    [
+     "9907",
+     "統一實",
+     12838490,
+     -1.14
+    ],
+    [
+     "3040",
+     "遠見",
+     12659950,
+     -1.11
+    ]
+   ]
+  },
+  {
+   "name": "生技醫療",
+   "value": 5773516458,
+   "count": 156,
+   "pct": -2.03,
+   "top": [
+    [
+     "6446",
+     "藥華藥",
+     2696564495,
+     -1.98
+    ],
+    [
+     "6919",
+     "康霈*",
+     389627502,
+     -2.71
+    ],
+    [
+     "6949",
+     "沛爾*-創",
+     296412955,
+     1.02
+    ],
+    [
+     "4174",
+     "浩鼎",
+     241433600,
+     -10.0
+    ],
+    [
+     "6472",
+     "保瑞",
+     185621516,
+     -2.45
+    ],
+    [
+     "6782",
+     "視陽",
+     177844102,
+     -3.36
+    ],
+    [
+     "6620",
+     "漢達",
+     174766100,
+     -7.25
+    ],
+    [
+     "1795",
+     "美時",
+     174195913,
+     -5.24
+    ],
+    [
+     "4147",
+     "中裕",
+     172334700,
+     4.49
+    ],
+    [
+     "7799",
+     "禾榮科",
+     157595922,
+     -2.45
+    ],
+    [
+     "6467",
+     "泰合",
+     93793550,
+     2.28
+    ],
+    [
+     "6861",
+     "睿生光電",
+     59826389,
+     -2.75
+    ],
+    [
+     "4105",
+     "東洋",
+     55771400,
+     0.25
+    ],
+    [
+     "3218",
+     "大學光",
+     55120000,
+     0.39
+    ],
+    [
+     "6491",
+     "晶碩",
+     54411362,
+     -2.02
+    ],
+    [
+     "6547",
+     "高端疫苗",
+     49255450,
+     -1.08
+    ],
+    [
+     "4771",
+     "望隼",
+     48727759,
+     -1.74
+    ],
+    [
+     "4743",
+     "合一",
+     37529750,
+     -2.34
+    ],
+    [
+     "6617",
+     "共信-KY",
+     30655700,
+     -2.58
+    ],
+    [
+     "7827",
+     "漢康-KY創",
+     30205348,
+     9.91
+    ],
+    [
+     "4123",
+     "晟德",
+     29295850,
+     -1.01
+    ],
+    [
+     "4198",
+     "欣大健康",
+     27186800,
+     0.0
+    ],
+    [
+     "8436",
+     "大江",
+     22878100,
+     0.8
+    ],
+    [
+     "6589",
+     "台康生技",
+     19517675,
+     -2.24
+    ],
+    [
+     "4736",
+     "泰博",
+     18667007,
+     -0.42
+    ]
+   ]
+  },
+  {
+   "name": "數位雲端",
+   "value": 4618055181,
+   "count": 38,
+   "pct": 1.85,
+   "top": [
+    [
+     "7765",
+     "中華資安",
+     1771937448,
+     -0.74
+    ],
+    [
+     "6690",
+     "安碁資訊",
+     872064000,
+     1.98
+    ],
+    [
+     "6870",
+     "騰雲",
+     717162000,
+     9.98
+    ],
+    [
+     "8932",
+     "智通*",
+     352619700,
+     1.13
+    ],
+    [
+     "6925",
+     "意藍",
+     219360000,
+     9.69
+    ],
+    [
+     "6614",
+     "資拓宏宇",
+     218686227,
+     -4.04
+    ],
+    [
+     "6689",
+     "伊雲谷",
+     99361226,
+     -3.61
+    ],
+    [
+     "6902",
+     "GOGOLOOK",
+     95316860,
+     0.39
+    ],
+    [
+     "8454",
+     "富邦媒",
+     79423769,
+     -2.05
+    ],
+    [
+     "6811",
+     "宏碁資訊",
+     56543000,
+     -2.89
+    ],
+    [
+     "7714",
+     "創泓科技",
+     21554500,
+     0.35
+    ],
+    [
+     "5287",
+     "數字",
+     18331000,
+     -0.42
+    ],
+    [
+     "6165",
+     "浪凡",
+     13369356,
+     0.0
+    ],
+    [
+     "7722",
+     "LINEPAY",
+     10945329,
+     -0.43
+    ],
+    [
+     "3130",
+     "一零四",
+     10621884,
+     0.49
+    ],
+    [
+     "7805",
+     "威聯通",
+     9350500,
+     -2.3
+    ],
+    [
+     "6741",
+     "91APP*-KY",
+     8784950,
+     3.35
+    ],
+    [
+     "5321",
+     "美而快",
+     6222600,
+     -3.31
+    ],
+    [
+     "8044",
+     "網家",
+     4655800,
+     -1.75
+    ],
+    [
+     "6763",
+     "綠界科技*",
+     4285450,
+     -1.74
+    ],
+    [
+     "2640",
+     "大車隊",
+     3505000,
+     -1.06
+    ],
+    [
+     "7721",
+     "微程式",
+     3461930,
+     -0.22
+    ],
+    [
+     "7823",
+     "奧義賽博-KY創",
+     2913315,
+     -2.34
+    ],
+    [
+     "7738",
+     "東聯互動",
+     2859500,
+     -1.32
+    ],
+    [
+     "6865",
+     "偉康科技",
+     2652700,
+     -2.93
+    ]
+   ]
+  },
+  {
+   "name": "電子通路",
+   "value": 3960623534,
+   "count": 37,
+   "pct": -1.18,
+   "top": [
+    [
+     "3702",
+     "大聯大",
+     1023882680,
+     -0.12
+    ],
+    [
+     "3036",
+     "文曄",
+     794957994,
+     -2.58
+    ],
+    [
+     "5434",
+     "崇越",
+     487327574,
+     -2.25
+    ],
+    [
+     "2347",
+     "聯強",
+     462989325,
+     0.14
+    ],
+    [
+     "8112",
+     "至上",
+     323637557,
+     0.63
+    ],
+    [
+     "3055",
+     "蔚華科",
+     152669621,
+     -4.58
+    ],
+    [
+     "8096",
+     "擎亞",
+     103900800,
+     -3.24
+    ],
+    [
+     "8070",
+     "長華*",
+     91917832,
+     0.44
+    ],
+    [
+     "3010",
+     "華立",
+     88371594,
+     1.34
+    ],
+    [
+     "3033",
+     "威健",
+     79113199,
+     -1.78
+    ],
+    [
+     "3209",
+     "全科",
+     50187029,
+     -1.12
+    ],
+    [
+     "6227",
+     "茂綸",
+     45500800,
+     -1.0
+    ],
+    [
+     "3048",
+     "益登",
+     41091083,
+     -2.63
+    ],
+    [
+     "6265",
+     "方土昶",
+     38038750,
+     -3.86
+    ],
+    [
+     "3028",
+     "增你強",
+     32152062,
+     -1.08
+    ],
+    [
+     "3312",
+     "弘憶股",
+     29488963,
+     -2.15
+    ],
+    [
+     "3444",
+     "利機",
+     28773000,
+     -9.62
+    ],
+    [
+     "6908",
+     "宏碁遊戲-創",
+     19803168,
+     9.85
+    ],
+    [
+     "6189",
+     "豐藝",
+     17047608,
+     -1.49
+    ],
+    [
+     "3528",
+     "安馳",
+     16199268,
+     -4.32
+    ],
+    [
+     "3054",
+     "立萬利",
+     8515425,
+     -0.64
+    ],
+    [
+     "2414",
+     "精技",
+     6773315,
+     -0.32
+    ],
+    [
+     "6270",
+     "倍微",
+     3045600,
+     -1.51
+    ],
+    [
+     "6776",
+     "展碁國際",
+     2106295,
+     -0.4
+    ],
+    [
+     "8068",
+     "全達",
+     1938800,
+     -1.11
+    ]
+   ]
+  },
+  {
+   "name": "化學工業",
+   "value": 3200893750,
+   "count": 42,
+   "pct": -3.14,
+   "top": [
+    [
+     "4722",
+     "國精化",
+     490200878,
+     -0.96
+    ],
+    [
+     "1709",
+     "和益",
+     476701920,
+     -6.26
+    ],
+    [
+     "1711",
+     "永光",
+     236610827,
+     -5.17
+    ],
+    [
+     "4720",
+     "德淵",
+     232109281,
+     0.21
+    ],
+    [
+     "1717",
+     "長興",
+     181359082,
+     -4.06
+    ],
+    [
+     "4763",
+     "材料*-KY",
+     170193469,
+     -3.26
+    ],
+    [
+     "4772",
+     "台特化",
+     161845000,
+     -2.76
+    ],
+    [
+     "4764",
+     "雙鍵",
+     133331421,
+     -8.29
+    ],
+    [
+     "1727",
+     "中華化",
+     121958814,
+     -4.17
+    ],
+    [
+     "4770",
+     "上品",
+     109735042,
+     -3.7
+    ],
+    [
+     "1714",
+     "和桐",
+     107217054,
+     -3.37
+    ],
+    [
+     "1722",
+     "台肥",
+     89582099,
+     -0.69
+    ],
+    [
+     "4768",
+     "晶呈科技",
+     89523500,
+     -4.62
+    ],
+    [
+     "1708",
+     "東鹼",
+     81180933,
+     -2.26
+    ],
+    [
+     "1773",
+     "勝一",
+     79571261,
+     0.35
+    ],
+    [
+     "4766",
+     "南寶",
+     63500348,
+     -1.69
+    ],
+    [
+     "6509",
+     "聚和",
+     54648400,
+     1.93
+    ],
+    [
+     "1718",
+     "中纖",
+     48024705,
+     -3.05
+    ],
+    [
+     "1710",
+     "東聯",
+     37363426,
+     -3.19
+    ],
+    [
+     "4707",
+     "磐亞",
+     33709150,
+     -0.82
+    ],
+    [
+     "4716",
+     "大立",
+     31890500,
+     -1.51
+    ],
+    [
+     "4755",
+     "三福化",
+     27650548,
+     -3.75
+    ],
+    [
+     "1723",
+     "中碳",
+     21576638,
+     1.2
+    ],
+    [
+     "4739",
+     "康普",
+     21215700,
+     -3.01
+    ],
+    [
+     "4721",
+     "美琪瑪",
+     20762400,
+     -1.02
+    ]
+   ]
+  },
+  {
+   "name": "鋼鐵工業",
+   "value": 2925436993,
+   "count": 47,
+   "pct": 3.06,
+   "top": [
+    [
+     "2027",
+     "大成鋼",
+     1195807194,
+     4.28
+    ],
+    [
+     "2002",
+     "中鋼",
+     602944614,
+     -1.69
+    ],
+    [
+     "8415",
+     "大國鋼",
+     531778600,
+     9.96
+    ],
+    [
+     "2006",
+     "東和鋼鐵",
+     77695934,
+     -1.06
+    ],
+    [
+     "3004",
+     "豐達科",
+     76906751,
+     0.0
+    ],
+    [
+     "9958",
+     "世紀鋼",
+     59121684,
+     -2.72
+    ],
+    [
+     "2030",
+     "彰源",
+     47190073,
+     -1.07
+    ],
+    [
+     "2033",
+     "佳大",
+     46631722,
+     1.21
+    ],
+    [
+     "2211",
+     "長榮鋼",
+     34053084,
+     -0.26
+    ],
+    [
+     "2031",
+     "新光鋼",
+     25221198,
+     -0.12
+    ],
+    [
+     "2034",
+     "允強",
+     24593793,
+     -1.83
+    ],
+    [
+     "5013",
+     "強新",
+     23243950,
+     -0.61
+    ],
+    [
+     "5009",
+     "榮剛",
+     23083200,
+     -1.39
+    ],
+    [
+     "2023",
+     "燁輝",
+     22887787,
+     0.37
+    ],
+    [
+     "2010",
+     "春源",
+     19671272,
+     -1.16
+    ],
+    [
+     "2014",
+     "中鴻",
+     17029438,
+     -1.12
+    ],
+    [
+     "2009",
+     "第一銅",
+     16752074,
+     -1.15
+    ],
+    [
+     "2015",
+     "豐興",
+     15552404,
+     0.16
+    ],
+    [
+     "2069",
+     "運錩",
+     11342036,
+     -0.22
+    ],
+    [
+     "2020",
+     "美亞",
+     6582939,
+     -0.92
+    ],
+    [
+     "2063",
+     "世鎧",
+     5889650,
+     -1.79
+    ],
+    [
+     "2029",
+     "盛餘",
+     5665735,
+     0.24
+    ],
+    [
+     "5016",
+     "松和",
+     4276100,
+     0.37
+    ],
+    [
+     "2025",
+     "千興",
+     3897052,
+     -0.21
+    ],
+    [
+     "2064",
+     "晉椿",
+     3783700,
+     -3.04
+    ]
+   ]
+  },
+  {
+   "name": "紡織纖維",
+   "value": 2847015676,
+   "count": 50,
+   "pct": 0.43,
+   "top": [
+    [
+     "1476",
+     "儒鴻",
+     1242737420,
+     -0.52
+    ],
+    [
+     "1477",
+     "聚陽",
+     975057021,
+     2.26
+    ],
+    [
+     "1402",
+     "遠東新",
+     359729218,
+     -0.57
+    ],
+    [
+     "1409",
+     "新纖",
+     124535142,
+     -1.84
+    ],
+    [
+     "4441",
+     "振大環球",
+     46470924,
+     1.69
+    ],
+    [
+     "1434",
+     "福懋",
+     24711343,
+     -1.24
+    ],
+    [
+     "1444",
+     "力麗",
+     13246127,
+     0.65
+    ],
+    [
+     "1440",
+     "南紡",
+     7963086,
+     0.0
+    ],
+    [
+     "1467",
+     "南緯",
+     7360608,
+     6.82
+    ],
+    [
+     "1455",
+     "集盛",
+     4069722,
+     -1.25
+    ],
+    [
+     "4438",
+     "廣越",
+     3794840,
+     0.1
+    ],
+    [
+     "1447",
+     "力鵬",
+     3178275,
+     1.36
+    ],
+    [
+     "1457",
+     "宜進",
+     3021390,
+     0.39
+    ],
+    [
+     "1473",
+     "台南",
+     2802079,
+     -0.33
+    ],
+    [
+     "4417",
+     "金洲",
+     2682400,
+     -0.66
+    ],
+    [
+     "1464",
+     "得力",
+     2276919,
+     -1.67
+    ],
+    [
+     "1460",
+     "宏遠",
+     2147391,
+     0.16
+    ],
+    [
+     "1449",
+     "佳和",
+     2094268,
+     0.5
+    ],
+    [
+     "1419",
+     "新紡",
+     1975876,
+     0.0
+    ],
+    [
+     "1446",
+     "宏和",
+     1972503,
+     -0.4
+    ],
+    [
+     "1459",
+     "聯發",
+     1119774,
+     -0.3
+    ],
+    [
+     "4439",
+     "冠星-KY",
+     1112847,
+     1.97
+    ],
+    [
+     "1410",
+     "南染",
+     1088280,
+     -1.91
+    ],
+    [
+     "1466",
+     "聚隆",
+     1074793,
+     -3.32
+    ],
+    [
+     "1465",
+     "偉全",
+     986544,
+     -2.83
+    ]
+   ]
+  },
+  {
+   "name": "綠能環保",
+   "value": 2213210144,
+   "count": 45,
+   "pct": -3.76,
+   "top": [
+    [
+     "7610",
+     "聯友金屬-創",
+     1340195829,
+     -5.97
+    ],
+    [
+     "6944",
+     "兆聯實業",
+     351146124,
+     -0.34
+    ],
+    [
+     "8422",
+     "可寧衛*",
+     82034594,
+     -2.04
+    ],
+    [
+     "2072",
+     "世紀能源",
+     72210212,
+     -1.88
+    ],
+    [
+     "6873",
+     "泓德能源",
+     53438689,
+     9.88
+    ],
+    [
+     "3551",
+     "世禾",
+     43756000,
+     -2.65
+    ],
+    [
+     "3708",
+     "上緯投控",
+     25596986,
+     -2.87
+    ],
+    [
+     "8390",
+     "金益鼎",
+     23405500,
+     -2.15
+    ],
+    [
+     "7786",
+     "東方風能",
+     22285388,
+     -2.12
+    ],
+    [
+     "5432",
+     "新門",
+     22007000,
+     -1.83
+    ],
+    [
+     "6803",
+     "崑鼎",
+     21708000,
+     -0.4
+    ],
+    [
+     "6869",
+     "雲豹能源",
+     20881535,
+     -0.93
+    ],
+    [
+     "6994",
+     "富威電力",
+     19151217,
+     -1.49
+    ],
+    [
+     "7740",
+     "熙特爾-創",
+     16213251,
+     -4.83
+    ],
+    [
+     "8476",
+     "台境*",
+     15507399,
+     9.28
+    ],
+    [
+     "6894",
+     "衛司特",
+     15278000,
+     -2.33
+    ],
+    [
+     "6947",
+     "台鎔科技",
+     11374394,
+     -1.44
+    ],
+    [
+     "8341",
+     "日友",
+     8929114,
+     0.0
+    ],
+    [
+     "8473",
+     "山林水",
+     6982316,
+     -0.81
+    ],
+    [
+     "5292",
+     "華懋",
+     5873165,
+     0.0
+    ],
+    [
+     "8438",
+     "昶昕",
+     5456360,
+     -3.01
+    ],
+    [
+     "9955",
+     "佳龍",
+     3321487,
+     -1.41
+    ],
+    [
+     "8171",
+     "天宇",
+     2849800,
+     -1.98
+    ],
+    [
+     "7715",
+     "裕山",
+     2750150,
+     2.44
+    ],
+    [
+     "6951",
+     "青新-創",
+     2574827,
+     -1.0
+    ]
+   ]
+  },
+  {
+   "name": "文化創意",
+   "value": 1723958100,
+   "count": 24,
+   "pct": -0.08,
+   "top": [
+    [
+     "3293",
+     "鈊象",
+     1597127000,
+     -0.12
+    ],
+    [
+     "5263",
+     "智崴",
+     23149400,
+     -1.51
+    ],
+    [
+     "6596",
+     "寬宏藝術",
+     21954100,
+     -1.8
+    ],
+    [
+     "5478",
+     "智冠",
+     20227700,
+     -1.35
+    ],
+    [
+     "7584",
+     "樂意",
+     19173650,
+     9.95
+    ],
+    [
+     "3546",
+     "宇峻",
+     11136800,
+     -0.71
+    ],
+    [
+     "6180",
+     "橘子",
+     10475550,
+     -0.92
+    ],
+    [
+     "8446",
+     "華研",
+     7611900,
+     -2.04
+    ],
+    [
+     "6111",
+     "光聚晶電",
+     5429650,
+     1.36
+    ],
+    [
+     "3086",
+     "華義*",
+     1746950,
+     -0.28
+    ],
+    [
+     "6101",
+     "寬魚國際",
+     1734800,
+     0.28
+    ],
+    [
+     "3083",
+     "網龍",
+     1094000,
+     -0.77
+    ],
+    [
+     "9949",
+     "琉園",
+     766650,
+     1.48
+    ],
+    [
+     "8923",
+     "時報",
+     579100,
+     -6.5
+    ],
+    [
+     "6294",
+     "智基",
+     474450,
+     -3.16
+    ],
+    [
+     "8450",
+     "霹靂",
+     285500,
+     0.0
+    ],
+    [
+     "4946",
+     "辣椒",
+     248900,
+     -3.53
+    ],
+    [
+     "6482",
+     "弘煜科",
+     181450,
+     0.0
+    ],
+    [
+     "6542",
+     "隆中",
+     180950,
+     -2.29
+    ],
+    [
+     "6856",
+     "鑫傳",
+     123600,
+     -1.99
+    ],
+    [
+     "2926",
+     "誠品生活",
+     84050,
+     -2.28
+    ],
+    [
+     "4806",
+     "桂田文創",
+     72000,
+     -5.26
+    ],
+    [
+     "6169",
+     "昱泉",
+     51000,
+     2.5
+    ],
+    [
+     "6144",
+     "得利影",
+     48950,
+     0.41
+    ]
+   ]
+  },
+  {
+   "name": "建材營造",
+   "value": 1250601742,
+   "count": 84,
+   "pct": 0.61,
+   "top": [
+    [
+     "1808",
+     "潤隆",
+     227988357,
+     4.06
+    ],
+    [
+     "2597",
+     "潤弘",
+     218042742,
+     0.0
+    ],
+    [
+     "2542",
+     "興富發",
+     117569463,
+     -0.52
+    ],
+    [
+     "2548",
+     "華固",
+     88202206,
+     0.32
+    ],
+    [
+     "5522",
+     "遠雄",
+     62854175,
+     1.6
+    ],
+    [
+     "2504",
+     "國產",
+     42386367,
+     -0.16
+    ],
+    [
+     "2515",
+     "中工",
+     31817008,
+     -2.19
+    ],
+    [
+     "2501",
+     "國建",
+     29012694,
+     -1.16
+    ],
+    [
+     "2543",
+     "皇昌",
+     23746704,
+     -0.4
+    ],
+    [
+     "5534",
+     "長虹",
+     22416282,
+     0.0
+    ],
+    [
+     "3056",
+     "富華新",
+     22028463,
+     0.42
+    ],
+    [
+     "6177",
+     "達麗",
+     21662713,
+     -1.06
+    ],
+    [
+     "2520",
+     "冠德",
+     20865580,
+     -0.63
+    ],
+    [
+     "2540",
+     "愛山林",
+     20480163,
+     2.68
+    ],
+    [
+     "2535",
+     "達欣工",
+     17370900,
+     -0.46
+    ],
+    [
+     "5508",
+     "永信建",
+     16503750,
+     0.77
+    ],
+    [
+     "5519",
+     "隆大",
+     16034503,
+     0.0
+    ],
+    [
+     "3703",
+     "欣陸",
+     16003259,
+     -0.95
+    ],
+    [
+     "2539",
+     "櫻花建",
+     15280308,
+     1.38
+    ],
+    [
+     "2505",
+     "國揚",
+     14805781,
+     -0.62
+    ],
+    [
+     "2527",
+     "宏璟",
+     14381285,
+     0.26
+    ],
+    [
+     "5521",
+     "工信",
+     13175751,
+     0.0
+    ],
+    [
+     "2534",
+     "宏盛",
+     13165198,
+     -3.38
+    ],
+    [
+     "2546",
+     "根基",
+     13148673,
+     -1.41
+    ],
+    [
+     "5515",
+     "建國",
+     12292047,
+     0.47
+    ]
+   ]
+  },
+  {
+   "name": "油電燃氣",
+   "value": 1201432470,
+   "count": 12,
+   "pct": -4.52,
+   "top": [
+    [
+     "6505",
+     "台塑化",
+     1108138215,
+     -4.78
+    ],
+    [
+     "8926",
+     "台汽電",
+     80738685,
+     -1.6
+    ],
+    [
+     "9937",
+     "全國",
+     4220166,
+     -0.56
+    ],
+    [
+     "9908",
+     "大台北",
+     2234134,
+     0.0
+    ],
+    [
+     "9931",
+     "欣高",
+     1655418,
+     1.0
+    ],
+    [
+     "8927",
+     "北基",
+     1154850,
+     -1.54
+    ],
+    [
+     "8908",
+     "欣雄",
+     915942,
+     0.0
+    ],
+    [
+     "9926",
+     "新海",
+     756686,
+     -0.2
+    ],
+    [
+     "2616",
+     "山隆",
+     751184,
+     0.0
+    ],
+    [
+     "9918",
+     "欣天然",
+     419890,
+     -0.24
+    ],
+    [
+     "8917",
+     "欣泰",
+     370700,
+     0.57
+    ],
+    [
+     "8931",
+     "大汽電",
+     76600,
+     0.13
+    ]
+   ]
+  },
+  {
+   "name": "汽車工業",
+   "value": 1159803658,
+   "count": 43,
+   "pct": -0.54,
+   "top": [
+    [
+     "2254",
+     "巨鎧精密-創",
+     356411396,
+     0.89
+    ],
+    [
+     "1319",
+     "東陽",
+     178043060,
+     -0.44
+    ],
+    [
+     "2207",
+     "和泰車",
+     140519820,
+     -0.57
+    ],
+    [
+     "4551",
+     "智伸科",
+     61445632,
+     -1.52
+    ],
+    [
+     "2233",
+     "宇隆",
+     56359724,
+     -0.5
+    ],
+    [
+     "2206",
+     "三陽工業",
+     47902626,
+     -1.46
+    ],
+    [
+     "1536",
+     "和大",
+     39091680,
+     -1.41
+    ],
+    [
+     "3717",
+     "聯嘉投控",
+     38299441,
+     -3.73
+    ],
+    [
+     "6605",
+     "帝寶",
+     35516782,
+     -1.97
+    ],
+    [
+     "2201",
+     "裕隆",
+     28496876,
+     -0.41
+    ],
+    [
+     "2204",
+     "中華",
+     28172654,
+     -1.63
+    ],
+    [
+     "2241",
+     "艾姆勒",
+     24470935,
+     -1.23
+    ],
+    [
+     "2236",
+     "百達-KY",
+     14914306,
+     -2.12
+    ],
+    [
+     "1524",
+     "耿鼎",
+     13333397,
+     -2.91
+    ],
+    [
+     "1563",
+     "巧新",
+     11628383,
+     -1.36
+    ],
+    [
+     "2231",
+     "為升",
+     10571064,
+     -2.51
+    ],
+    [
+     "1522",
+     "堤維西",
+     8469966,
+     -1.87
+    ],
+    [
+     "2239",
+     "英利-KY",
+     7581061,
+     -9.63
+    ],
+    [
+     "2247",
+     "汎德永業",
+     7512634,
+     -0.24
+    ],
+    [
+     "2258",
+     "鴻華先進-創",
+     6765524,
+     0.73
+    ],
+    [
+     "2243",
+     "宏旭-KY",
+     6255158,
+     0.78
+    ],
+    [
+     "4569",
+     "六方科-KY",
+     5782933,
+     -1.07
+    ],
+    [
+     "2497",
+     "怡利電",
+     5134449,
+     -3.1
+    ],
+    [
+     "7821",
+     "神數",
+     3183210,
+     0.16
+    ],
+    [
+     "1568",
+     "倉佑",
+     3006025,
+     -1.6
+    ]
+   ]
+  },
+  {
+   "name": "食品工業",
+   "value": 1044360574,
+   "count": 34,
+   "pct": -1.95,
+   "top": [
+    [
+     "1216",
+     "統一",
+     806953119,
+     -2.45
+    ],
+    [
+     "1210",
+     "大成",
+     47816663,
+     -0.39
+    ],
+    [
+     "1229",
+     "聯華",
+     45886102,
+     -0.12
+    ],
+    [
+     "1215",
+     "卜蜂",
+     27639932,
+     0.0
+    ],
+    [
+     "1227",
+     "佳格",
+     20748290,
+     -1.07
+    ],
+    [
+     "1232",
+     "大統益",
+     20138428,
+     0.93
+    ],
+    [
+     "1231",
+     "聯華食",
+     8942129,
+     0.57
+    ],
+    [
+     "7780",
+     "大研生醫*",
+     8751149,
+     0.71
+    ],
+    [
+     "1702",
+     "南僑",
+     8319651,
+     -1.31
+    ],
+    [
+     "1218",
+     "泰山",
+     7103863,
+     -1.32
+    ],
+    [
+     "1217",
+     "愛之味",
+     6676192,
+     -0.44
+    ],
+    [
+     "1201",
+     "味全",
+     5622651,
+     -0.45
+    ],
+    [
+     "1264",
+     "德麥",
+     4194500,
+     0.0
+    ],
+    [
+     "1256",
+     "鮮活果汁-KY",
+     3366271,
+     0.0
+    ],
+    [
+     "1737",
+     "臺鹽",
+     3247447,
+     0.0
+    ],
+    [
+     "1234",
+     "黑松",
+     2462758,
+     -0.48
+    ],
+    [
+     "6846",
+     "綠茵",
+     2369050,
+     -6.45
+    ],
+    [
+     "1219",
+     "福壽",
+     2170672,
+     0.94
+    ],
+    [
+     "7791",
+     "皇家可口",
+     1430619,
+     -0.35
+    ],
+    [
+     "1235",
+     "興泰",
+     1192981,
+     -4.39
+    ],
+    [
+     "1780",
+     "立弘",
+     1150350,
+     -0.2
+    ],
+    [
+     "7743",
+     "金利食安",
+     1123350,
+     -0.99
+    ],
+    [
+     "1236",
+     "宏亞",
+     1003729,
+     0.19
+    ],
+    [
+     "1225",
+     "福懋油",
+     842385,
+     2.38
+    ],
+    [
+     "7806",
+     "精華生醫",
+     809250,
+     1.73
+    ]
+   ]
+  },
+  {
+   "name": "運動休閒",
+   "value": 908847230,
+   "count": 27,
+   "pct": 0.18,
+   "top": [
+    [
+     "9910",
+     "豐泰",
+     266763398,
+     1.63
+    ],
+    [
+     "9904",
+     "寶成",
+     221346017,
+     -0.8
+    ],
+    [
+     "6670",
+     "復盛應用",
+     143287432,
+     0.72
+    ],
+    [
+     "9914",
+     "美利達",
+     62804965,
+     -1.4
+    ],
+    [
+     "9921",
+     "巨大",
+     60328018,
+     0.0
+    ],
+    [
+     "8462",
+     "柏文",
+     27168376,
+     -0.66
+    ],
+    [
+     "6890",
+     "來億-KY",
+     21734343,
+     -1.42
+    ],
+    [
+     "9802",
+     "鈺齊-KY",
+     21311311,
+     1.29
+    ],
+    [
+     "1736",
+     "喬山",
+     21043869,
+     -1.91
+    ],
+    [
+     "4536",
+     "拓凱",
+     15690878,
+     -0.75
+    ],
+    [
+     "6768",
+     "志強-KY",
+     8857372,
+     -0.89
+    ],
+    [
+     "2762",
+     "世界健身-KY",
+     7879057,
+     -1.34
+    ],
+    [
+     "8478",
+     "東哥遊艇",
+     7279500,
+     -0.98
+    ],
+    [
+     "1598",
+     "岱宇",
+     5317265,
+     -1.79
+    ],
+    [
+     "8938",
+     "明安",
+     5079650,
+     0.37
+    ],
+    [
+     "5306",
+     "桂盟",
+     3961042,
+     -0.37
+    ],
+    [
+     "6965",
+     "中傑-KY",
+     3626943,
+     -0.95
+    ],
+    [
+     "8467",
+     "波力-KY",
+     1661328,
+     1.21
+    ],
+    [
+     "8924",
+     "大田",
+     1619150,
+     0.14
+    ],
+    [
+     "7811",
+     "民盛",
+     804500,
+     -0.27
+    ],
+    [
+     "1593",
+     "祺驊",
+     337700,
+     -0.16
+    ],
+    [
+     "8933",
+     "愛地雅",
+     336990,
+     -0.58
+    ],
+    [
+     "1432",
+     "大魯閣",
+     296126,
+     0.36
+    ],
+    [
+     "8928",
+     "鉅明",
+     180150,
+     -0.5
+    ],
+    [
+     "5348",
+     "正能量智能",
+     80350,
+     -2.97
+    ]
+   ]
+  },
+  {
+   "name": "貿易百貨",
+   "value": 878209946,
+   "count": 18,
+   "pct": -0.64,
+   "top": [
+    [
+     "2912",
+     "統一超",
+     718829313,
+     -0.49
+    ],
+    [
+     "2915",
+     "潤泰全",
+     77394336,
+     -1.55
+    ],
+    [
+     "2903",
+     "遠百",
+     46688198,
+     -1.98
+    ],
+    [
+     "2908",
+     "特力",
+     8167105,
+     0.46
+    ],
+    [
+     "2905",
+     "三商",
+     7788438,
+     0.0
+    ],
+    [
+     "2913",
+     "農林",
+     6707865,
+     0.0
+    ],
+    [
+     "4807",
+     "日成-KY",
+     5267125,
+     0.15
+    ],
+    [
+     "5907",
+     "大洋-KY",
+     2199560,
+     -1.56
+    ],
+    [
+     "2901",
+     "欣欣",
+     1209783,
+     0.21
+    ],
+    [
+     "2945",
+     "三商家購",
+     787376,
+     0.57
+    ],
+    [
+     "2906",
+     "高林",
+     740368,
+     0.0
+    ],
+    [
+     "8429",
+     "金麗-KY",
+     615842,
+     -1.47
+    ],
+    [
+     "2910",
+     "統領",
+     451913,
+     1.93
+    ],
+    [
+     "2929",
+     "淘帝-KY",
+     427405,
+     -0.19
+    ],
+    [
+     "2939",
+     "永邑-KY",
+     359550,
+     -0.24
+    ],
+    [
+     "5906",
+     "台南-KY",
+     308152,
+     7.63
+    ],
+    [
+     "2911",
+     "麗嬰房",
+     200411,
+     0.2
+    ],
+    [
+     "8443",
+     "阿瘦",
+     67206,
+     -0.9
+    ]
+   ]
+  },
+  {
+   "name": "電器電纜",
+   "value": 785077548,
+   "count": 17,
+   "pct": -2.71,
+   "top": [
+    [
+     "1605",
+     "華新",
+     447758707,
+     -2.61
+    ],
+    [
+     "2061",
+     "風青",
+     109293400,
+     -5.17
+    ],
+    [
+     "1609",
+     "大亞",
+     87672410,
+     -3.66
+    ],
+    [
+     "1623",
+     "大東電",
+     52090939,
+     1.01
+    ],
+    [
+     "1608",
+     "華榮",
+     22911358,
+     -1.44
+    ],
+    [
+     "1612",
+     "宏泰",
+     17283014,
+     -1.4
+    ],
+    [
+     "1604",
+     "聲寶",
+     9550143,
+     -0.24
+    ],
+    [
+     "1618",
+     "合機",
+     9356353,
+     -2.26
+    ],
+    [
+     "1617",
+     "榮星",
+     6635938,
+     -2.06
+    ],
+    [
+     "1603",
+     "華電",
+     6173258,
+     -2.28
+    ],
+    [
+     "1615",
+     "大山",
+     4439043,
+     -0.98
+    ],
+    [
+     "1611",
+     "中電",
+     4121751,
+     -1.85
+    ],
+    [
+     "1616",
+     "億泰",
+     3933895,
+     0.0
+    ],
+    [
+     "5283",
+     "禾聯碩",
+     2809806,
+     -0.58
+    ],
+    [
+     "1614",
+     "三洋電",
+     736534,
+     0.0
+    ],
+    [
+     "1626",
+     "艾美特-KY",
+     160186,
+     -1.19
+    ],
+    [
+     "4930",
+     "燦星網",
+     150813,
+     -0.77
+    ]
+   ]
+  },
+  {
+   "name": "水泥工業",
+   "value": 760029398,
+   "count": 7,
+   "pct": -0.84,
+   "top": [
+    [
+     "1101",
+     "台泥",
+     471025591,
+     -0.99
+    ],
+    [
+     "1102",
+     "亞泥",
+     271056139,
+     -0.61
+    ],
+    [
+     "1104",
+     "環泥",
+     7858471,
+     -0.2
+    ],
+    [
+     "1103",
+     "嘉泥",
+     6794435,
+     -0.41
+    ],
+    [
+     "1108",
+     "幸福",
+     2032570,
+     -0.8
+    ],
+    [
+     "1110",
+     "東泥",
+     687942,
+     0.0
+    ],
+    [
+     "1109",
+     "信大",
+     574250,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "橡膠工業",
+   "value": 358488280,
+   "count": 11,
+   "pct": -1.4,
+   "top": [
+    [
+     "2105",
+     "正新",
+     182125672,
+     -0.68
+    ],
+    [
+     "2101",
+     "南港",
+     54556031,
+     -1.87
+    ],
+    [
+     "2103",
+     "台橡",
+     52261868,
+     -2.88
+    ],
+    [
+     "2104",
+     "國際中橡",
+     39497315,
+     -2.11
+    ],
+    [
+     "2106",
+     "建大",
+     12605928,
+     -1.48
+    ],
+    [
+     "2108",
+     "南帝",
+     7056630,
+     -1.43
+    ],
+    [
+     "2102",
+     "泰豐",
+     4876585,
+     -1.8
+    ],
+    [
+     "2107",
+     "厚生",
+     3538404,
+     -1.11
+    ],
+    [
+     "2109",
+     "華豐",
+     761707,
+     0.0
+    ],
+    [
+     "2114",
+     "鑫永銓",
+     651374,
+     -0.11
+    ],
+    [
+     "6582",
+     "申豐",
+     556766,
+     -0.17
+    ]
+   ]
+  },
+  {
+   "name": "居家生活",
+   "value": 281786501,
+   "count": 35,
+   "pct": -0.04,
+   "top": [
+    [
+     "5904",
+     "寶雅*",
+     114431400,
+     0.0
+    ],
+    [
+     "8464",
+     "億豐",
+     93486596,
+     -0.41
+    ],
+    [
+     "9911",
+     "櫻花",
+     29923273,
+     1.45
+    ],
+    [
+     "5903",
+     "全家",
+     12717500,
+     0.79
+    ],
+    [
+     "9934",
+     "成霖",
+     6157315,
+     -1.36
+    ],
+    [
+     "7867",
+     "特力屋",
+     5095960,
+     0.23
+    ],
+    [
+     "2062",
+     "橋椿",
+     3896185,
+     -0.98
+    ],
+    [
+     "6968",
+     "萬達寵物",
+     2738950,
+     -1.39
+    ],
+    [
+     "9935",
+     "慶豐富",
+     2477992,
+     -1.48
+    ],
+    [
+     "9924",
+     "福興",
+     2261403,
+     0.27
+    ],
+    [
+     "2230",
+     "泰茂",
+     1583450,
+     -2.91
+    ],
+    [
+     "6754",
+     "匯僑設計",
+     986636,
+     0.0
+    ],
+    [
+     "8433",
+     "弘帆",
+     830650,
+     0.43
+    ],
+    [
+     "5902",
+     "德記",
+     782400,
+     -0.92
+    ],
+    [
+     "6195",
+     "詩肯",
+     583500,
+     1.9
+    ],
+    [
+     "2916",
+     "滿心",
+     583350,
+     0.97
+    ],
+    [
+     "3557",
+     "嘉威",
+     349102,
+     -2.27
+    ],
+    [
+     "6616",
+     "特昇-KY",
+     330010,
+     -2.45
+    ],
+    [
+     "3171",
+     "炎洲流通",
+     320200,
+     0.19
+    ],
+    [
+     "2941",
+     "米斯特",
+     279650,
+     -4.17
+    ],
+    [
+     "4702",
+     "中美實",
+     278570,
+     0.0
+    ],
+    [
+     "6807",
+     "峰源-KY",
+     269108,
+     -1.88
+    ],
+    [
+     "2947",
+     "振宇五金",
+     205000,
+     -0.97
+    ],
+    [
+     "6629",
+     "泰金-KY",
+     203500,
+     0.5
+    ],
+    [
+     "8066",
+     "來思達",
+     168700,
+     0.39
+    ]
+   ]
+  },
+  {
+   "name": "觀光餐旅",
+   "value": 221521489,
+   "count": 50,
+   "pct": -1.0,
+   "top": [
+    [
+     "2727",
+     "王品",
+     56432809,
+     -0.43
+    ],
+    [
+     "2756",
+     "聯發國際",
+     28287300,
+     -3.1
+    ],
+    [
+     "2707",
+     "晶華",
+     27825369,
+     -0.3
+    ],
+    [
+     "2731",
+     "雄獅",
+     21737269,
+     -1.15
+    ],
+    [
+     "2723",
+     "美食-KY",
+     19394461,
+     -1.7
+    ],
+    [
+     "2753",
+     "八方雲集",
+     15425939,
+     -0.28
+    ],
+    [
+     "2739",
+     "寒舍",
+     7636993,
+     -0.82
+    ],
+    [
+     "2745",
+     "五福",
+     4202700,
+     -2.1
+    ],
+    [
+     "5706",
+     "鳳凰",
+     4100170,
+     -0.65
+    ],
+    [
+     "2748",
+     "雲品",
+     2960187,
+     -0.78
+    ],
+    [
+     "2704",
+     "國賓",
+     2877539,
+     -0.12
+    ],
+    [
+     "2732",
+     "六角",
+     2846800,
+     -0.5
+    ],
+    [
+     "2754",
+     "亞洲藏壽司",
+     2570000,
+     -0.92
+    ],
+    [
+     "2701",
+     "萬企",
+     2481215,
+     0.5
+    ],
+    [
+     "9943",
+     "好樂迪",
+     2445477,
+     -0.53
+    ],
+    [
+     "7760",
+     "享溫馨",
+     2114125,
+     -1.1
+    ],
+    [
+     "1268",
+     "漢來美食",
+     1515000,
+     0.3
+    ],
+    [
+     "2755",
+     "揚秦",
+     1401100,
+     0.0
+    ],
+    [
+     "5905",
+     "南仁湖",
+     1369150,
+     -0.85
+    ],
+    [
+     "7708",
+     "全家餐飲",
+     1327900,
+     -1.33
+    ],
+    [
+     "7723",
+     "築間",
+     1311800,
+     1.06
+    ],
+    [
+     "7757",
+     "金色三麥",
+     1114900,
+     0.51
+    ],
+    [
+     "3522",
+     "御嵿",
+     1064960,
+     -3.51
+    ],
+    [
+     "2752",
+     "豆府",
+     1033000,
+     -0.29
+    ],
+    [
+     "2734",
+     "易飛網",
+     782700,
+     -0.37
+    ]
+   ]
+  },
+  {
+   "name": "造紙工業",
+   "value": 107973394,
+   "count": 7,
+   "pct": -1.24,
+   "top": [
+    [
+     "1909",
+     "榮成",
+     41007369,
+     -1.46
+    ],
+    [
+     "1904",
+     "正隆",
+     26021658,
+     -1.73
+    ],
+    [
+     "1907",
+     "永豐餘",
+     24718845,
+     -0.8
+    ],
+    [
+     "1905",
+     "華紙",
+     9408952,
+     -0.7
+    ],
+    [
+     "1903",
+     "士紙",
+     3497936,
+     -0.73
+    ],
+    [
+     "6790",
+     "永豐實",
+     2821989,
+     -0.14
+    ],
+    [
+     "1906",
+     "寶隆",
+     496645,
+     -0.11
+    ]
+   ]
+  },
+  {
+   "name": "存託憑證",
+   "value": 70622747,
+   "count": 4,
+   "pct": -2.83,
+   "top": [
+    [
+     "9105",
+     "泰金寶-DR",
+     65213242,
+     -3.13
+    ],
+    [
+     "9103",
+     "美德醫療-DR",
+     2788350,
+     0.43
+    ],
+    [
+     "9136",
+     "巨騰-DR",
+     2257575,
+     1.86
+    ],
+    [
+     "9110",
+     "越南控-DR",
+     363580,
+     -3.42
+    ]
+   ]
+  },
+  {
+   "name": "農業科技",
+   "value": 2580350,
+   "count": 4,
+   "pct": -0.72,
+   "top": [
+    [
+     "1240",
+     "茂生農經",
+     1289800,
+     -1.34
+    ],
+    [
+     "6508",
+     "惠光",
+     605850,
+     0.76
+    ],
+    [
+     "4171",
+     "瑞基",
+     420000,
+     -1.59
+    ],
+    [
+     "6578",
+     "達邦蛋白",
+     264700,
+     0.32
+    ]
+   ]
+  }
+ ],
+ "avg_days": 60,
+ "chips": {
+  "inst": true,
+  "mg": false
+ },
+ "inst_sum": {
+  "上市": {
+   "f": [
+    385501719590,
+    385768837647,
+    -267118057
+   ],
+   "t": [
+    43658681400,
+    38757892914,
+    4900788486
+   ],
+   "d": [
+    12941334577,
+    18635895514,
+    -5694560937
+   ],
+   "all": [
+    442101735567,
+    443162626075,
+    -1060890508
+   ]
+  },
+  "上櫃": {
+   "f": [
+    78140711940,
+    80900714312,
+    -2760002372
+   ],
+   "t": [
+    8570095725,
+    2250467123,
+    6319628602
+   ],
+   "d": [
+    3615001611,
+    5611442243,
+    -1996440632
+   ],
+   "all": [
+    90325809276,
+    88762623678,
+    1563185598
+   ]
+  }
+ },
+ "chip_rank": {
+  "pool": {
+   "3105": {
+    "code": "3105",
+    "name": "穩懋",
+    "market": "上櫃",
+    "etf": false,
+    "close": 564.0,
+    "pct": 15.46,
+    "value": 29372363000,
+    "inst": [
+     5851,
+     4695,
+     -214,
+     10332
+    ]
+   },
+   "3491": {
+    "code": "3491",
+    "name": "昇達科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1635.0,
+    "pct": 0.62,
+    "value": 7251060000,
+    "inst": [
+     386,
+     27,
+     -9,
+     404
+    ]
+   },
+   "6274": {
+    "code": "6274",
+    "name": "台燿",
+    "market": "上櫃",
+    "etf": false,
+    "close": 784.0,
+    "pct": -2.0,
+    "value": 15591574000,
+    "inst": [
+     772,
+     -759,
+     -549,
+     -536
+    ]
+   },
+   "7717": {
+    "code": "7717",
+    "name": "萊德光電-KY",
+    "market": "上櫃",
+    "etf": false,
+    "close": 688.0,
+    "pct": 12.6,
+    "value": 2228862000,
+    "inst": [
+     812,
+     0,
+     4,
+     816
+    ]
+   },
+   "6223": {
+    "code": "6223",
+    "name": "旺矽",
+    "market": "上櫃",
+    "etf": false,
+    "close": 4600.0,
+    "pct": 6.48,
+    "value": 7655955000,
+    "inst": [
+     105,
+     273,
+     -69,
+     310
+    ]
+   },
+   "5347": {
+    "code": "5347",
+    "name": "世界",
+    "market": "上櫃",
+    "etf": false,
+    "close": 124.0,
+    "pct": -3.5,
+    "value": 1623625000,
+    "inst": [
+     3361,
+     -1663,
+     -86,
+     1613
+    ]
+   },
+   "3324": {
+    "code": "3324",
+    "name": "雙鴻",
+    "market": "上櫃",
+    "etf": false,
+    "close": 894.0,
+    "pct": 2.52,
+    "value": 5000521000,
+    "inst": [
+     400,
+     2,
+     17,
+     419
+    ]
+   },
+   "4991": {
+    "code": "4991",
+    "name": "環宇-KY",
+    "market": "上櫃",
+    "etf": false,
+    "close": 283.5,
+    "pct": 5.59,
+    "value": 1600685000,
+    "inst": [
+     958,
+     -4,
+     24,
+     977
+    ]
+   },
+   "6870": {
+    "code": "6870",
+    "name": "騰雲",
+    "market": "上櫃",
+    "etf": false,
+    "close": 606.0,
+    "pct": 20.0,
+    "value": 717162000,
+    "inst": [
+     333,
+     0,
+     14,
+     347
+    ]
+   },
+   "8069": {
+    "code": "8069",
+    "name": "元太",
+    "market": "上櫃",
+    "etf": false,
+    "close": 123.0,
+    "pct": -4.28,
+    "value": 2741767000,
+    "inst": [
+     1402,
+     5,
+     162,
+     1569
+    ]
+   },
+   "3163": {
+    "code": "3163",
+    "name": "波若威",
+    "market": "上櫃",
+    "etf": false,
+    "close": 401.0,
+    "pct": 2.56,
+    "value": 2150962000,
+    "inst": [
+     379,
+     1,
+     -4,
+     375
+    ]
+   },
+   "7856": {
+    "code": "7856",
+    "name": "漢測",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1880.0,
+    "pct": 17.13,
+    "value": 513200000,
+    "inst": [
+     53,
+     0,
+     -3,
+     50
+    ]
+   },
+   "3441": {
+    "code": "3441",
+    "name": "聯一光",
+    "market": "上櫃",
+    "etf": false,
+    "close": 169.0,
+    "pct": 1.81,
+    "value": 1994105500,
+    "inst": [
+     505,
+     0,
+     22,
+     528
+    ]
+   },
+   "4533": {
+    "code": "4533",
+    "name": "協易機",
+    "market": "上櫃",
+    "etf": false,
+    "close": 33.55,
+    "pct": 20.9,
+    "value": 450920150,
+    "inst": [
+     2516,
+     0,
+     32,
+     2548
+    ]
+   },
+   "6199": {
+    "code": "6199",
+    "name": "天品",
+    "market": "上櫃",
+    "etf": false,
+    "close": 175.0,
+    "pct": 0.57,
+    "value": 1754576000,
+    "inst": [
+     461,
+     0,
+     0,
+     461
+    ]
+   },
+   "5457": {
+    "code": "5457",
+    "name": "宣德",
+    "market": "上櫃",
+    "etf": false,
+    "close": 32.7,
+    "pct": 3.32,
+    "value": 445563100,
+    "inst": [
+     2337,
+     0,
+     117,
+     2454
+    ]
+   },
+   "6538": {
+    "code": "6538",
+    "name": "倉和",
+    "market": "上櫃",
+    "etf": false,
+    "close": 227.5,
+    "pct": 9.64,
+    "value": 1442377000,
+    "inst": [
+     248,
+     0,
+     -16,
+     232
+    ]
+   },
+   "3227": {
+    "code": "3227",
+    "name": "原相",
+    "market": "上櫃",
+    "etf": false,
+    "close": 188.0,
+    "pct": 0.0,
+    "value": 186689500,
+    "inst": [
+     275,
+     17,
+     -37,
+     255
+    ]
+   },
+   "6925": {
+    "code": "6925",
+    "name": "意藍",
+    "market": "上櫃",
+    "etf": false,
+    "close": 141.5,
+    "pct": 20.43,
+    "value": 219360000,
+    "inst": [
+     306,
+     0,
+     14,
+     320
+    ]
+   },
+   "6146": {
+    "code": "6146",
+    "name": "耕興",
+    "market": "上櫃",
+    "etf": false,
+    "close": 207.0,
+    "pct": 1.47,
+    "value": 117253000,
+    "inst": [
+     198,
+     -1,
+     -13,
+     184
+    ]
+   },
+   "6510": {
+    "code": "6510",
+    "name": "精測",
+    "market": "上櫃",
+    "etf": false,
+    "close": 2700.0,
+    "pct": 3.65,
+    "value": 1949900000,
+    "inst": [
+     15,
+     -31,
+     -6,
+     -22
+    ]
+   },
+   "5351": {
+    "code": "5351",
+    "name": "鈺創",
+    "market": "上櫃",
+    "etf": false,
+    "close": 94.1,
+    "pct": 0.0,
+    "value": 1267933000,
+    "inst": [
+     407,
+     3,
+     -25,
+     385
+    ]
+   },
+   "6667": {
+    "code": "6667",
+    "name": "信紘科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 260.0,
+    "pct": -0.38,
+    "value": 203495500,
+    "inst": [
+     137,
+     0,
+     -10,
+     128
+    ]
+   },
+   "5230": {
+    "code": "5230",
+    "name": "雷笛克光學",
+    "market": "上櫃",
+    "etf": false,
+    "close": 32.45,
+    "pct": 0.78,
+    "value": 214045300,
+    "inst": [
+     1008,
+     0,
+     0,
+     1008
+    ]
+   },
+   "7751": {
+    "code": "7751",
+    "name": "竑騰",
+    "market": "上櫃",
+    "etf": false,
+    "close": 978.0,
+    "pct": 5.39,
+    "value": 297134000,
+    "inst": [
+     30,
+     4,
+     -3,
+     31
+    ]
+   },
+   "6190": {
+    "code": "6190",
+    "name": "萬泰科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 72.0,
+    "pct": -2.17,
+    "value": 882965800,
+    "inst": [
+     380,
+     0,
+     -33,
+     347
+    ]
+   },
+   "5475": {
+    "code": "5475",
+    "name": "德宏",
+    "market": "上櫃",
+    "etf": false,
+    "close": 166.0,
+    "pct": 5.06,
+    "value": 1441107500,
+    "inst": [
+     163,
+     0,
+     4,
+     167
+    ]
+   },
+   "8155": {
+    "code": "8155",
+    "name": "博智",
+    "market": "上櫃",
+    "etf": false,
+    "close": 246.5,
+    "pct": 7.88,
+    "value": 491541500,
+    "inst": [
+     106,
+     0,
+     32,
+     137
+    ]
+   },
+   "8099": {
+    "code": "8099",
+    "name": "大世科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 186.5,
+    "pct": 15.84,
+    "value": 1450874500,
+    "inst": [
+     134,
+     0,
+     -15,
+     119
+    ]
+   },
+   "6640": {
+    "code": "6640",
+    "name": "均華",
+    "market": "上櫃",
+    "etf": false,
+    "close": 740.0,
+    "pct": 4.08,
+    "value": 128195000,
+    "inst": [
+     33,
+     -1,
+     0,
+     32
+    ]
+   },
+   "1569": {
+    "code": "1569",
+    "name": "濱川",
+    "market": "上櫃",
+    "etf": false,
+    "close": 81.8,
+    "pct": 0.12,
+    "value": 491306100,
+    "inst": [
+     243,
+     0,
+     -6,
+     236
+    ]
+   },
+   "6234": {
+    "code": "6234",
+    "name": "高僑",
+    "market": "上櫃",
+    "etf": false,
+    "close": 47.55,
+    "pct": 7.95,
+    "value": 226905800,
+    "inst": [
+     412,
+     0,
+     -1,
+     411
+    ]
+   },
+   "4105": {
+    "code": "4105",
+    "name": "東洋",
+    "market": "上櫃",
+    "etf": false,
+    "close": 80.9,
+    "pct": 0.87,
+    "value": 55771400,
+    "inst": [
+     208,
+     -7,
+     45,
+     246
+    ]
+   },
+   "7734": {
+    "code": "7734",
+    "name": "印能科技",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1625.0,
+    "pct": 1.25,
+    "value": 368645000,
+    "inst": [
+     10,
+     0,
+     -1,
+     9
+    ]
+   },
+   "00937B": {
+    "code": "00937B",
+    "name": "群益ESG投等債20+",
+    "market": "上櫃",
+    "etf": true,
+    "close": 14.15,
+    "pct": -0.63,
+    "value": 366133320,
+    "inst": [
+     942,
+     0,
+     -1453,
+     -511
+    ]
+   },
+   "1595": {
+    "code": "1595",
+    "name": "川寶",
+    "market": "上櫃",
+    "etf": false,
+    "close": 58.2,
+    "pct": 9.4,
+    "value": 81537500,
+    "inst": [
+     207,
+     0,
+     8,
+     215
+    ]
+   },
+   "6922": {
+    "code": "6922",
+    "name": "宸曜",
+    "market": "上櫃",
+    "etf": false,
+    "close": 200.5,
+    "pct": 8.38,
+    "value": 70012000,
+    "inst": [
+     59,
+     0,
+     47,
+     105
+    ]
+   },
+   "6134": {
+    "code": "6134",
+    "name": "萬旭",
+    "market": "上櫃",
+    "etf": false,
+    "close": 26.95,
+    "pct": 4.86,
+    "value": 98811650,
+    "inst": [
+     430,
+     0,
+     -1,
+     429
+    ]
+   },
+   "5490": {
+    "code": "5490",
+    "name": "同亨",
+    "market": "上櫃",
+    "etf": false,
+    "close": 28.6,
+    "pct": 8.75,
+    "value": 110942900,
+    "inst": [
+     399,
+     0,
+     0,
+     399
+    ]
+   },
+   "3498": {
+    "code": "3498",
+    "name": "陽程",
+    "market": "上櫃",
+    "etf": false,
+    "close": 158.0,
+    "pct": 4.29,
+    "value": 382029500,
+    "inst": [
+     58,
+     0,
+     0,
+     59
+    ]
+   },
+   "00687B": {
+    "code": "00687B",
+    "name": "國泰20年美債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 27.35,
+    "pct": -1.19,
+    "value": 229021610,
+    "inst": [
+     326,
+     0,
+     374,
+     701
+    ]
+   },
+   "4561": {
+    "code": "4561",
+    "name": "健椿",
+    "market": "上櫃",
+    "etf": false,
+    "close": 43.25,
+    "pct": 3.72,
+    "value": 33280750,
+    "inst": [
+     194,
+     0,
+     0,
+     194
+    ]
+   },
+   "3479": {
+    "code": "3479",
+    "name": "安勤",
+    "market": "上櫃",
+    "etf": false,
+    "close": 96.8,
+    "pct": 2.33,
+    "value": 44549200,
+    "inst": [
+     82,
+     0,
+     0,
+     82
+    ]
+   },
+   "6725": {
+    "code": "6725",
+    "name": "矽科宏晟",
+    "market": "上櫃",
+    "etf": false,
+    "close": 185.0,
+    "pct": 0.27,
+    "value": 123192000,
+    "inst": [
+     38,
+     0,
+     5,
+     43
+    ]
+   },
+   "6148": {
+    "code": "6148",
+    "name": "驊宏資",
+    "market": "上櫃",
+    "etf": false,
+    "close": 47.65,
+    "pct": 0.0,
+    "value": 517725050,
+    "inst": [
+     141,
+     0,
+     0,
+     141
+    ]
+   },
+   "3088": {
+    "code": "3088",
+    "name": "艾訊",
+    "market": "上櫃",
+    "etf": false,
+    "close": 102.5,
+    "pct": 2.5,
+    "value": 29298000,
+    "inst": [
+     64,
+     0,
+     -1,
+     64
+    ]
+   },
+   "3178": {
+    "code": "3178",
+    "name": "公準",
+    "market": "上櫃",
+    "etf": false,
+    "close": 71.0,
+    "pct": 8.07,
+    "value": 74475600,
+    "inst": [
+     86,
+     0,
+     31,
+     117
+    ]
+   },
+   "7828": {
+    "code": "7828",
+    "name": "創新服務",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1390.0,
+    "pct": 3.73,
+    "value": 425915000,
+    "inst": [
+     4,
+     0,
+     -3,
+     1
+    ]
+   },
+   "3675": {
+    "code": "3675",
+    "name": "德微",
+    "market": "上櫃",
+    "etf": false,
+    "close": 209.5,
+    "pct": 3.97,
+    "value": 65862000,
+    "inst": [
+     25,
+     0,
+     -3,
+     22
+    ]
+   },
+   "2756": {
+    "code": "2756",
+    "name": "聯發國際",
+    "market": "上櫃",
+    "etf": false,
+    "close": 68.8,
+    "pct": -2.96,
+    "value": 28287300,
+    "inst": [
+     75,
+     0,
+     0,
+     75
+    ]
+   },
+   "6488": {
+    "code": "6488",
+    "name": "環球晶",
+    "market": "上櫃",
+    "etf": false,
+    "close": 565.0,
+    "pct": 0.53,
+    "value": 9487401000,
+    "inst": [
+     -2317,
+     7,
+     -230,
+     -2539
+    ]
+   },
+   "8358": {
+    "code": "8358",
+    "name": "金居",
+    "market": "上櫃",
+    "etf": false,
+    "close": 313.0,
+    "pct": 9.06,
+    "value": 7760156000,
+    "inst": [
+     -2819,
+     1169,
+     -107,
+     -1757
+    ]
+   },
+   "3264": {
+    "code": "3264",
+    "name": "欣銓",
+    "market": "上櫃",
+    "etf": false,
+    "close": 175.0,
+    "pct": 6.71,
+    "value": 3335826000,
+    "inst": [
+     -4856,
+     2913,
+     -288,
+     -2231
+    ]
+   },
+   "6187": {
+    "code": "6187",
+    "name": "萬潤",
+    "market": "上櫃",
+    "etf": false,
+    "close": 814.0,
+    "pct": 6.82,
+    "value": 4075642000,
+    "inst": [
+     -962,
+     342,
+     -6,
+     -627
+    ]
+   },
+   "5274": {
+    "code": "5274",
+    "name": "信驊",
+    "market": "上櫃",
+    "etf": false,
+    "close": 11165.0,
+    "pct": 5.73,
+    "value": 7366130000,
+    "inst": [
+     -65,
+     58,
+     4,
+     -2
+    ]
+   },
+   "3374": {
+    "code": "3374",
+    "name": "精材",
+    "market": "上櫃",
+    "etf": false,
+    "close": 362.0,
+    "pct": -0.14,
+    "value": 6283098500,
+    "inst": [
+     -1776,
+     -16,
+     50,
+     -1742
+    ]
+   },
+   "3081": {
+    "code": "3081",
+    "name": "聯亞",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1665.0,
+    "pct": 8.82,
+    "value": 9567010000,
+    "inst": [
+     -264,
+     196,
+     -68,
+     -136
+    ]
+   },
+   "4979": {
+    "code": "4979",
+    "name": "華星光",
+    "market": "上櫃",
+    "etf": false,
+    "close": 304.0,
+    "pct": 2.7,
+    "value": 3304992000,
+    "inst": [
+     -1379,
+     35,
+     -2,
+     -1346
+    ]
+   },
+   "3363": {
+    "code": "3363",
+    "name": "上詮",
+    "market": "上櫃",
+    "etf": false,
+    "close": 300.0,
+    "pct": 4.71,
+    "value": 1541884500,
+    "inst": [
+     -1151,
+     0,
+     -4,
+     -1155
+    ]
+   },
+   "6147": {
+    "code": "6147",
+    "name": "頎邦",
+    "market": "上櫃",
+    "etf": false,
+    "close": 145.0,
+    "pct": 3.94,
+    "value": 3690999500,
+    "inst": [
+     -1826,
+     -253,
+     -517,
+     -2597
+    ]
+   },
+   "6121": {
+    "code": "6121",
+    "name": "新普",
+    "market": "上櫃",
+    "etf": false,
+    "close": 283.0,
+    "pct": 0.53,
+    "value": 402264000,
+    "inst": [
+     -799,
+     366,
+     2,
+     -430
+    ]
+   },
+   "6290": {
+    "code": "6290",
+    "name": "良維",
+    "market": "上櫃",
+    "etf": false,
+    "close": 179.5,
+    "pct": 6.21,
+    "value": 837841000,
+    "inst": [
+     -1224,
+     1,
+     -40,
+     -1263
+    ]
+   },
+   "1815": {
+    "code": "1815",
+    "name": "富喬",
+    "market": "上櫃",
+    "etf": false,
+    "close": 120.5,
+    "pct": 6.17,
+    "value": 12018166500,
+    "inst": [
+     -1400,
+     55,
+     133,
+     -1212
+    ]
+   },
+   "6683": {
+    "code": "6683",
+    "name": "雍智科技",
+    "market": "上櫃",
+    "etf": false,
+    "close": 790.0,
+    "pct": 3.13,
+    "value": 831672000,
+    "inst": [
+     -180,
+     -1,
+     -6,
+     -187
+    ]
+   },
+   "6173": {
+    "code": "6173",
+    "name": "信昌電",
+    "market": "上櫃",
+    "etf": false,
+    "close": 176.0,
+    "pct": 11.75,
+    "value": 2861113000,
+    "inst": [
+     -706,
+     1,
+     -149,
+     -854
+    ]
+   },
+   "3693": {
+    "code": "3693",
+    "name": "營邦",
+    "market": "上櫃",
+    "etf": false,
+    "close": 501.0,
+    "pct": 0.2,
+    "value": 1159217000,
+    "inst": [
+     -242,
+     136,
+     -19,
+     -125
+    ]
+   },
+   "3529": {
+    "code": "3529",
+    "name": "力旺",
+    "market": "上櫃",
+    "etf": false,
+    "close": 2170.0,
+    "pct": 5.85,
+    "value": 2169800000,
+    "inst": [
+     -53,
+     36,
+     -45,
+     -62
+    ]
+   },
+   "6217": {
+    "code": "6217",
+    "name": "中探針",
+    "market": "上櫃",
+    "etf": false,
+    "close": 102.0,
+    "pct": 2.0,
+    "value": 704642000,
+    "inst": [
+     -945,
+     0,
+     -21,
+     -966
+    ]
+   },
+   "3260": {
+    "code": "3260",
+    "name": "威剛",
+    "market": "上櫃",
+    "etf": false,
+    "close": 273.5,
+    "pct": -3.01,
+    "value": 1605204000,
+    "inst": [
+     -324,
+     -7,
+     -89,
+     -421
+    ]
+   },
+   "8042": {
+    "code": "8042",
+    "name": "金山電",
+    "market": "上櫃",
+    "etf": false,
+    "close": 89.3,
+    "pct": 5.06,
+    "value": 854733600,
+    "inst": [
+     -955,
+     0,
+     -98,
+     -1054
+    ]
+   },
+   "3234": {
+    "code": "3234",
+    "name": "光環",
+    "market": "上櫃",
+    "etf": false,
+    "close": 123.0,
+    "pct": 11.82,
+    "value": 560891000,
+    "inst": [
+     -665,
+     0,
+     0,
+     -665
+    ]
+   },
+   "6727": {
+    "code": "6727",
+    "name": "亞泰金屬",
+    "market": "上櫃",
+    "etf": false,
+    "close": 297.5,
+    "pct": 5.12,
+    "value": 347319000,
+    "inst": [
+     -265,
+     0,
+     -6,
+     -271
+    ]
+   },
+   "6690": {
+    "code": "6690",
+    "name": "安碁資訊",
+    "market": "上櫃",
+    "etf": false,
+    "close": 232.0,
+    "pct": 12.08,
+    "value": 872064000,
+    "inst": [
+     -312,
+     0,
+     32,
+     -280
+    ]
+   },
+   "5386": {
+    "code": "5386",
+    "name": "青雲",
+    "market": "上櫃",
+    "etf": false,
+    "close": 141.5,
+    "pct": 0.35,
+    "value": 332928000,
+    "inst": [
+     -497,
+     0,
+     -3,
+     -499
+    ]
+   },
+   "3211": {
+    "code": "3211",
+    "name": "順達",
+    "market": "上櫃",
+    "etf": false,
+    "close": 198.0,
+    "pct": 0.25,
+    "value": 447754500,
+    "inst": [
+     -309,
+     1,
+     -26,
+     -334
+    ]
+   },
+   "4174": {
+    "code": "4174",
+    "name": "浩鼎",
+    "market": "上櫃",
+    "etf": false,
+    "close": 64.8,
+    "pct": null,
+    "value": 241433600,
+    "inst": [
+     -895,
+     500,
+     0,
+     -395
+    ]
+   },
+   "1785": {
+    "code": "1785",
+    "name": "光洋科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 83.7,
+    "pct": -0.71,
+    "value": 618393400,
+    "inst": [
+     -685,
+     6,
+     2,
+     -678
+    ]
+   },
+   "5340": {
+    "code": "5340",
+    "name": "建榮",
+    "market": "上櫃",
+    "etf": false,
+    "close": 76.7,
+    "pct": 5.07,
+    "value": 431612200,
+    "inst": [
+     -715,
+     0,
+     -4,
+     -719
+    ]
+   },
+   "4966": {
+    "code": "4966",
+    "name": "譜瑞-KY",
+    "market": "上櫃",
+    "etf": false,
+    "close": 387.0,
+    "pct": 0.65,
+    "value": 321911500,
+    "inst": [
+     -133,
+     9,
+     -15,
+     -138
+    ]
+   },
+   "6620": {
+    "code": "6620",
+    "name": "漢達",
+    "market": "上櫃",
+    "etf": false,
+    "close": 85.7,
+    "pct": 2.02,
+    "value": 174766100,
+    "inst": [
+     -577,
+     0,
+     -30,
+     -607
+    ]
+   },
+   "2221": {
+    "code": "2221",
+    "name": "大甲",
+    "market": "上櫃",
+    "etf": false,
+    "close": 126.0,
+    "pct": 4.13,
+    "value": 819273500,
+    "inst": [
+     -376,
+     0,
+     -17,
+     -393
+    ]
+   },
+   "3265": {
+    "code": "3265",
+    "name": "台星科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 130.0,
+    "pct": 1.17,
+    "value": 733376500,
+    "inst": [
+     -363,
+     0,
+     -49,
+     -412
+    ]
+   },
+   "8932": {
+    "code": "8932",
+    "name": "智通*",
+    "market": "上櫃",
+    "etf": false,
+    "close": 53.5,
+    "pct": 0.75,
+    "value": 352619700,
+    "inst": [
+     -880,
+     3,
+     -383,
+     -1260
+    ]
+   },
+   "8299": {
+    "code": "8299",
+    "name": "群聯",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1770.0,
+    "pct": 2.02,
+    "value": 6953460000,
+    "inst": [
+     -26,
+     36,
+     -101,
+     -90
+    ]
+   },
+   "3162": {
+    "code": "3162",
+    "name": "精確",
+    "market": "上櫃",
+    "etf": false,
+    "close": 55.3,
+    "pct": 4.14,
+    "value": 220155900,
+    "inst": [
+     -765,
+     0,
+     -3,
+     -767
+    ]
+   },
+   "5536": {
+    "code": "5536",
+    "name": "聖暉*",
+    "market": "上櫃",
+    "etf": false,
+    "close": 674.0,
+    "pct": 2.28,
+    "value": 413653000,
+    "inst": [
+     -57,
+     66,
+     -5,
+     3
+    ]
+   },
+   "6244": {
+    "code": "6244",
+    "name": "茂迪",
+    "market": "上櫃",
+    "etf": false,
+    "close": 18.6,
+    "pct": 2.2,
+    "value": 148337000,
+    "inst": [
+     -2037,
+     0,
+     -7,
+     -2044
+    ]
+   },
+   "6693": {
+    "code": "6693",
+    "name": "廣閎科",
+    "market": "上櫃",
+    "etf": false,
+    "close": 113.5,
+    "pct": 7.58,
+    "value": 160834000,
+    "inst": [
+     -310,
+     0,
+     -2,
+     -312
+    ]
+   },
+   "3624": {
+    "code": "3624",
+    "name": "光頡",
+    "market": "上櫃",
+    "etf": false,
+    "close": 100.0,
+    "pct": 1.52,
+    "value": 736243400,
+    "inst": [
+     -349,
+     0,
+     -109,
+     -458
+    ]
+   },
+   "4772": {
+    "code": "4772",
+    "name": "台特化",
+    "market": "上櫃",
+    "etf": false,
+    "close": 193.5,
+    "pct": 4.59,
+    "value": 161845000,
+    "inst": [
+     -180,
+     2,
+     -12,
+     -189
+    ]
+   },
+   "4749": {
+    "code": "4749",
+    "name": "新應材",
+    "market": "上櫃",
+    "etf": false,
+    "close": 681.0,
+    "pct": 5.58,
+    "value": 769316000,
+    "inst": [
+     -51,
+     0,
+     -36,
+     -86
+    ]
+   },
+   "4931": {
+    "code": "4931",
+    "name": "新盛力",
+    "market": "上櫃",
+    "etf": false,
+    "close": 149.0,
+    "pct": 0.34,
+    "value": 331584000,
+    "inst": [
+     -215,
+     0,
+     -47,
+     -262
+    ]
+   },
+   "6664": {
+    "code": "6664",
+    "name": "群翊",
+    "market": "上櫃",
+    "etf": false,
+    "close": 285.5,
+    "pct": 5.16,
+    "value": 153655000,
+    "inst": [
+     -112,
+     0,
+     -4,
+     -115
+    ]
+   },
+   "3691": {
+    "code": "3691",
+    "name": "碩禾",
+    "market": "上櫃",
+    "etf": false,
+    "close": 127.0,
+    "pct": 1.6,
+    "value": 741375000,
+    "inst": [
+     -246,
+     0,
+     -620,
+     -867
+    ]
+   },
+   "4542": {
+    "code": "4542",
+    "name": "科嶠",
+    "market": "上櫃",
+    "etf": false,
+    "close": 175.5,
+    "pct": 3.85,
+    "value": 231567000,
+    "inst": [
+     -169,
+     0,
+     -5,
+     -174
+    ]
+   },
+   "3455": {
+    "code": "3455",
+    "name": "由田",
+    "market": "上櫃",
+    "etf": false,
+    "close": 146.0,
+    "pct": 5.04,
+    "value": 249142500,
+    "inst": [
+     -200,
+     -3,
+     -11,
+     -214
+    ]
+   },
+   "00751B": {
+    "code": "00751B",
+    "name": "元大AAA至A公司債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 30.47,
+    "pct": -0.88,
+    "value": 97192640,
+    "inst": [
+     -921,
+     0,
+     1181,
+     260
+    ]
+   },
+   "5439": {
+    "code": "5439",
+    "name": "高技",
+    "market": "上櫃",
+    "etf": false,
+    "close": 139.5,
+    "pct": 3.33,
+    "value": 200438500,
+    "inst": [
+     -197,
+     0,
+     -3,
+     -200
+    ]
+   },
+   "8111": {
+    "code": "8111",
+    "name": "立碁",
+    "market": "上櫃",
+    "etf": false,
+    "close": 59.3,
+    "pct": -3.26,
+    "value": 164063700,
+    "inst": [
+     -461,
+     0,
+     -40,
+     -501
+    ]
+   },
+   "8415": {
+    "code": "8415",
+    "name": "大國鋼",
+    "market": "上櫃",
+    "etf": false,
+    "close": 49.7,
+    "pct": 15.45,
+    "value": 531778600,
+    "inst": [
+     -545,
+     898,
+     -277,
+     76
+    ]
+   },
+   "3293": {
+    "code": "3293",
+    "name": "鈊象",
+    "market": "上櫃",
+    "etf": false,
+    "close": 817.0,
+    "pct": 0.86,
+    "value": 1597127000,
+    "inst": [
+     -15,
+     440,
+     -6,
+     420
+    ]
+   },
+   "5289": {
+    "code": "5289",
+    "name": "宜鼎",
+    "market": "上櫃",
+    "etf": false,
+    "close": 874.0,
+    "pct": 2.94,
+    "value": 1686469000,
+    "inst": [
+     -12,
+     93,
+     -7,
+     75
+    ]
+   },
+   "4147": {
+    "code": "4147",
+    "name": "中裕",
+    "market": "上櫃",
+    "etf": false,
+    "close": 55.9,
+    "pct": 4.49,
+    "value": 172334700,
+    "inst": [
+     -257,
+     265,
+     -64,
+     -56
+    ]
+   },
+   "6279": {
+    "code": "6279",
+    "name": "胡連",
+    "market": "上櫃",
+    "etf": false,
+    "close": 96.0,
+    "pct": -0.1,
+    "value": 47194500,
+    "inst": [
+     -209,
+     100,
+     -8,
+     -117
+    ]
+   },
+   "5903": {
+    "code": "5903",
+    "name": "全家",
+    "market": "上櫃",
+    "etf": false,
+    "close": 191.5,
+    "pct": 0.79,
+    "value": 12717500,
+    "inst": [
+     18,
+     20,
+     0,
+     38
+    ]
+   },
+   "5904": {
+    "code": "5904",
+    "name": "寶雅*",
+    "market": "上櫃",
+    "etf": false,
+    "close": 70.7,
+    "pct": 2.17,
+    "value": 114431400,
+    "inst": [
+     -31,
+     48,
+     11,
+     28
+    ]
+   },
+   "5483": {
+    "code": "5483",
+    "name": "中美晶",
+    "market": "上櫃",
+    "etf": false,
+    "close": 148.5,
+    "pct": -0.34,
+    "value": 877145000,
+    "inst": [
+     -50,
+     14,
+     -193,
+     -230
+    ]
+   },
+   "3131": {
+    "code": "3131",
+    "name": "弘塑",
+    "market": "上櫃",
+    "etf": false,
+    "close": 1635.0,
+    "pct": 1.87,
+    "value": 481985000,
+    "inst": [
+     -11,
+     1,
+     -5,
+     -15
+    ]
+   },
+   "3680": {
+    "code": "3680",
+    "name": "家登",
+    "market": "上櫃",
+    "etf": false,
+    "close": 384.0,
+    "pct": 2.67,
+    "value": 384833000,
+    "inst": [
+     -58,
+     2,
+     -23,
+     -79
+    ]
+   },
+   "6182": {
+    "code": "6182",
+    "name": "合晶",
+    "market": "上櫃",
+    "etf": false,
+    "close": 70.7,
+    "pct": 2.46,
+    "value": 1987463800,
+    "inst": [
+     -93,
+     6,
+     -452,
+     -539
+    ]
+   },
+   "3718": {
+    "code": "3718",
+    "name": "中光電投控",
+    "market": "上櫃",
+    "etf": false,
+    "close": 41.95,
+    "pct": -0.12,
+    "value": 57548200,
+    "inst": [
+     -169,
+     4,
+     1,
+     -164
+    ]
+   },
+   "6548": {
+    "code": "6548",
+    "name": "長科*",
+    "market": "上櫃",
+    "etf": false,
+    "close": 63.7,
+    "pct": 1.92,
+    "value": 176758200,
+    "inst": [
+     -167,
+     1,
+     -19,
+     -185
+    ]
+   },
+   "6138": {
+    "code": "6138",
+    "name": "茂達",
+    "market": "上櫃",
+    "etf": false,
+    "close": 197.0,
+    "pct": -0.51,
+    "value": 64360500,
+    "inst": [
+     -6,
+     -19,
+     1,
+     -24
+    ]
+   },
+   "3577": {
+    "code": "3577",
+    "name": "泓格",
+    "market": "上櫃",
+    "etf": false,
+    "close": 75.2,
+    "pct": 2.73,
+    "value": 8919100,
+    "inst": [
+     27,
+     -49,
+     -1,
+     -23
+    ]
+   },
+   "4549": {
+    "code": "4549",
+    "name": "桓達",
+    "market": "上櫃",
+    "etf": false,
+    "close": 79.2,
+    "pct": -0.25,
+    "value": 6014200,
+    "inst": [
+     17,
+     -37,
+     1,
+     -19
+    ]
+   },
+   "006201": {
+    "code": "006201",
+    "name": "元大富櫃50",
+    "market": "上櫃",
+    "etf": true,
+    "close": 32.03,
+    "pct": 3.46,
+    "value": 80003990,
+    "inst": [
+     -57,
+     -60,
+     -1172,
+     -1289
+    ]
+   },
+   "6203": {
+    "code": "6203",
+    "name": "海韻電",
+    "market": "上櫃",
+    "etf": false,
+    "close": 43.45,
+    "pct": -2.36,
+    "value": 5082450,
+    "inst": [
+     -40,
+     -33,
+     1,
+     -72
+    ]
+   },
+   "4933": {
+    "code": "4933",
+    "name": "友輝",
+    "market": "上櫃",
+    "etf": false,
+    "close": 33.75,
+    "pct": -0.74,
+    "value": 3873950,
+    "inst": [
+     0,
+     -33,
+     1,
+     -32
+    ]
+   },
+   "6509": {
+    "code": "6509",
+    "name": "聚和",
+    "market": "上櫃",
+    "etf": false,
+    "close": 42.15,
+    "pct": 4.72,
+    "value": 54648400,
+    "inst": [
+     -61,
+     -9,
+     -8,
+     -78
+    ]
+   },
+   "6291": {
+    "code": "6291",
+    "name": "沛亨",
+    "market": "上櫃",
+    "etf": false,
+    "close": 244.5,
+    "pct": -2.0,
+    "value": 66819000,
+    "inst": [
+     -41,
+     -1,
+     -2,
+     -44
+    ]
+   },
+   "8109": {
+    "code": "8109",
+    "name": "博大",
+    "market": "上櫃",
+    "etf": false,
+    "close": 117.0,
+    "pct": -1.68,
+    "value": 5901500,
+    "inst": [
+     -5,
+     -2,
+     -3,
+     -10
+    ]
+   },
+   "3078": {
+    "code": "3078",
+    "name": "僑威",
+    "market": "上櫃",
+    "etf": false,
+    "close": 32.9,
+    "pct": -1.05,
+    "value": 16466900,
+    "inst": [
+     -155,
+     -7,
+     -10,
+     -173
+    ]
+   },
+   "3526": {
+    "code": "3526",
+    "name": "凡甲",
+    "market": "上櫃",
+    "etf": false,
+    "close": 204.5,
+    "pct": 0.74,
+    "value": 54656000,
+    "inst": [
+     -27,
+     -1,
+     21,
+     -7
+    ]
+   },
+   "6026": {
+    "code": "6026",
+    "name": "福邦證",
+    "market": "上櫃",
+    "etf": false,
+    "close": 14.25,
+    "pct": -1.04,
+    "value": 15755050,
+    "inst": [
+     -688,
+     -13,
+     0,
+     -701
+    ]
+   },
+   "5287": {
+    "code": "5287",
+    "name": "數字",
+    "market": "上櫃",
+    "etf": false,
+    "close": 119.0,
+    "pct": 0.0,
+    "value": 18331000,
+    "inst": [
+     -42,
+     -1,
+     0,
+     -42
+    ]
+   },
+   "8938": {
+    "code": "8938",
+    "name": "明安",
+    "market": "上櫃",
+    "etf": false,
+    "close": 40.95,
+    "pct": 0.0,
+    "value": 5079650,
+    "inst": [
+     -8,
+     -2,
+     0,
+     -10
+    ]
+   },
+   "6122": {
+    "code": "6122",
+    "name": "擎邦",
+    "market": "上櫃",
+    "etf": false,
+    "close": 52.4,
+    "pct": 0.0,
+    "value": 13536100,
+    "inst": [
+     18,
+     -1,
+     0,
+     17
+    ]
+   },
+   "6188": {
+    "code": "6188",
+    "name": "廣明",
+    "market": "上櫃",
+    "etf": false,
+    "close": 49.4,
+    "pct": 7.27,
+    "value": 88067750,
+    "inst": [
+     97,
+     -1,
+     1,
+     97
+    ]
+   },
+   "5309": {
+    "code": "5309",
+    "name": "系統電",
+    "market": "上櫃",
+    "etf": false,
+    "close": 46.0,
+    "pct": 7.1,
+    "value": 212151100,
+    "inst": [
+     -380,
+     -1,
+     14,
+     -367
+    ]
+   },
+   "8924": {
+    "code": "8924",
+    "name": "大田",
+    "market": "上櫃",
+    "etf": false,
+    "close": 35.4,
+    "pct": -0.28,
+    "value": 1619150,
+    "inst": [
+     -22,
+     -1,
+     6,
+     -17
+    ]
+   },
+   "00679B": {
+    "code": "00679B",
+    "name": "元大美債20年",
+    "market": "上櫃",
+    "etf": true,
+    "close": 26.04,
+    "pct": -1.25,
+    "value": 239044310,
+    "inst": [
+     -226,
+     0,
+     2366,
+     2140
+    ]
+   },
+   "00981B": {
+    "code": "00981B",
+    "name": "第一金優選非投債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 8.91,
+    "pct": -0.22,
+    "value": 68567980,
+    "inst": [
+     -947,
+     0,
+     1867,
+     920
+    ]
+   },
+   "00725B": {
+    "code": "00725B",
+    "name": "國泰投資級公司債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 33.71,
+    "pct": -0.82,
+    "value": 38955610,
+    "inst": [
+     -204,
+     0,
+     455,
+     251
+    ]
+   },
+   "00411A": {
+    "code": "00411A",
+    "name": "主動統一前沿科技",
+    "market": "上櫃",
+    "etf": true,
+    "close": 8.82,
+    "pct": 4.01,
+    "value": 46767610,
+    "inst": [
+     -115,
+     0,
+     1645,
+     1530
+    ]
+   },
+   "00720B": {
+    "code": "00720B",
+    "name": "元大投資級公司債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 31.79,
+    "pct": -0.87,
+    "value": 64024350,
+    "inst": [
+     63,
+     0,
+     443,
+     506
+    ]
+   },
+   "00933B": {
+    "code": "00933B",
+    "name": "國泰10Y+金融債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 15.62,
+    "pct": -0.89,
+    "value": 91783850,
+    "inst": [
+     -1323,
+     0,
+     885,
+     -438
+    ]
+   },
+   "00955": {
+    "code": "00955",
+    "name": "中信日本商社",
+    "market": "上櫃",
+    "etf": true,
+    "close": 16.12,
+    "pct": -0.31,
+    "value": 41316740,
+    "inst": [
+     -692,
+     0,
+     678,
+     -14
+    ]
+   },
+   "009823": {
+    "code": "009823",
+    "name": "群益S&P500",
+    "market": "上櫃",
+    "etf": true,
+    "close": 10.35,
+    "pct": 0.29,
+    "value": 28206510,
+    "inst": [
+     5,
+     0,
+     980,
+     985
+    ]
+   },
+   "6245": {
+    "code": "6245",
+    "name": "立端",
+    "market": "上櫃",
+    "etf": false,
+    "close": 80.6,
+    "pct": 8.04,
+    "value": 67173000,
+    "inst": [
+     26,
+     0,
+     107,
+     134
+    ]
+   },
+   "00773B": {
+    "code": "00773B",
+    "name": "中信優先金融債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 34.89,
+    "pct": -0.97,
+    "value": 64913720,
+    "inst": [
+     -131,
+     0,
+     244,
+     113
+    ]
+   },
+   "00950B": {
+    "code": "00950B",
+    "name": "凱基A級公司債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 13.69,
+    "pct": -1.3,
+    "value": 14086550,
+    "inst": [
+     -45,
+     0,
+     443,
+     398
+    ]
+   },
+   "00887": {
+    "code": "00887",
+    "name": "永豐中國科技50大",
+    "market": "上櫃",
+    "etf": true,
+    "close": 13.67,
+    "pct": -0.58,
+    "value": 119245330,
+    "inst": [
+     364,
+     0,
+     405,
+     769
+    ]
+   },
+   "00948B": {
+    "code": "00948B",
+    "name": "中信優息投資級債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 9.12,
+    "pct": -0.65,
+    "value": 16938960,
+    "inst": [
+     227,
+     0,
+     607,
+     834
+    ]
+   },
+   "00980T": {
+    "code": "00980T",
+    "name": "平衡凱基美國TOP",
+    "market": "上櫃",
+    "etf": true,
+    "close": 11.65,
+    "pct": 1.04,
+    "value": 12506630,
+    "inst": [
+     -499,
+     0,
+     463,
+     -36
+    ]
+   },
+   "4577": {
+    "code": "4577",
+    "name": "達航科技",
+    "market": "上櫃",
+    "etf": false,
+    "close": 85.6,
+    "pct": 20.73,
+    "value": 44007600,
+    "inst": [
+     -6,
+     0,
+     54,
+     48
+    ]
+   },
+   "00724B": {
+    "code": "00724B",
+    "name": "群益投資級金融債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 32.81,
+    "pct": -0.73,
+    "value": 135573830,
+    "inst": [
+     0,
+     0,
+     133,
+     133
+    ]
+   },
+   "3221": {
+    "code": "3221",
+    "name": "台嘉碩",
+    "market": "上櫃",
+    "etf": false,
+    "close": 41.1,
+    "pct": 3.79,
+    "value": 256451800,
+    "inst": [
+     -575,
+     0,
+     99,
+     -476
+    ]
+   },
+   "009825": {
+    "code": "009825",
+    "name": "聯邦美國金融創新",
+    "market": "上櫃",
+    "etf": true,
+    "close": 9.06,
+    "pct": 0.67,
+    "value": 4115990,
+    "inst": [
+     0,
+     0,
+     423,
+     423
+    ]
+   },
+   "00931B": {
+    "code": "00931B",
+    "name": "統一美債20年",
+    "market": "上櫃",
+    "etf": true,
+    "close": 13.17,
+    "pct": -1.27,
+    "value": 45078300,
+    "inst": [
+     21,
+     0,
+     284,
+     305
+    ]
+   },
+   "00981D": {
+    "code": "00981D",
+    "name": "主動中信非投等債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 10.09,
+    "pct": 0.1,
+    "value": 6997520,
+    "inst": [
+     12,
+     0,
+     348,
+     360
+    ]
+   },
+   "00696B": {
+    "code": "00696B",
+    "name": "富邦美債20年",
+    "market": "上櫃",
+    "etf": true,
+    "close": 28.34,
+    "pct": -1.22,
+    "value": 17507290,
+    "inst": [
+     13,
+     0,
+     121,
+     134
+    ]
+   },
+   "00741B": {
+    "code": "00741B",
+    "name": "富邦全球非投等債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 37.3,
+    "pct": 0.13,
+    "value": 7571040,
+    "inst": [
+     -66,
+     0,
+     82,
+     16
+    ]
+   },
+   "00694B": {
+    "code": "00694B",
+    "name": "富邦美債1-3",
+    "market": "上櫃",
+    "etf": true,
+    "close": 43.01,
+    "pct": -0.14,
+    "value": 5202190,
+    "inst": [
+     -65,
+     0,
+     69,
+     4
+    ]
+   },
+   "00984B": {
+    "code": "00984B",
+    "name": "大華優利美A債15",
+    "market": "上櫃",
+    "etf": true,
+    "close": 15.84,
+    "pct": -0.88,
+    "value": 4859650,
+    "inst": [
+     -193,
+     0,
+     159,
+     -34
+    ]
+   },
+   "00942B": {
+    "code": "00942B",
+    "name": "台新美A公司債20+",
+    "market": "上櫃",
+    "etf": true,
+    "close": 13.82,
+    "pct": -0.93,
+    "value": 4558130,
+    "inst": [
+     5,
+     0,
+     173,
+     178
+    ]
+   },
+   "00723B": {
+    "code": "00723B",
+    "name": "群益投資級科技債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 28.6,
+    "pct": -0.66,
+    "value": 5201500,
+    "inst": [
+     -80,
+     0,
+     73,
+     -7
+    ]
+   },
+   "009814": {
+    "code": "009814",
+    "name": "富邦標普500",
+    "market": "上櫃",
+    "etf": true,
+    "close": 11.29,
+    "pct": 0.53,
+    "value": 4522850,
+    "inst": [
+     -3,
+     0,
+     183,
+     180
+    ]
+   },
+   "00989B": {
+    "code": "00989B",
+    "name": "台新美國非投等債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 9.84,
+    "pct": 0.82,
+    "value": 22340420,
+    "inst": [
+     32,
+     0,
+     199,
+     231
+    ]
+   },
+   "00756B": {
+    "code": "00756B",
+    "name": "群益投等新興公債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 29.5,
+    "pct": -1.34,
+    "value": 4929600,
+    "inst": [
+     -62,
+     0,
+     65,
+     3
+    ]
+   },
+   "00795B": {
+    "code": "00795B",
+    "name": "中信美國公債20年",
+    "market": "上櫃",
+    "etf": true,
+    "close": 26.14,
+    "pct": -1.25,
+    "value": 103938390,
+    "inst": [
+     -64,
+     0,
+     62,
+     -2
+    ]
+   },
+   "00983B": {
+    "code": "00983B",
+    "name": "大華優利美公債20",
+    "market": "上櫃",
+    "etf": true,
+    "close": 15.3,
+    "pct": -1.29,
+    "value": 1911310,
+    "inst": [
+     -77,
+     0,
+     92,
+     15
+    ]
+   },
+   "00864B": {
+    "code": "00864B",
+    "name": "中信美國公債0-1",
+    "market": "上櫃",
+    "etf": true,
+    "close": 47.58,
+    "pct": -0.19,
+    "value": 44712620,
+    "inst": [
+     8,
+     0,
+     -483,
+     -475
+    ]
+   },
+   "00722B": {
+    "code": "00722B",
+    "name": "群益投資級電信債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 33.75,
+    "pct": -0.85,
+    "value": 164941490,
+    "inst": [
+     -453,
+     0,
+     -659,
+     -1112
+    ]
+   },
+   "00877": {
+    "code": "00877",
+    "name": "復華中國5G",
+    "market": "上櫃",
+    "etf": true,
+    "close": 26.8,
+    "pct": 1.98,
+    "value": 111641480,
+    "inst": [
+     35,
+     0,
+     -534,
+     -499
+    ]
+   },
+   "00859B": {
+    "code": "00859B",
+    "name": "群益0-1年美債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 42.44,
+    "pct": 0.21,
+    "value": 125063070,
+    "inst": [
+     5,
+     0,
+     -331,
+     -326
+    ]
+   },
+   "00781B": {
+    "code": "00781B",
+    "name": "國泰A級科技債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 27.11,
+    "pct": -0.26,
+    "value": 13749540,
+    "inst": [
+     -7,
+     0,
+     -401,
+     -408
+    ]
+   },
+   "00719B": {
+    "code": "00719B",
+    "name": "元大美債1-3",
+    "market": "上櫃",
+    "etf": true,
+    "close": 32.07,
+    "pct": -0.03,
+    "value": 54039930,
+    "inst": [
+     -91,
+     0,
+     -316,
+     -407
+    ]
+   },
+   "00987B": {
+    "code": "00987B",
+    "name": "野村10+澳洲公債",
+    "market": "上櫃",
+    "etf": true,
+    "close": 15.51,
+    "pct": -0.32,
+    "value": 13838220,
+    "inst": [
+     0,
+     0,
+     -625,
+     -625
+    ]
+   },
+   "00888": {
+    "code": "00888",
+    "name": "永豐台灣ESG",
+    "market": "上櫃",
+    "etf": true,
+    "close": 27.84,
+    "pct": 0.69,
+    "value": 71875010,
+    "inst": [
+     -262,
+     0,
+     -296,
+     -558
+    ]
+   },
+   "8227": {
+    "code": "8227",
+    "name": "巨有科技",
+    "market": "上櫃",
+    "etf": false,
+    "close": 209.0,
+    "pct": -1.18,
+    "value": 557353500,
+    "inst": [
+     24,
+     0,
+     -36,
+     -12
+    ]
+   },
+   "5314": {
+    "code": "5314",
+    "name": "世紀*",
+    "market": "上櫃",
+    "etf": false,
+    "close": 21.25,
+    "pct": 1.19,
+    "value": 421346200,
+    "inst": [
+     -435,
+     0,
+     -319,
+     -754
+    ]
+   },
+   "6584": {
+    "code": "6584",
+    "name": "南俊國際",
+    "market": "上櫃",
+    "etf": false,
+    "close": 300.0,
+    "pct": 0.84,
+    "value": 203430000,
+    "inst": [
+     -77,
+     0,
+     -21,
+     -98
+    ]
+   },
+   "3147": {
+    "code": "3147",
+    "name": "大綜",
+    "market": "上櫃",
+    "etf": false,
+    "close": 284.0,
+    "pct": 3.27,
+    "value": 234650500,
+    "inst": [
+     5,
+     0,
+     -21,
+     -16
+    ]
+   },
+   "4971": {
+    "code": "4971",
+    "name": "IET-KY",
+    "market": "上櫃",
+    "etf": false,
+    "close": 327.0,
+    "pct": 1.87,
+    "value": 925570000,
+    "inst": [
+     -70,
+     0,
+     -16,
+     -86
+    ]
+   },
+   "5425": {
+    "code": "5425",
+    "name": "台半",
+    "market": "上櫃",
+    "etf": false,
+    "close": 70.8,
+    "pct": 1.29,
+    "value": 194064900,
+    "inst": [
+     -106,
+     0,
+     -72,
+     -178
+    ]
+   }
+  },
+  "lists": {
+   "f": {
+    "buy": [
+     "3105",
+     "3491",
+     "6274",
+     "7717",
+     "6223",
+     "5347",
+     "3324",
+     "4991",
+     "6870",
+     "8069",
+     "3163",
+     "7856",
+     "3441",
+     "4533",
+     "6199",
+     "5457",
+     "6538",
+     "3227",
+     "6925",
+     "6146",
+     "6510",
+     "5351",
+     "6667",
+     "5230",
+     "7751",
+     "6190",
+     "5475",
+     "8155",
+     "8099",
+     "6640",
+     "1569",
+     "6234",
+     "4105",
+     "7734",
+     "00937B",
+     "1595",
+     "6922",
+     "6134",
+     "5490",
+     "3498",
+     "00687B",
+     "4561",
+     "3479",
+     "6725",
+     "6148",
+     "3088",
+     "3178",
+     "7828",
+     "3675",
+     "2756"
+    ],
+    "sell": [
+     "6488",
+     "8358",
+     "3264",
+     "6187",
+     "5274",
+     "3374",
+     "3081",
+     "4979",
+     "3363",
+     "6147",
+     "6121",
+     "6290",
+     "1815",
+     "6683",
+     "6173",
+     "3693",
+     "3529",
+     "6217",
+     "3260",
+     "8042",
+     "3234",
+     "6727",
+     "6690",
+     "5386",
+     "3211",
+     "4174",
+     "1785",
+     "5340",
+     "4966",
+     "6620",
+     "2221",
+     "3265",
+     "8932",
+     "8299",
+     "3162",
+     "5536",
+     "6244",
+     "6693",
+     "3624",
+     "4772",
+     "4749",
+     "4931",
+     "6664",
+     "3691",
+     "4542",
+     "3455",
+     "00751B",
+     "5439",
+     "8111",
+     "8415"
+    ]
+   },
+   "t": {
+    "buy": [
+     "3105",
+     "6223",
+     "5274",
+     "3264",
+     "8358",
+     "3293",
+     "3081",
+     "6187",
+     "6121",
+     "5289",
+     "3529",
+     "3693",
+     "8299",
+     "8415",
+     "5536",
+     "3491",
+     "4174",
+     "4147",
+     "4979",
+     "6279",
+     "1815",
+     "6488",
+     "7751",
+     "5903",
+     "4966",
+     "5904",
+     "3227",
+     "5483",
+     "3324",
+     "3131",
+     "3680",
+     "8069",
+     "1785",
+     "6182",
+     "3163",
+     "4772",
+     "5351",
+     "3211",
+     "6290",
+     "6173",
+     "3718",
+     "8932",
+     "6548"
+    ],
+    "sell": [
+     "6274",
+     "5347",
+     "6510",
+     "6147",
+     "3374",
+     "6138",
+     "3577",
+     "4549",
+     "006201",
+     "3260",
+     "6203",
+     "4991",
+     "4933",
+     "6683",
+     "6640",
+     "4105",
+     "3455",
+     "6509",
+     "6291",
+     "8109",
+     "3078",
+     "6146",
+     "3526",
+     "6026",
+     "5287",
+     "8938",
+     "6122",
+     "6188",
+     "5309",
+     "8924"
+    ]
+   },
+   "d": {
+    "buy": [
+     "00679B",
+     "5274",
+     "00751B",
+     "8069",
+     "3374",
+     "00981B",
+     "1815",
+     "00725B",
+     "3324",
+     "00411A",
+     "00720B",
+     "00933B",
+     "00955",
+     "00687B",
+     "009823",
+     "6922",
+     "6245",
+     "00773B",
+     "6870",
+     "8155",
+     "6690",
+     "4991",
+     "00950B",
+     "00887",
+     "00948B",
+     "00980T",
+     "4577",
+     "00724B",
+     "3526",
+     "3221",
+     "009825",
+     "5457",
+     "00931B",
+     "3441",
+     "4105",
+     "00981D",
+     "00696B",
+     "00741B",
+     "00694B",
+     "7717",
+     "00984B",
+     "00942B",
+     "3178",
+     "00723B",
+     "009814",
+     "6925",
+     "00989B",
+     "00756B",
+     "00795B",
+     "00983B"
+    ],
+    "sell": [
+     "6274",
+     "6223",
+     "8299",
+     "6488",
+     "3105",
+     "3081",
+     "3529",
+     "3691",
+     "6147",
+     "3264",
+     "006201",
+     "8358",
+     "6182",
+     "5483",
+     "6173",
+     "4749",
+     "3260",
+     "00864B",
+     "00722B",
+     "00937B",
+     "8932",
+     "6510",
+     "3491",
+     "00877",
+     "00859B",
+     "8415",
+     "3624",
+     "00781B",
+     "5347",
+     "00719B",
+     "00987B",
+     "3693",
+     "3680",
+     "8042",
+     "00888",
+     "3131",
+     "8227",
+     "6290",
+     "4931",
+     "3227",
+     "5314",
+     "3265",
+     "6584",
+     "5289",
+     "3147",
+     "4966",
+     "7856",
+     "4971",
+     "3211",
+     "5425"
+    ]
+   },
+   "all": {
+    "buy": [
+     "3105",
+     "6223",
+     "3491",
+     "7717",
+     "3324",
+     "3293",
+     "4991",
+     "6870",
+     "5347",
+     "8069",
+     "3163",
+     "7856",
+     "3441",
+     "4533",
+     "6199",
+     "5457",
+     "5289",
+     "00679B",
+     "6538",
+     "3227",
+     "6925",
+     "6146",
+     "5351",
+     "8155",
+     "6667",
+     "5230",
+     "7751",
+     "5475",
+     "6190",
+     "6640",
+     "8099",
+     "6922",
+     "4105",
+     "6234",
+     "1569",
+     "00687B",
+     "00720B",
+     "7734",
+     "00411A",
+     "1595",
+     "6134",
+     "5490",
+     "6245",
+     "00887",
+     "009823",
+     "3498",
+     "00725B",
+     "4561",
+     "3178",
+     "00981B"
+    ],
+    "sell": [
+     "6488",
+     "3374",
+     "8358",
+     "6187",
+     "6274",
+     "4979",
+     "3264",
+     "6147",
+     "3363",
+     "6290",
+     "3081",
+     "8299",
+     "6173",
+     "6683",
+     "1815",
+     "3529",
+     "6121",
+     "3260",
+     "3691",
+     "6217",
+     "8042",
+     "3234",
+     "6727",
+     "5386",
+     "8932",
+     "3211",
+     "6690",
+     "3693",
+     "6510",
+     "4749",
+     "1785",
+     "5340",
+     "3265",
+     "4966",
+     "6620",
+     "2221",
+     "3624",
+     "3162",
+     "006201",
+     "4931",
+     "6182",
+     "6244",
+     "00722B",
+     "4772",
+     "6693",
+     "5483",
+     "6664",
+     "3455",
+     "4542",
+     "3680"
+    ]
+   }
+  }
+ },
+ "updated": "2026-12-02T16:10:57+08:00"
+}
